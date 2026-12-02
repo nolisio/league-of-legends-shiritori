@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      # コードができるまでは package.json がないので、検査を省略する。
+      # npm のプロジェクトを作ったら、この判定は不要になる。
+      - name: package.json の有無を確認
+        id: pkg
+        run: |
+          if [ -f package.json ]; then
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "exists=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::package.json がないため、型検査・lint・テストを省略しました"
+          fi
+
+      - uses: actions/setup-node@v4
+        if: steps.pkg.outputs.exists == 'true'
+        with:
+          node-version: lts/*
+          cache: npm
+
+      - name: 依存関係のインストール
+        if: steps.pkg.outputs.exists == 'true'
+        run: npm ci
+
+      - name: 型検査
+        if: steps.pkg.outputs.exists == 'true'
+        run: npm run typecheck
+
+      - name: lint
+        if: steps.pkg.outputs.exists == 'true'
+        run: npm run lint
+
+      - name: テスト
+        if: steps.pkg.outputs.exists == 'true'
+        run: npm test
