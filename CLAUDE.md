@@ -7,7 +7,8 @@ League of Legends の名称で遊ぶ、一般公開の1対1オンラインしり
 
 ## 現状
 
-実装前。下の構成とコマンドは予定。
+共有ルール (`src/shared/`) までを実装済み。それ以外の構成とコマンドは予定。
+ロードマップ: `docs/superpowers/plans/2026-12-03-roadmap.md`
 
 ## MVP の範囲
 
@@ -72,15 +73,19 @@ tests/
 - Riot Games の規約を確認するまでは非営利 (広告・課金なし)。
 - Cloudflare の無料枠で始める。有料プランへの変更とデプロイは、指示があるときだけ行う。
 
-## コマンド (予定)
+## コマンド
 
-実装時に確定させ、ここを更新する。
+```bash
+npm run typecheck    # 型検査
+npm run lint         # ESLint と Prettier の検査
+npm run format       # Prettier で整形
+npm test             # Vitest
+```
+
+予定 (実装時に確定させ、ここを更新する):
 
 ```bash
 npm run dev          # ローカル起動
-npm run typecheck
-npm run lint
-npm test             # Vitest (Workers のテストを含む)
 npm run test:e2e     # Playwright
 npm run dict:build   # 辞書の生成
 ```

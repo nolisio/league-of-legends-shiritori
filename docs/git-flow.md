@@ -100,8 +100,8 @@ git push origin --delete <branch>     # リモート (PR のマージ時に自�
 ## ブランチ保護と CI ※
 
 - `main` と `develop` は保護する。PR 必須、承認数0、強制プッシュと削除は禁止。
-- CI (`check`) は PR と、`main` と `develop` へのプッシュで動く。`package.json` がない間は検査を省略する。
-- コードができたら、`check` を両ブランチの必須チェックに追加する。
+- CI (`check`) は PR と、`main` と `develop` へのプッシュで動き、型検査、lint、テストを実行する。
+- `check` は両ブランチの必須チェック。
 
 ## リポジトリ設定 ※
 
