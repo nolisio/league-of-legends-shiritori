@@ -23,10 +23,11 @@ function hiraganaToKatakana(text: string): string {
 /**
  * 回答や辞書の読みを、比較できる形に整える。
  * 全角・半角をそろえ、空白と記号を取り除き、ひらがなをカタカナにする。
+ * 見えない文字 (幅ゼロ、制御文字、結合記号) も取り除く。
  * かな以外の文字 (漢字、英字) はそのまま残る。辞書の読みはかなだけなので、一致しない。
  */
 export function normalizeReading(input: string): string {
-  const unified = input.normalize('NFKC').replace(/[\s\p{P}\p{S}]/gu, '');
+  const unified = input.normalize('NFKC').replace(/[\s\p{P}\p{S}\p{Cc}\p{Cf}\p{Mn}]/gu, '');
   return hiraganaToKatakana(unified);
 }
 

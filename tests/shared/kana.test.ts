@@ -33,6 +33,23 @@ describe('normalizeReading', () => {
     expect(normalizeReading('')).toBe('');
     expect(normalizeReading('！？')).toBe('');
   });
+
+  it('幅ゼロの文字、BOM、制御文字を取り除く', () => {
+    expect(normalizeReading('\u200Bガレン')).toBe('ガレン');
+    expect(normalizeReading('ガ\u200Bレン')).toBe('ガレン');
+    expect(normalizeReading('\uFEFFガレン')).toBe('ガレン');
+    expect(normalizeReading('ガ\u0000レン')).toBe('ガレン');
+    expect(normalizeReading('\u202Eガレン')).toBe('ガレン');
+  });
+
+  it('絵文字の異体字選択子を取り除く', () => {
+    expect(normalizeReading('\u2764\uFE0Fガレン')).toBe('ガレン');
+  });
+
+  it('濁点を、合成した文字として保つ', () => {
+    expect(normalizeReading('カ\u3099レン')).toBe('ガレン');
+    expect(normalizeReading('ガレン')).toBe('ガレン');
+  });
 });
 
 describe('headChar', () => {

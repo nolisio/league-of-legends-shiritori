@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { judgeAnswer } from '../../src/shared/answer';
+import { MAX_ANSWER_LENGTH, judgeAnswer } from '../../src/shared/answer';
 import { createDictionary } from '../../src/shared/dictionary';
 
 const dictionary = createDictionary([
@@ -88,6 +88,43 @@ describe('judgeAnswer', () => {
     expect(judgeAnswer('ガリオ', 'ガ', used, dictionary)).toEqual({
       kind: 'invalid',
       reason: 'not_in_dictionary',
+    });
+  });
+
+  it('見えない文字が混じっていても、同じ回答として扱う', () => {
+    const verdict = judgeAnswer('\u200Bガ\u200Bレン', 'ガ', none, dictionary);
+    expect(verdict).toMatchObject({ kind: 'valid', reading: 'ガレン' });
+  });
+
+  it('長すぎる入力は、整える前に too_long にする', () => {
+    const long = 'ガ'.repeat(MAX_ANSWER_LENGTH + 1);
+    expect(judgeAnswer(long, 'ガ', none, dictionary)).toEqual({
+      kind: 'invalid',
+      reason: 'too_long',
+    });
+  });
+
+  it('上限ちょうどの長さは、長さの理由では無効にしない', () => {
+    const atLimit = 'ガ'.repeat(MAX_ANSWER_LENGTH);
+    expect(judgeAnswer(atLimit, 'ガ', none, dictionary)).toEqual({
+      kind: 'invalid',
+      reason: 'not_in_dictionary',
+    });
+  });
+
+  it('展開されて長くなる文字も、整える前の長さで止める', () => {
+    const expanding = '\uFDFA'.repeat(MAX_ANSWER_LENGTH + 1);
+    expect(judgeAnswer(expanding, 'ガ', none, dictionary)).toEqual({
+      kind: 'invalid',
+      reason: 'too_long',
+    });
+  });
+
+  it('too_long を、empty より先に伝える', () => {
+    const longSpaces = ' '.repeat(MAX_ANSWER_LENGTH + 1);
+    expect(judgeAnswer(longSpaces, 'ガ', none, dictionary)).toEqual({
+      kind: 'invalid',
+      reason: 'too_long',
     });
   });
 });

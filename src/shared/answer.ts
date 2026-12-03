@@ -1,7 +1,8 @@
 import type { DictEntry, Dictionary } from './dictionary';
 import { endsWithN, headChar, normalizeReading, tailChar } from './kana';
 
-export type InvalidReason = 'empty' | 'wrong_head' | 'not_in_dictionary' | 'already_used';
+export type InvalidReason =
+  'too_long' | 'empty' | 'wrong_head' | 'not_in_dictionary' | 'already_used';
 
 export type Verdict =
   | { readonly kind: 'invalid'; readonly reason: InvalidReason }
@@ -17,13 +18,16 @@ export type Verdict =
       readonly endsWithN: boolean;
     };
 
+/** 整える前の入力の長さ (UTF-16) の上限。長い入力による負荷を防ぐ。 */
+export const MAX_ANSWER_LENGTH = 100;
+
 function invalid(reason: InvalidReason): Verdict {
   return { kind: 'invalid', reason };
 }
 
 /**
  * 回答を判定する。無効な回答は、次の順で最初に当たる理由を返す。
- * 空 → 頭文字が違う → 辞書にない → 使用済み。
+ * 長すぎる → 空 → 頭文字が違う → 辞書にない → 使用済み。
  * 「ン」で終わる回答は有効で、負けにするかどうかは呼び出し側が endsWithN で決める。
  *
  * @param input 入力された文字列 (整えていないもの)
@@ -36,6 +40,8 @@ export function judgeAnswer(
   usedReadings: ReadonlySet<string>,
   dictionary: Dictionary,
 ): Verdict {
+  if (input.length > MAX_ANSWER_LENGTH) return invalid('too_long');
+
   const reading = normalizeReading(input);
   const head = headChar(reading);
   const nextHead = tailChar(reading);
