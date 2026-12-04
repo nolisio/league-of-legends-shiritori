@@ -1,3 +1,4 @@
+import type { ImageRef } from './image';
 import { normalizeReading } from './kana';
 
 export const CATEGORIES = [
@@ -18,10 +19,14 @@ export const CATEGORIES = [
 
 export type Category = (typeof CATEGORIES)[number];
 
-/** 辞書の1件。正式名称と分類。 */
+/** 辞書の1件。ID、正式名称、分類、画像。 */
 export interface DictEntry {
+  /** 分類と元データの番号を合わせた、変わらない ID (例: `item:3031`)。読みの確認ファイルが、これで行を引く。 */
+  readonly id: string;
   readonly name: string;
   readonly category: Category;
+  /** 表示する画像。ないときは null。 */
+  readonly image: ImageRef | null;
 }
 
 /** 辞書の元になる1行。1つの名称に複数の読みがあるときは、読みごとに1行ずつ書く。 */
@@ -46,7 +51,7 @@ export function createDictionary(rows: readonly DictRow[]): Dictionary {
     const entries = byReading.get(key) ?? [];
     const exists = entries.some((e) => e.name === row.name && e.category === row.category);
     if (!exists) {
-      entries.push({ name: row.name, category: row.category });
+      entries.push({ id: row.id, name: row.name, category: row.category, image: row.image });
     }
     byReading.set(key, entries);
   }

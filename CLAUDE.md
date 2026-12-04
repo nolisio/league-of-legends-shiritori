@@ -7,7 +7,7 @@ League of Legends の名称で遊ぶ、一般公開の1対1オンラインしり
 
 ## 現状
 
-共有ルール (`src/shared/`) までを実装済み。それ以外の構成とコマンドは予定。
+共有ルール (`src/shared/`) と、辞書を作る道具 (`scripts/`) までを実装済み。辞書の読みの確認は、これから。それ以外の構成とコマンドは予定。
 ロードマップ: `docs/superpowers/plans/2026-12-03-roadmap.md`
 
 ## MVP の範囲
@@ -37,8 +37,8 @@ Cloudflare Workers + Durable Objects、React + Vite、TypeScript (strict)、npm
 src/client/    画面
 src/worker/    Worker と Durable Objects
 src/shared/    ルールと通信の型
-scripts/       辞書の取込と生成
-data/          読みの修正、手作業の一覧
+scripts/       辞書の取込と生成 (lib/ は純粋な関数、直下は実行用)
+data/          候補、読みの確認、手作業の一覧、生成した辞書
 tests/
 ```
 
@@ -63,7 +63,8 @@ tests/
 
 - 名前の付いたものは広く収録する (購入不可アイテム、スキン、称号なども含む)。
 - 漢字・英数字を含む名称は、人が読みを確認した語だけを収録する。自動下書きを確認済みにしない。
-- 生成した辞書ファイルは手で編集せず、`data/` の修正ファイルを直して再生成する。
+- 生成した辞書 (`data/dictionary.json`) と候補 (`data/candidates.json`) は手で編集しない。読みは `data/readings.tsv` (確認できた行の status を `ok` にする)、手作業の名称は `data/curated.tsv` を直して、`npm run dict:build` で再生成する。
+- 辞書の1件は、ID (`分類:番号`)、名称、分類、画像の指定 (`ImageRef`) を持つ。同じ分類で同じ名称は最初の1件にまとめる。画像の URL は `imageUrl` で組み立て、画像はコピーして保管しない。
 - スキン名末尾の括弧は外して統合し、ゲームから消えた名称は残す。
 - 公開は、対象の全分類で未確認の語がゼロになってから。
 
@@ -80,6 +81,9 @@ npm run typecheck    # 型検査
 npm run lint         # ESLint と Prettier の検査
 npm run format       # Prettier で整形
 npm test             # Vitest
+npm run dict:fetch   # Data Dragon などから候補を取り込む (ネットワークを使う)
+npm run dict:draft   # 読みの下書きを data/readings.tsv に足す
+npm run dict:build   # 辞書を生成する (-- --strict は、未確認があれば失敗)
 ```
 
 予定 (実装時に確定させ、ここを更新する):
@@ -87,7 +91,6 @@ npm test             # Vitest
 ```bash
 npm run dev          # ローカル起動
 npm run test:e2e     # Playwright
-npm run dict:build   # 辞書の生成
 ```
 
 ## Git

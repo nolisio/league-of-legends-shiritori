@@ -17,3 +17,6 @@ test-results/
 
 # OS
 .DS_Store
+
+# 取り込んだ元データ (再取得できる)
+data/raw/

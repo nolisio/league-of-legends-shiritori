@@ -1,0 +1,4 @@
+# 公式データにない名称 (モンスター、ミニオン、建造物、ルーンテラの地名) の手作業の一覧。
+# 列: id, category, name, reading。読みが複数あるときは「|」で区切る。
+# id は「分類:好きな英小文字の名前」にする (例: monster:baron-nashor)。
+id	category	name	reading
