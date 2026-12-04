@@ -7,15 +7,21 @@
     "node": ">=22.12"
   },
   "scripts": {
-    "typecheck": "tsc --noEmit",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p scripts",
     "lint": "eslint . && prettier --check .",
     "format": "prettier --write .",
-    "test": "vitest run"
+    "test": "vitest run",
+    "dict:fetch": "tsx scripts/fetch-sources.ts",
+    "dict:draft": "tsx scripts/draft-readings.ts",
+    "dict:build": "tsx scripts/build-dictionary.ts"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
+    "@sglkc/kuromoji": "1.1.0",
+    "@types/node": "22.20.7",
     "eslint": "10.16.0",
     "prettier": "3.10.2",
+    "tsx": "4.23.15",
     "typescript": "6.0.3",
     "typescript-eslint": "8.74.0",
     "vitest": "5.1.2"
