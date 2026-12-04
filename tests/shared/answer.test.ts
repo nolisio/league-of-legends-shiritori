@@ -1,13 +1,14 @@
 import { describe, expect, it } from 'vitest';
 import { MAX_ANSWER_LENGTH, judgeAnswer } from '../../src/shared/answer';
 import { createDictionary } from '../../src/shared/dictionary';
+import { entry, row } from './fixtures';
 
 const dictionary = createDictionary([
-  { reading: 'ガレン', name: 'ガレン', category: 'champion' },
-  { reading: 'ジンクス', name: 'ジンクス', category: 'champion' },
-  { reading: 'ジンクス', name: 'ジンクス', category: 'skin' },
-  { reading: 'ブラッドサースター', name: 'ブラッドサースター', category: 'item' },
-  { reading: 'ジャー', name: 'ジャー', category: 'item' },
+  row('ガレン', 'ガレン', 'champion'),
+  row('ジンクス', 'ジンクス', 'champion'),
+  row('ジンクス', 'ジンクス', 'skin'),
+  row('ブラッドサースター', 'ブラッドサースター', 'item'),
+  row('ジャー', 'ジャー', 'item'),
 ]);
 
 const none: ReadonlySet<string> = new Set();
@@ -17,10 +18,7 @@ describe('judgeAnswer', () => {
     expect(judgeAnswer('ジンクス', 'ジ', none, dictionary)).toEqual({
       kind: 'valid',
       reading: 'ジンクス',
-      entries: [
-        { name: 'ジンクス', category: 'champion' },
-        { name: 'ジンクス', category: 'skin' },
-      ],
+      entries: [entry('ジンクス', 'champion'), entry('ジンクス', 'skin')],
       nextHead: 'ス',
       endsWithN: false,
     });
