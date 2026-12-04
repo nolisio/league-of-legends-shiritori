@@ -7,7 +7,8 @@ League of Legends の名称で遊ぶ、一般公開の1対1オンラインしり
 
 ## 現状
 
-実装前。下の構成とコマンドは予定。
+共有ルール (`src/shared/`) までを実装済み。それ以外の構成とコマンドは予定。
+ロードマップ: `docs/superpowers/plans/2026-12-03-roadmap.md`
 
 ## MVP の範囲
 
@@ -18,7 +19,7 @@ League of Legends の名称で遊ぶ、一般公開の1対1オンラインしり
 
 - 一発勝負。1ターン20秒 (締切に0.5秒の猶予)
 - 負け: 時間切れ、有効な回答が「ン」で終わる、降参、切断から30秒以内に戻らない
-- 無効 (言い直し可): 辞書にない、頭文字が違う、使用済みの読み
+- 無効 (言い直し可): 辞書にない、頭文字が違う、使用済みの読み、長すぎる (100文字超)
 - 接続: ひら/カナと記号は無視。語尾の長音は直前の文字、小文字は大文字。濁点・半濁点はそのまま
 - 入力候補は表示しない
 
@@ -72,15 +73,19 @@ tests/
 - Riot Games の規約を確認するまでは非営利 (広告・課金なし)。
 - Cloudflare の無料枠で始める。有料プランへの変更とデプロイは、指示があるときだけ行う。
 
-## コマンド (予定)
+## コマンド
 
-実装時に確定させ、ここを更新する。
+```bash
+npm run typecheck    # 型検査
+npm run lint         # ESLint と Prettier の検査
+npm run format       # Prettier で整形
+npm test             # Vitest
+```
+
+予定 (実装時に確定させ、ここを更新する):
 
 ```bash
 npm run dev          # ローカル起動
-npm run typecheck
-npm run lint
-npm test             # Vitest (Workers のテストを含む)
 npm run test:e2e     # Playwright
 npm run dict:build   # 辞書の生成
 ```
