@@ -1,0 +1,2448 @@
+id	name	reading	status
+augment:1	加速魔法	カソクマホウ	draft
+augment:10	大砲要員	タイホウヨウイン	draft
+augment:102	追うなよ、追うなよ	オウナヨ、オウナヨ	draft
+augment:107	二度三度	ニドサンド	draft
+augment:108	自己破壊	ジコハカイ	draft
+augment:109	魂盟の同志	タマシイメイノドウシ	draft
+augment:11	不可侵	フカシン	draft
+augment:110	物干しロープ	モノホシロープ	draft
+augment:112	破竹のアルティメット	ハチクノアルティメット	draft
+augment:113	腕利きスナイパー	ウデキキスナイパー	draft
+augment:115	超改造スコープ装着	チョウカイゾウスコープソウチャク	draft
+augment:116	閃光	センコウ	draft
+augment:120	死を超えた献身	シヲコエタケンシン	draft
+augment:13	聖体	セイタイ	draft
+augment:134	剣を構えよ	ケンヲカマエヨ	draft
+augment:135	スキルの覚醒	スキルノカクセイ	draft
+augment:136	叩きまくれ	ハタキマクレ	draft
+augment:14	お抱え運転手	オカカエウンテンシュ	draft
+augment:149	通行不可	ツウコウフカ	draft
+augment:15	死の円環	シノエンタマキ	draft
+augment:152	クエスト: 覚悟を決めろ	クエスト:カクゴヲキメロ	draft
+augment:165	再起動	サイキドウ	draft
+augment:17	プロの殺し屋	プロノコロシヤ	draft
+augment:171	非物質化	ヒブッシツカ	draft
+augment:172	鏡像	カガミゾウ	draft
+augment:175	寄生関係	キセイカンケイ	draft
+augment:177	入れ子人形	イレコニンギョウ	draft
+augment:18	巨人の勇気	キョジンノユウキ	draft
+augment:180	頭脳派	ズノウハ	draft
+augment:19	軽快	ケイカイ	draft
+augment:192	クエスト: 報復の天使	クエスト:ホウフクノテンシ	draft
+augment:193	宇宙の中心	ウチュウノチュウシン	draft
+augment:194	神秘の魔法	シンピノマホウ	draft
+augment:198	聖なる炎	セイナルホノオ	draft
+augment:2	至高の発明家	シコウノハツメイカ	draft
+augment:20	ドーンブリンガーの誓い	ドーンブリンガーノチカイ	draft
+augment:200	血を分けた兄弟	チヲワケタキョウダイ	draft
+augment:205	変力装置	ヘンリョクソウチ	draft
+augment:206	魔攻のいたずら	マオサムノイタズラ	draft
+augment:207	動かないでね	ウゴカナイデネ	draft
+augment:208	軌道レーザー	キドウレーザー	draft
+augment:21	防衛戦略	ボウエイセンリャク	draft
+augment:211	殺戮の時	サツリクノトキ	draft
+augment:214	勝利への回転	ショウリヘノカイテン	draft
+augment:215	闇の祝福	ヤミノシュクフク	draft
+augment:217	死の感触	シノカンショク	draft
+augment:218	冒涜者	ボウトクシャ	draft
+augment:219	災難の予言者	サイナンノヨゲンシャ	draft
+augment:22	技巧	ギコウ	draft
+augment:221	先人の道標	センジンノドウヒョウ	draft
+augment:222	労働の成果	ロウドウノセイカ	draft
+augment:223	サモナー革命	サモナーカクメイ	draft
+augment:225	二刀流	ニトウリュウ	draft
+augment:227	ステータス上のステータス！	ステータスジョウノステータス！	draft
+augment:228	ステータス上のステータス上のステータス！	ステータスジョウノステータスジョウノステータス！	draft
+augment:23	悪魔のダンス	アクマノダンス	draft
+augment:234	ガンバの金床	ガンバノキンユカ	draft
+augment:236	トリックスターの悪魔	トリックスターノアクマ	draft
+augment:237	変質: ゴールド	ヘンシツ:ゴールド	draft
+augment:238	変質: プリズム	ヘンシツ:プリズム	draft
+augment:239	共生的変異	キョウセイテキヘンイ	draft
+augment:24	不死の意志	フシノイシ	draft
+augment:240	寄生的変異	キセイテキヘンイ	draft
+augment:243	変質: 混沌	ヘンシツ:コントン	draft
+augment:25	急降下爆撃	キュウコウカバクゲキ	draft
+augment:251	痛覚耐性	ツウカクタイセイ	draft
+augment:26	瞬きより速く	マバタキヨリハヤク	draft
+augment:28	浸食	シンショク	draft
+augment:29	エーテル武器	エーテルブキ	draft
+augment:301	聖なる介入	セイナルカイニュウ	draft
+augment:302	犠牲: シルバーのために	ギセイ:シルバーノタメニ	draft
+augment:303	犠牲: ゴールドのために	ギセイ:ゴールドノタメニ	draft
+augment:304	犠牲: プリズムのために	ギセイ:プリズムノタメニ	draft
+augment:309	この斧にかけて！	コノオノニカケテ！	draft
+augment:310	ピエロ大学	ピエロダイガク	draft
+augment:312	すぐに戻る	スグニモドル	draft
+augment:314	解放	カイホウ	draft
+augment:316	重傷の毒	ジュウショウノドク	draft
+augment:317	パンドラの箱	パンドラノハコ	draft
+augment:319	クエスト: 聖なる三宝	クエスト:セイナルサンボウ	draft
+augment:32	執行人	シッコウジン	draft
+augment:324	勇者のなかの勇者	ユウシャノナカノユウシャ	draft
+augment:327	不死の衛兵	フシノエイヘイ	draft
+augment:330	略奪	リャクダツ	draft
+augment:333	クエスト: 鍛冶神の儀式	クエスト:タンヤシンノギシキ	draft
+augment:336	頭を狙え	アタマヲネラエ	draft
+augment:338	集合意識	シュウゴウイシキ	draft
+augment:340	プリズムのステータスの金床を獲得	プリズムノステータスノキンユカヲカクトク	draft
+augment:341	オーグメントスロット獲得	オーグメントスロットカクトク	draft
+augment:343	正義の激憤	セイギノゲキフン	draft
+augment:344	元気いっぱい	ゲンキイッパイ	draft
+augment:345	魔法少女	マホウショウジョ	draft
+augment:346	食パンサンドイッチ	ショクパンサンドイッチ	draft
+augment:349	吸収装置	キュウシュウソウチ	draft
+augment:35	熱気	ネッキ	draft
+augment:350	魔法のフラスコ	マホウノフラスコ	draft
+augment:355	ステータスの金床を獲得	ステータスノキンユカヲカクトク	draft
+augment:356	銀の匙	ギンノサジ	draft
+augment:358	狼の激昂	オオカミノゲッコウ	draft
+augment:359	羊の執行猶予	ヒツジノシッコウユウヨ	draft
+augment:36	火付け役	ヒツケヤク	draft
+augment:361	悪魔と手を組む	アクマトテヲクム	draft
+augment:362	ハンターと手を組む	ハンタートテヲクム	draft
+augment:364	オーグメント交換	オーグメントコウカン	draft
+augment:365	富の抑制	トミノヨクセイ	draft
+augment:366	力の抑制	チカラノヨクセイ	draft
+augment:367	リスクの抑制	リスクノヨクセイ	draft
+augment:368	富への渇望	トミヘノカツボウ	draft
+augment:369	力への渇望	チカラヘノカツボウ	draft
+augment:37	救急セット	キュウキュウセット	draft
+augment:370	リスクへの渇望	リスクヘノカツボウ	draft
+augment:371	富の衝動	トミノショウドウ	draft
+augment:372	力の衝動	チカラノショウドウ	draft
+augment:373	リスクの衝動	リスクノショウドウ	draft
+augment:38	徹頭徹尾	テットウテツビ	draft
+augment:392	詐欺師のオーブ	サギシノオーブ	draft
+augment:4	初志貫徹	ショシカンテツ	draft
+augment:404	404 オーグメントが見つかりません	404オーグメントガミツカリマセン	draft
+augment:405	オーグメント405	オーグメント405	draft
+augment:41	大巨人	ダイキョジン	draft
+augment:42	罪なる喜び	ツミナルヨロコビ	draft
+augment:43	瞬間移動マジック	シュンカンイドウマジック	draft
+augment:44	結氷	ケッピョウ	draft
+augment:45	獄炎路	ゴクエンロ	draft
+augment:5	統率の旗	トウソツノハタ	draft
+augment:50	キーストーンの奇術師	キーストーンノキジュツシ	draft
+augment:51	撃て！	ウテ！	draft
+augment:53	狂気の化学者	キョウキノカガクシャ	draft
+augment:54	文武両道	ブンブリョウドウ	draft
+augment:56	精神の体現	セイシンノタイゲン	draft
+augment:58	神秘の鉄拳	シンピノテッケン	draft
+augment:61	OKブーメラン	OKブーメラン	draft
+augment:63	無法者の気概	ムホウモノノキガイ	draft
+augment:64	忍耐力	ニンタイリョク	draft
+augment:65	偉大なる悪	イダイナルアク	draft
+augment:66	量子演算	リョウシエンザン	draft
+augment:67	扇動者	センドウシャ	draft
+augment:68	再帰	サイキ	draft
+augment:69	反撃機構	ハンゲキキコウ	draft
+augment:7	無骨なる力	ブコツナルチカラ	draft
+augment:70	無尽蔵のスタミナ	ムジンゾウノスタミナ	draft
+augment:72	灼熱の夜明け	シャクネツノヨアケ	draft
+augment:73	影走り	カゲハシリ	draft
+augment:74	縮小光線	シュクショウコウセン	draft
+augment:78	精神の交わり	セイシンノマジワリ	draft
+augment:79	闘争交響曲	トウソウコウキョウキョク	draft
+augment:80	タンクこそ至高	タンクコソシコウ	draft
+augment:84	貫通力	カンツウリョク	draft
+augment:85	苦みの種	ニガミノタネ	draft
+augment:88	究極進化	キュウキョクシンカ	draft
+augment:90	仇討ち	キュウウチ	draft
+augment:92	搦め手	カラメシュ	draft
+augment:94	自己犠牲	ジコギセイ	draft
+augment:96	歴戦の知恵	レキセンノチエ	draft
+augment:97	魔法的思考	マホウテキシコウ	draft
+augment:98	大急ぎ	オオイソギ	draft
+champion:JarvanIV	ジャーヴァンⅣ	ジャーヴァンⅣ	draft
+item:1006	再生の珠	サイセイノタマ	draft
+item:1035	残炎のナイフ	ザンエンノナイフ	draft
+item:1038	B. F. ソード	B.F.ソード	draft
+item:1039	氷雨の刃	ヒサメノハ	draft
+item:1052	増魔の書	ゾウマノショ	draft
+item:1101	スコーチクロウの幼体	スコーチクロウノヨウタイ	draft
+item:1102	ガストウォーカーの幼体	ガストウォーカーノヨウタイ	draft
+item:1103	モスストンパーの幼体	モスストンパーノヨウタイ	draft
+item:1104	ヘラルドの瞳	ヘラルドノヒトミ	draft
+item:1111	ジャーヴァンI世	ジャーヴァンIヨ	draft
+item:1205	ジャングルクエストの報酬	ジャングルクエストノホウシュウ	draft
+item:1206	ミッドレーンクエストの報酬	ミッドレーンクエストノホウシュウ	draft
+item:1207	ボットレーンクエストの報酬	ボットレーンクエストノホウシュウ	draft
+item:1208	サポートクエストの報酬	サポートクエストノホウシュウ	draft
+item:1220	真テレポート(トップレーンクエストの報酬)	マテレポート(トップレーンクエストノホウシュウ)	draft
+item:1221	トップレーンクエストの報酬	トップレーンクエストノホウシュウ	draft
+item:1500	貫通弾	カンツウダン	draft
+item:1501	防衛拡張	ボウエイカクチョウ	draft
+item:1502	強化装甲	キョウカソウコウ	draft
+item:1503	番人の瞳	バンニンノヒトミ	draft
+item:1516	建造物の賞金	ケンゾウブツノショウキン	draft
+item:1520	オーバーチャージHA	オーバーチャージHA	draft
+item:1524	超成長	チョウセイチョウ	draft
+item:2002	強化リコール	キョウカリコール	draft
+item:2003	体力ポーション	タイリョクポーション	draft
+item:2007	リコール無効	リコールムコウ	draft
+item:2010	英気満点ビスケット	エイキマンテンビスケット	draft
+item:2021	トンネル掘り	トンネルホリ	draft
+item:2022	輝きのモート	カガヤキノモート	draft
+item:2031	詰め替えポーション	ツメカエポーション	draft
+item:2065	シュレリアの戦歌	シュレリアノセンカ	draft
+item:2141	帽子ジュース	ボウシジュース	draft
+item:2142	知力のジュース	チリョクノジュース	draft
+item:2143	生命力のジュース	セイメイリョクノジュース	draft
+item:2145	幸運のダイス	コウウンノダイス	draft
+item:2146	強化された幸運のダイス	キョウカサレタコウウンノダイス	draft
+item:2151	強欲のエリクサー	ゴウヨクノエリクサー	draft
+item:2152	力のエリクサー	チカラノエリクサー	draft
+item:2161	バンドルの知力のジュース	バンドルノチリョクノジュース	draft
+item:2162	バンドルの生命力のジュース	バンドルノセイメイリョクノジュース	draft
+item:220008	金床のクーポン	キムユカノクーポン	draft
+item:220009	ゴールドのステータスの金床クーポン	ゴールドノステータスノキンユカクーポン	draft
+item:220011	勇気のクーポン	ユウキノクーポン	draft
+item:223069	ヴォイドの猛火	ヴォイドノモウカ	draft
+item:226653	ライアンドリーの苦悶	ライアンドリーノクモン	draft
+item:2403	ミニオン吸収装置	ミニオンキュウシュウソウチ	draft
+item:2421	砕けたアームガード	クダケタアームガード	draft
+item:2422	ちょっとだけ魔法がかった靴	チョットダケマホウガカッタクツ	draft
+item:2501	覇王のブラッドメイル	ハオウノブラッドメイル	draft
+item:2502	終わりなき絶望	オワリナキゼツボウ	draft
+item:2503	黒炎のトーチ	クロエンノトーチ	draft
+item:2508	運命の灰	ウンメイノハイ	draft
+item:2510	黄昏と暁	タソガレトアカツキ	draft
+item:2512	フィーンドハンターの矢	フィーンドハンターノヤ	draft
+item:2517	終わりなき飢え	オワリナキウエ	draft
+item:2523	ヘクスオプティックC44	ヘクスオプティックC44	draft
+item:2526	囁きのサークレット	ササヤキノサークレット	draft
+item:2530	旋律のダイアデム	センリツノダイアデム	draft
+item:3002	先人の道標	センジンノドウヒョウ	draft
+item:3010	共生靴底	キョウセイクツソコ	draft
+item:3012	祝福の聖杯	シュクフクノヒジリハイ	draft
+item:3023	生命泉のペンダント	セイメイイズミノペンダント	draft
+item:3039	アトマの報い	アトマノムクイ	draft
+item:3053	ステラックの篭手	ステラックノコテ	draft
+item:3066	翼のムーンプレート	ツバサノムーンプレート	draft
+item:3070	女神の涙	メガミノナミダ	draft
+item:3073	実験的ヘクスプレート	ジッケンテキヘクスプレート	draft
+item:3084	心の鋼	ココロノハガネ	draft
+item:3105	イージスの盾	イージスノタテ	draft
+item:3108	フィンディッシュの古書	フィンディッシュノコショ	draft
+item:3109	騎士の誓い	キシノチカイ	draft
+item:3119	冬の訪れ	フユノオトズレ	draft
+item:3131	天帝の剣	テンテイノケン	draft
+item:3142	妖夢の霊剣	妖ユメノレイケン	draft
+item:3144	偵察兵のパチンコ	テイサツヘイノパチンコ	draft
+item:3147	悲愴な仮面	ヒソウナカメン	draft
+item:3156	マルモティウスの胃袋	マルモティウスノイブクロ	draft
+item:3157	ゾーニャの砂時計	ゾーニャノスナドケイ	draft
+item:3161	ショウジンの矛	ショウジンノホコ	draft
+item:3168	不滅の道	フメツノミチ	draft
+item:3171	真紅のアイオニア ブーツ	シンクノアイオニアブーツ	draft
+item:3174	装甲強化の進撃	ソウコウキョウカノシンゲキ	draft
+item:3175	連呪使いのブーツ	レンノロイヅカイノブーツ	draft
+item:3176	永遠の前進	エイエンノゼンシン	draft
+item:3222	ミカエルの祝福	ミカエルノシュクフク	draft
+item:3330	身代わり人形	ミガワリニンギョウ	draft
+item:3398	小さなパーティーのおみやげ	チイサナパーティーノオミヤゲ	draft
+item:3400	お前の取り分	オマエノトリブン	draft
+item:3430	破滅の儀式	ハメツノギシキ	draft
+item:3599	カリスタの復讐の黒槍	カリスタノフクシュウノクロヤリ	draft
+item:3803	久遠のカタリスト	クオンノカタリスト	draft
+item:3853	真なる氷のかけら	シンナルコオリノカケラ	draft
+item:3854	鋼のショルダーガード	ハガネノショルダーガード	draft
+item:3855	ルーン鋼の肩当て	ルーンコウノカタアテテ	draft
+item:3857	ホワイトロックの肩鎧	ホワイトロックノカタヨロイ	draft
+item:3859	ターゴンの盾	ターゴンノタテ	draft
+item:3860	霊峰の砦	レイホウノトリデ	draft
+item:3862	霊者の鎌	レイシャノカマ	draft
+item:3863	暗黒の刻の三日月鎌	アンコクノコクノミカヅキカマ	draft
+item:3864	黒き霧の大鎌	クロキキリノオオガマ	draft
+item:3867	世界の恵み	セカイノメグミ	draft
+item:3876	至点のソリ	イタリテンノソリ	draft
+item:3901	乱れ撃ち	ミダレウチ	draft
+item:3902	死の女神	シノメガミ	draft
+item:3903	士気上昇	シキジョウショウ	draft
+item:3916	忘却のオーブ	ボウキャクノオーブ	draft
+item:4005	帝国の指令	テイコクノシレイ	draft
+item:4010	ブラッドレターの呪い	ブラッドレターノノロイ	draft
+item:4011	花咲く夜明けの剣	ハナサクヨアケノケン	draft
+item:4012	罪喰人	ツミ喰ジン	draft
+item:4013	稲妻の鎖	イナヅマノクサリ	draft
+item:4015	混乱	コンラン	draft
+item:4016	無言の約束	ムゴンノヤクソク	draft
+item:4017	獄炎のハチェット	ゴクエンノハチェット	draft
+item:4401	自然の力	シゼンノチカラ	draft
+item:4402	心身統御のペンダント	シンシントウギョノペンダント	draft
+item:4403	ザ・金のへら	ザ・キンノヘラ	draft
+item:443055	起爆	キバク	draft
+item:443056	不死身の大王の王冠	フジミノダイオウノオウカン	draft
+item:443059	星空のマント	ホシゾラノマント	draft
+item:443061	エントロピーの力	エントロピーノチカラ	draft
+item:443062	紅血の賜物	ベニチノタマモノ	draft
+item:443063	エリーサの奇跡	エリーサノキセキ	draft
+item:443064	超越のタリスマン	チョウエツノタリスマン	draft
+item:447101	ギャンブラーの剣	ギャンブラーノケン	draft
+item:447102	現実の崩壊	ゲンジツノホウカイ	draft
+item:447103	操血術師のヘルム	ミサオチジュツシノヘルム	draft
+item:447105	荘厳の天球の約束	ソウゴンノテンキュウノヤクソク	draft
+item:447108	ルーン職人	ルーンショクニン	draft
+item:447109	冷酷な一撃	レイコクナイチゲキ	draft
+item:447112	肉喰らう者	ニククラウモノ	draft
+item:447113	爆発オーブ	バクハツオーブ	draft
+item:447114	残響	ザンキョウ	draft
+item:447116	均衡の守人ジッテ	キンコウノモリトジッテ	draft
+item:447119	雷撃の杖	ライゲキノツエ	draft
+item:447123	人形使い	ニンギョウヅカイ	draft
+item:4630	枯死の宝石	コシノホウセキ	draft
+item:4637	悪魔の抱擁	アクマノホウヨウ	draft
+item:4642	バンドルグラスの鏡	バンドルグラスノカガミ	draft
+item:6035	シルバーミアの夜明け	シルバーミアノヨアケ	draft
+item:6617	ムーンストーンの再生	ムーンストーンノサイセイ	draft
+item:6620	ヘリアの残響	ヘリアノザンキョウ	draft
+item:663064	ベイガーの超越のタリスマン	ベイガーノチョウエツノタリスマン	draft
+item:6653	ライアンドリーの仮面	ライアンドリーノカメン	draft
+item:6665	変幻自在のジャック＝ショー	ヘンゲンジザイノジャック＝ショー	draft
+item:6692	赤月の刃	アカツキノハ	draft
+item:6694	セリルダの怨恨	セリルダノエンコン	draft
+item:6695	毒蛇の牙	ドクヘビノキバ	draft
+item:6700	ラッコールの盾	ラッコールノタテ	draft
+item:6702	前方を偵察	ゼンポウヲテイサツ	draft
+item:771051	喧嘩屋のグローブ	ケンカヤノグローブ	draft
+item:771080	精霊石	セイレイセキ	draft
+item:772009	栄養満点ビスケット	エイヨウマンテンビスケット	draft
+item:772037	不屈のエリクサー	フクツノエリクサー	draft
+item:772038	敏捷のエリクサー	ビンショウノエリクサー	draft
+item:772039	賢明のエリクサー	ケンメイノエリクサー	draft
+item:772050	探検家のワード	タンケンカノワード	draft
+item:773005	貫く者アトマ	ツラヌクモノアトマ	draft
+item:773028	調和の聖杯	チョウワノヒジリハイ	draft
+item:773037	マナ操作の宝珠	マナソウサノホウシュ	draft
+item:773047	忍者足袋	ニンジャタビ	draft
+item:773050	スタークの熱情	スタークノネツジョウ	draft
+item:773052	勇躍の紋章	ユウヤクノモンショウ	draft
+item:773060	統率の旗	トウソツノハタ	draft
+item:773063	魂の屍衣	タマシイノカバネコロモ	draft
+item:773069	シュレリアの思念	シュレリアノシネン	draft
+item:773096	賢者の石	ケンジャノイシ	draft
+item:773098	幸運のピック	コウウンノピック	draft
+item:773106	マッドレッドの鉤爪	マッドレッドノ鉤ツメ	draft
+item:773109	マッドレッドの血爪	マッドレッドノチツメ	draft
+item:773114	病魔	ビョウマ	draft
+item:773132	黄金の心	オウゴンノココロ	draft
+item:773160	野獣の灯火	ヤジュウノトモシビ	draft
+item:773174	Shusheiのマナジョッキ	Shusheiノマナジョッキ	draft
+item:773206	亡霊の幽魂	ボウレイノユウコン	draft
+item:773207	エンシェントゴーレムの魂	エンシェントゴーレムノタマシイ	draft
+item:773209	エルダーリザードの魂	エルダーリザードノタマシイ	draft
+item:773514	ヘクス コアMK-1	ヘクスコアMK-1	draft
+item:773515	ヘクス コアMK-2	ヘクスコアMK-2	draft
+item:9168	ロックされた武器スロット	ロックサレタブキスロット	draft
+item:9175	ライオネスの悲嘆	ライオネスノヒタン	draft
+item:9177	灼熱のショートボウ	シャクネツノショートボウ	draft
+item:9180	UwU ブラスター	UwUブラスター	draft
+item:9185	対シャーク海中地雷	タイシャークカイチュウジライ	draft
+item:9187	T.I.B.B.E.R.S	T.I.B.B.E.R.S	draft
+item:9189	ファイナルシティ交通	ファイナルシティコウツウ	draft
+item:9192	毒の足跡	ドクノアシアト	draft
+item:9271	終わりなき旋風	オワリナキセンプウ	draft
+item:9272	YuumiBot_Final_FINAL	YuumiBot_Final_FINAL	draft
+item:9273	爆発の抱擁	バクハツノホウヨウ	draft
+item:9275	包みこむ光	ツツミコムヒカリ	draft
+item:9276	ダブルバンバン砲	ダブルバンバンホウ	draft
+item:9277	進化したエンバーショット	シンカシタエンバーショット	draft
+item:9280	OwO ブラスター	OwOブラスター	draft
+item:9285	終わりなきモブストンパー	オワリナキモブストンパー	draft
+item:9287	T.I.B.B.E.R.S (B.E.E.Gエディション)	T.I.B.B.E.R.S(B.E.E.Gエディション)	draft
+item:9289	ファイナルシティ特急	ファイナルシティトッキュウ	draft
+item:9293	急速冷凍	キュウソクレイトウ	draft
+item:9304	抜刀	バットウ	draft
+item:9305	触手スラム	ショクシュスラム	draft
+item:9401	獅子の光	シシノヒカリ	draft
+item:9403	獰猛な斬撃	ドウモウナキ撃	draft
+item:9404	流浪の嵐	ルロウノアラシ	draft
+item:9405	グリズリーの打撃	グリズリーノダゲキ	draft
+item:9406	恋人たちのリコシェ	コイビトタチノリコシェ	draft
+item:994403	金のへら	キンノヘラ	draft
+passive:Aatrox	死兆の構え	シチョウノカマエ	draft
+passive:Ahri	生気吸引	セイキキュウイン	draft
+passive:Akali	刺客の刻印	シカクノコクイン	draft
+passive:Alistar	戦士の咆哮	センシノホウコウ	draft
+passive:Ambessa	ドレイクハウンドの猛攻	ドレイクハウンドノモウコウ	draft
+passive:Amumu	呪いの手	ノロイノテ	draft
+passive:Anivia	再誕	サイ誕	draft
+passive:Annie	火遊びだいすき	ヒアソビダイスキ	draft
+passive:Aphelios	殺す者と導く者	コロスモノトミチビクモノ	draft
+passive:AurelionSol	宇宙の創造者	ウチュウノソウゾウシャ	draft
+passive:Aurora	精霊の解放	セイレイノカイホウ	draft
+passive:Azir	シュリーマの遺産	シュリーマノイサン	draft
+passive:Bard	旅人の呼び声	タビビトノヨビゴエ	draft
+passive:Belveth	死のラベンダー	シノラベンダー	draft
+passive:Brand	炎上	エンジョウ	draft
+passive:Braum	漢の拳	カンノコブシ	draft
+passive:Briar	真紅の呪い	シンクノノロイ	draft
+passive:Cassiopeia	妖艶な蛇行	ヨウエンナダコウ	draft
+passive:Chogath	暴食	ボウショク	draft
+passive:Corki	ヘクステック榴散弾	ヘクステック榴サンダン	draft
+passive:Darius	大出血	ダイシュッケツ	draft
+passive:Diana	繊月の刃	繊ツキノハ	draft
+passive:DrMundo	気ままな往診	キママナオウシン	draft
+passive:Elise	蜘蛛の女帝	クモノニョテイ	draft
+passive:Evelynn	妖魔の影	ヨウマノカゲ	draft
+passive:Fiddlesticks	無害なカカシ	ムガイナカカシ	draft
+passive:Galio	巨像の一撃	巨ゾウノイチゲキ	draft
+passive:Gangplank	背水の銃剣	ハイスイノジュウケン	draft
+passive:Gwen	裁断	サイダン	draft
+passive:Heimerdinger	ヘクステックの親和性	ヘクステックノシンワセイ	draft
+passive:Hwei	夢想家の銘	ムソウカノメイ	draft
+passive:Illaoi	旧神の預言者	キュウカミノヨゲンシャ	draft
+passive:Irelia	アイオニアの熱情	アイオニアノネツジョウ	draft
+passive:JarvanIV	武魂の律動	タケタマシイノリツドウ	draft
+passive:Jhin	この銃の名は｢囁き｣	コノジュウノナハ｢ササヤキ｣	draft
+passive:Jinx	超エキサイティン！	チョウエキサイティン！	draft
+passive:KSante	不屈の本能	フクツノホンノウ	draft
+passive:Kalista	戦の所作	センノショサ	draft
+passive:Karma	寄せ火	ヨセヒ	draft
+passive:Karthus	怨嗟の叫び	エンサノサケビ	draft
+passive:Katarina	貪欲なる暗殺者	ドンヨクナルアンサツシャ	draft
+passive:Kayle	聖なる上昇	セイナルジョウショウ	draft
+passive:Kayn	緋眼の大鎌	ヒメノオオガマ	draft
+passive:Kennen	嵐の刻印	アラシノコクイン	draft
+passive:Khazix	見えざる脅威	ミエザルキョウイ	draft
+passive:Kindred	キンドレッドの刻印	キンドレッドノコクイン	draft
+passive:Kled	弱虫トカゲ「スカール」	ヨワムシトカゲ「スカール」	draft
+passive:KogMaw	イカシアの自爆	イカシアノジバク	draft
+passive:Leblanc	鏡像	カガミゾウ	draft
+passive:LeeSin	練気	ネリキ	draft
+passive:Lillia	夢を集める大枝	ユメヲアツメルオオエダ	draft
+passive:Lissandra	アイスボーンへの服従	アイスボーンヘノフクジュウ	draft
+passive:Lucian	二挺拳銃	ニテイケンジュウ	draft
+passive:Lulu	仲良し妖精ピックス	ナカヨシヨウセイピックス	draft
+passive:Maokai	魔樹液	マジュエキ	draft
+passive:Mel	灼熱の輝き	シャクネツノカガヤキ	draft
+passive:MonkeyKing	岩の皮膚	イワノヒフ	draft
+passive:Mordekaiser	無窮の闇	ムキュウノヤミ	draft
+passive:Naafiri	我らは一つ	ワレラハヒトツ	draft
+passive:Nami	さざなみの後押し	サざなみのアトオシ	draft
+passive:Nautilus	鉄の錨	テツノイカリ	draft
+passive:Neeko	駆け巡る色彩	カケメグルシキサイ	draft
+passive:Nidalee	品定め	シナサダメ	draft
+passive:Nilah	終わりなき喜び	オワリナキヨロコビ	draft
+passive:Nocturne	夢幻斬	ムゲンキ	draft
+passive:Nunu	フレヨルドの呼び声	フレヨルドノヨビゴエ	draft
+passive:Olaf	狂戦士の怒り	キョウセンシノイカリ	draft
+passive:Orianna	ぜんまい仕掛け	ゼンマイシカケ	draft
+passive:Ornn	歩く鍛冶場	アルクタンヤジョウ	draft
+passive:Pantheon	定命の意志	ジョウミョウノイシ	draft
+passive:Poppy	鋼鉄の大使	コウテツノタイシ	draft
+passive:Pyke	沈みし者の力	シズミシシャノチカラ	draft
+passive:Qiyana	女帝の威風	ニョテイノイフウ	draft
+passive:Quinn	鷲匠	ワシタクミ	draft
+passive:Rakan	神秘の翼	シンピノツバサ	draft
+passive:RekSai	ゼル＝サイの怒り	ゼル＝サイノイカリ	draft
+passive:Rell	革新の鬨	カクシンノカチドキ	draft
+passive:Renekton	激情の支配	ゲキジョウノシハイ	draft
+passive:Rengar	見えざる襲撃者	ミエザルシュウゲキシャ	draft
+passive:Ryze	古代の呪術	コダイノジュジュツ	draft
+passive:Sejuani	極北の激憤	キョクホクノゲキフン	draft
+passive:Senna	魂の赦し	タマシイノユルシ	draft
+passive:Shen	内気功	ウチキコウ	draft
+passive:Sion	名誉ある死	メイヨアルシ	draft
+passive:Sivir	戦駆け	センカケ	draft
+passive:Skarner	響振動	ヒビキシンドウ	draft
+passive:Smolder	駆けだしドラゴン	カケダシドラゴン	draft
+passive:Soraka	救済の足音	キュウサイノアシオト	draft
+passive:Swain	恐襲の魔鴉	オソレカサネノマカラス	draft
+passive:Syndra	絶大なる魔力	ゼツダイナルマリョク	draft
+passive:TahmKench	舌慣らし	シタナラシ	draft
+passive:Talon	血塗られし慈悲	チヌラレシジヒ	draft
+passive:Thresh	魂の束縛	タマシイノソクバク	draft
+passive:Trundle	王への貢物	オウヘノミツギモノ	draft
+passive:Tryndamere	戦場の咆哮	センジョウノホウコウ	draft
+passive:Twitch	スゴイ毒ダ！	スゴイドクダ！	draft
+passive:Udyr	精霊の繋ぎ手	セイレイノツナギシュ	draft
+passive:Varus	復讐の化身	フクシュウノケシン	draft
+passive:Veigar	偉大なる悪の力	イダイナルアクノチカラ	draft
+passive:Velkoz	有機分解	ユウキブンカイ	draft
+passive:Vi	ケンカの作法	ケンカノサホウ	draft
+passive:Viego	王の支配	オウノシハイ	draft
+passive:Vladimir	真紅の盟約	シンクノメイヤク	draft
+passive:Volibear	無慈悲の嵐	ムジヒノアラシ	draft
+passive:Warwick	永遠の渇き	エイエンノカワキ	draft
+passive:XinZhao	不退転	フタイテン	draft
+passive:Yasuo	浪人道	ロウニンドウ	draft
+passive:Yone	狩鬼道	カリオニドウ	draft
+passive:Yorick	魂の導き手	タマシイノミチビキシュ	draft
+passive:Yunara	始まりの地への誓い	ハジマリノチヘノチカイ	draft
+passive:Zaahen	戦威修養	センイシュウヨウ	draft
+passive:Zed	弱者必衰	ジャクシャ必衰	draft
+passive:Zeri	生体バッテリー	セイタイバッテリー	draft
+passive:Zyra	茨の楽園	イバラノラクエン	draft
+rune:8000	栄華	エイガ	draft
+rune:8009	冷静沈着	レイセイチンチャク	draft
+rune:8010	征服者	セイフクシャ	draft
+rune:8014	最期の慈悲	サイゴノジヒ	draft
+rune:8017	切り崩し	キリクズシ	draft
+rune:8100	覇道	ハドウ	draft
+rune:8105	執拗な賞金首狩り	シツヨウナショウキンクビガリリ	draft
+rune:8106	至極の賞金首狩り	シゴクノショウキンクビガリリ	draft
+rune:8112	電撃	デンゲキ	draft
+rune:8126	追い打ち	オイウチ	draft
+rune:8128	魂の収穫	タマシイノシュウカク	draft
+rune:8135	貪欲な賞金首狩り	ドンヨクナショウキンクビガリリ	draft
+rune:8137	第六感	ダイロッカン	draft
+rune:8139	血の味わい	チノアジワイ	draft
+rune:8200	魔道	マドウ	draft
+rune:8210	至高	シコウ	draft
+rune:8214	エアリー召喚	エアリーショウカン	draft
+rune:8229	秘儀の彗星	ヒギノスイセイ	draft
+rune:8230	嵐乗りの勇躍	アラシノリノユウヤク	draft
+rune:8232	水走り	ミズハシリ	draft
+rune:8233	英気集中	エイキシュウチュウ	draft
+rune:8234	追い風	オイカゼ	draft
+rune:8236	強まる嵐	ツヨマルアラシ	draft
+rune:8237	追火	ツイヒ	draft
+rune:8242	気迫	キハク	draft
+rune:8299	背水の陣	ハイスイノジン	draft
+rune:8300	天啓	テンケイ	draft
+rune:8304	魔法の靴	マホウノクツ	draft
+rune:8316	なんでも屋	ナンデモヤ	draft
+rune:8347	宇宙の英知	ウチュウノエイチ	draft
+rune:8360	解放の魔導書	カイホウノマシルベショ	draft
+rune:8400	不滅	フメツ	draft
+rune:8410	疾駆	シック	draft
+rune:8429	心身調整	シンシンチョウセイ	draft
+rune:8437	不死者の握撃	フシシャノニギ撃	draft
+rune:8444	息継ぎ	イキツギ	draft
+rune:8446	打ちこわし	ウチコワシ	draft
+rune:8451	超成長	チョウセイチョウ	draft
+rune:8453	生気付与	セイキフヨ	draft
+rune:8463	生命の泉	セイメイノイズミ	draft
+rune:8992	死神の残り火	シニガミノノコリビ	draft
+rune:9101	体力吸収	タイリョクキュウシュウ	draft
+rune:9103	レジェンド: 血脈	レジェンド:ケチミャク	draft
+rune:9104	レジェンド: 迅速	レジェンド:ジンソク	draft
+rune:9111	凱旋	ガイセン	draft
+skill:AatroxE	影進撃	カゲシンゲキ	draft
+skill:AatroxW	炎獄の鎖	ホノオゴクノクサリ	draft
+skill:AhriQ	幻惑のオーブ	ゲンワクノオーブ	draft
+skill:AkaliE	翻身手裏剣	ホンシンシュリケン	draft
+skill:AkaliQ	五連苦無	ゴレンクナ	draft
+skill:AkaliR	完遂	カンスイ	draft
+skill:AkaliW	黄昏の帳	タソガレノトバリ	draft
+skill:AkshanQ	報復のブーメラン	ホウフクノブーメラン	draft
+skill:AkshanR	当然の報い	トウゼンノムクイ	draft
+skill:AkshanW	義賊の流儀	ギゾクノリュウギ	draft
+skill:AlistarE	踏破	トウハ	draft
+skill:AmbessaR	公開処刑	コウカイショケイ	draft
+skill:AmbessaW	断交	ダンコウ	draft
+skill:ApheliosE_ClientTooltipWrapper	武器キューシステム	ブキキューシステム	draft
+skill:ApheliosQ_ClientTooltipWrapper	武器ごとのスキル	ブキゴトノスキル	draft
+skill:ApheliosR	月光の祈り	ゲッコウノイノリ	draft
+skill:AspectOfTheCougar	クーガーの心	クーガーノココロ	draft
+skill:AurelionSolE	特異点	トクイテン	draft
+skill:AurelionSolQ	星炎の息吹	ホシエンノイブキ	draft
+skill:AurelionSolR#1	星の邂逅	ホシノカイコウ	draft
+skill:AurelionSolR#2	崩れ落つ天穹	クズレオツテン穹	draft
+skill:AurelionSolW	天空への飛翔	テンクウヘノヒショウ	draft
+skill:AuroraQ	折れ重なる魔法	オレカサナルマホウ	draft
+skill:AuroraR	世界の狭間	セカイノハザマ	draft
+skill:AuroraW	ベールを越えて	ベールヲコエテ	draft
+skill:AzirEWrapper	流砂の衝撃	リュウシャノショウゲキ	draft
+skill:AzirQWrapper	征服の勅命	セイフクノチョクメイ	draft
+skill:AzirR	皇帝の分砂嶺	コウテイノブンスナミネ	draft
+skill:AzirW	目覚めよ！	メザメヨ！	draft
+skill:BandageToss	絡みつく包帯	カラミツクホウタイ	draft
+skill:BardE	精霊の旅路	セイレイノタビジ	draft
+skill:BardQ	宇宙の法則	ウチュウノホウソク	draft
+skill:BardR	運命の調律	ウンメイノチョウリツ	draft
+skill:BardW	回復の遺物	カイフクノイブツ	draft
+skill:BelvethR	終わりなき晩餐	オワリナキバンサン	draft
+skill:BelvethW	天と地	テントチ	draft
+skill:BrandE	焼灼	ショウシャク	draft
+skill:BrandQ	焦炎	アセホノオ	draft
+skill:BrandR	業火	ゴウカ	draft
+skill:BrandW	烈火の柱	レッカノハシラ	draft
+skill:BraumE	不破の盾	フワノタテ	draft
+skill:BraumQ	冬の凍瘡	フユノトウソウ	draft
+skill:BraumRWrapper	氷河の裂溝	ヒョウガノ裂ミゾ	draft
+skill:BraumW	ワシに任せとけ！	ワシニマカセトケ！	draft
+skill:BriarE	呪福の叫び	ノロイフクノサケビ	draft
+skill:BriarR	迫りくる死	セマリクルシ	draft
+skill:BriarW#1	血の狂乱	チノキョウラン	draft
+skill:BriarW#2	衝動噛み	ショウドウカミ	draft
+skill:Bushwhack#1	虎挟み	トラハサミ	draft
+skill:CaitlynE	L-90 カリバーネット	L-90カリバーネット	draft
+skill:CarpetBomb	ワルキューレ機行	ワルキューレキクダリ	draft
+skill:CassiopeiaR	石化の魔眼	イシカノマメ	draft
+skill:CurseoftheSadMummy	めそめそミイラの呪い	メソメソミイラノノロイ	draft
+skill:DariusAxeGrabCone	捕縛	ホバク	draft
+skill:DariusCleave	皆殺しの斧	ミナゴロシノオノ	draft
+skill:DariusNoxianTacticsONH	脚削ぎ	アシソギ	draft
+skill:Deceive	幻惑	ゲンワク	draft
+skill:DianaOrbs	朧月の羽衣	オボロヅキノハゴロモ	draft
+skill:DianaQ	月影	ツキカゲ	draft
+skill:DianaR	崩月	クズレツキ	draft
+skill:DianaTeleport	月下美刃	ゲッカビハ	draft
+skill:DrMundoE	野蛮な痛み	ヤバンナイタミ	draft
+skill:DrMundoQ	骨切りノコギリ	ホネギリノコギリ	draft
+skill:DrMundoR	マキシマム投与	マキシマムトウヨ	draft
+skill:DrMundoW	心臓ビリビリ	シンゾウビリビリ	draft
+skill:DravenDoubleShot	薙ぎ払い	ナギハライ	draft
+skill:DravenFury	血の疼き	チノウズキ	draft
+skill:DravenRCast	死の車輪	シノシャリン	draft
+skill:DravenSpinning	回転斬斧	カイテンキオノ	draft
+skill:EliseHumanE#1	繭化	マユカ	draft
+skill:EliseHumanE#2	蜘蛛の糸	クモノイト	draft
+skill:EliseHumanQ#1	神経毒	シンケイドク	draft
+skill:EliseHumanQ#2	毒牙	ドクガ	draft
+skill:EliseHumanW#1	子蜘蛛爆弾	コクモバクダン	draft
+skill:EliseHumanW#2	猛食	モウショク	draft
+skill:EliseR	蜘蛛形態	クモケイタイ	draft
+skill:Feast	捕食	ホショク	draft
+skill:FerociousHowl	不屈の意志	フクツノイシ	draft
+skill:FiddleSticksE	刈り取り	カリトリ	draft
+skill:FiddleSticksW	豊かな収穫	ユタカナシュウカク	draft
+skill:Fling	すくい投げ	スクイナゲ	draft
+skill:GalioE	正義の鉄拳	セイギノテッケン	draft
+skill:GalioQ	戦の旋風	センノセンプウ	draft
+skill:GalioR	英雄降臨	エイユウコウリン	draft
+skill:GalioW	デュランドの守り	デュランドノモリ	draft
+skill:GangplankE	火薬樽	カヤクタル	draft
+skill:GangplankQWrapper	偽りの発砲	イツワリノハッポウ	draft
+skill:GangplankR	一斉砲撃	イッセイホウゲキ	draft
+skill:GangplankW	壊血病治癒	カイケツビョウチユ	draft
+skill:GarenQ	断固たる一撃	ダンコタルイチゲキ	draft
+skill:GarenR	デマーシアの正義	デマーシアノマサヨシ	draft
+skill:GarenW	勇気の護り	ユウキノマモリ	draft
+skill:GragasQ	タル転がし	タルコロガシ	draft
+skill:GragasR	ワシの奢りじゃ！	ワシノオゴリジャ！	draft
+skill:GragasW	飲みすぎ注意	ノミスギチュウイ	draft
+skill:GwenR	針仕事	ハリシゴト	draft
+skill:GwenW	聖なる霧	セイナルキリ	draft
+skill:Headbutt	頭突き	アタマツキ	draft
+skill:HeimerdingerE	CH-2超電磁グレネード	CH-2チョウデンジグレネード	draft
+skill:HeimerdingerQ	H-28G革新砲	H-28Gカクシンホウ	draft
+skill:HeimerdingerW	ヘクステック小型ロケット	ヘクステックコガタロケット	draft
+skill:HweiE	題材: 苦悩	ダイザイ:クノウ	draft
+skill:HweiQ	題材: 厄災	ダイザイ:ワザワイワザワイ	draft
+skill:HweiR	絶望の渦	ゼツボウノウズ	draft
+skill:HweiW	題材: 静謐	ダイザイ:セイヒツ	draft
+skill:IllaoiE	魂の試練	タマシイノシレン	draft
+skill:IllaoiQ	触手の鉄槌	ショクシュノテッツイ	draft
+skill:IllaoiR	信仰震	シンコウフ	draft
+skill:IllaoiW	過酷なる教訓	カコクナルキョウクン	draft
+skill:InsanityPotion	狂人のポーション	キョウジンノポーション	draft
+skill:IreliaE	無欠の連舞	ムケツノツレマイ	draft
+skill:IreliaQ	瞬刃	マドカハ	draft
+skill:IreliaR	先陣の刃	センジンノハ	draft
+skill:IreliaW	不屈の舞	フクツノマイ	draft
+skill:JackInTheBox	びっくり箱	ビックリバコ	draft
+skill:JarvanIVCataclysm	決戦場	ケッセンジョウ	draft
+skill:JarvanIVDemacianStandard	デマーシアの旗印	デマーシアノハタジルシ	draft
+skill:JavelinToss#1	槍投げ	ヤリナゲ	draft
+skill:JhinE	｢女神の抱擁｣	｢メガミノホウヨウ｣	draft
+skill:JhinQ	｢爆ぜ狂う果実｣	｢ハゼクルウカジツ｣	draft
+skill:JhinR	｢終演 -フィナーレ-｣	｢シュウエン-フィナーレ-｣	draft
+skill:JhinW	｢死者への狂奏曲｣	｢シシャヘノキョウソウキョク｣	draft
+skill:KSanteE	辰砂の足取り	タツスナノアシドリ	draft
+skill:KSanteQ	破撃のエントーフォ	ヤブ撃ノエントーフォ	draft
+skill:KSanteW	切り開く猛進	キリヒラクモウシン	draft
+skill:KaisaQ	イカシアの雨	イカシアノアメ	draft
+skill:KalistaExpungeWrapper	引き裂く遺恨	ヒキサクイコン	draft
+skill:KalistaMysticShot	貫魂の一投	ヌキタマシイノイットウ	draft
+skill:KalistaRx	宿命の呼び声	シュクメイノヨビゴエ	draft
+skill:KalistaW	執念の霊魂	シュウネンノレイコン	draft
+skill:KarmaQ	心炎	ココロエン	draft
+skill:KarmaSolKimShield	激励	ゲキレイ	draft
+skill:KarmaSpiritBind	魂縛	タマシイバク	draft
+skill:KarthusDefile	冒涜	ボウトク	draft
+skill:KarthusFallenOne	鎮魂歌	チンコンカ	draft
+skill:KarthusLayWasteA1	根絶やし	ネダヤシ	draft
+skill:KarthusWallOfPain	嘆きの壁	ナゲキノカベ	draft
+skill:KatarinaEWrapper	瞬歩	マドカフ	draft
+skill:KayleE	星炎の刃	ホシエンノハ	draft
+skill:KayleQ	裁きの射光	サバキノシャコウ	draft
+skill:KayleR	聖なる審判	セイナルシンパン	draft
+skill:KayleW	天の祝福	テンノシュクフク	draft
+skill:KaynE	影抜き	カゲヌキ	draft
+skill:KaynQ	飛影斬	ヒカゲキ	draft
+skill:KaynR	真影侵壊	シンエイ侵壊	draft
+skill:KaynW	刃影襲	ハカゲカサネ	draft
+skill:KennenBringTheLight	稲妻の奔流	イナヅマノホンリュウ	draft
+skill:KennenLightningRush	疾風迅雷	シップウジンライ	draft
+skill:KennenShurikenHurlMissile1	雷遁手裏剣	カミナリ遁シュリケン	draft
+skill:KennenShurikenStorm	雷撃の大嵐	ライゲキノオオアラシ	draft
+skill:KhazixQ	甘美なる恐怖	カンビナルキョウフ	draft
+skill:KhazixR	捕食の本能	ホショクノホンノウ	draft
+skill:KhazixW	ヴォイドの刺棘	ヴォイドノトゲトゲ	draft
+skill:KindredEWrapper	忍び寄る恐怖	シノビヨルキョウフ	draft
+skill:KindredQ	矢の輪舞	ヤノリンブ	draft
+skill:KindredR	羊の執行猶予	ヒツジノシッコウユウヨ	draft
+skill:KindredW	狼の激昂	オオカミノゲッコウ	draft
+skill:KledW	狂暴の宴	キョウボウノウタゲ	draft
+skill:KogMawBioArcaneBarrage	有機性魔力砲	ユウキセイマリョクホウ	draft
+skill:KogMawLivingArtillery	生体空撃砲	セイタイソラ撃ホウ	draft
+skill:KogMawQ	腐食粘液	フショクネンエキ	draft
+skill:KogMawVoidOoze	ヴォイド分泌液	ヴォイドブンピツエキ	draft
+skill:LeblancR	再演	サイエン	draft
+skill:LeeSinEOne#1	破風	ハフ	draft
+skill:LeeSinEOne#2	縛脚	バクアシ	draft
+skill:LeeSinQOne#1	響掌	ヒビキテノヒラ	draft
+skill:LeeSinQOne#2	共鳴撃	キョウメイ撃	draft
+skill:LeeSinR	龍の怒り	リュウノイカリ	draft
+skill:LeeSinWOne#1	守りの型	モリノカタ	draft
+skill:LeeSinWOne#2	鉄の意志	テツノイシ	draft
+skill:LilliaE	コロコロの種	コロコロノタネ	draft
+skill:LilliaQ	花開く風	ハナヒラクカゼ	draft
+skill:LilliaR	夢見の子守唄	ユメミノコモリウタ	draft
+skill:LockeE	灰塵の追撃	カイジンノツイゲキ	draft
+skill:LockeR	煉獄	レンゴク	draft
+skill:LucianR	二挺掃射	ニテイソウシャ	draft
+skill:MalzaharE	虚性侵蝕	ウロセイシンショク	draft
+skill:MaokaiE	苗木投げ	ナエギナゲ	draft
+skill:MaokaiQ	茨打ち	イバラウチ	draft
+skill:MaokaiR	大地の捕縛	ダイチノホバク	draft
+skill:MaokaiW	樹人の進撃	キジンノシンゲキ	draft
+skill:Meditate	明鏡止水	メイキョウシスイ	draft
+skill:MegaAdhesive	強力粘着剤	キョウリョクネンチャクザイ	draft
+skill:MelE	陽光の枷	ヨウコウノカセ	draft
+skill:MelQ	輝きの斉射	カガヤキノセイシャ	draft
+skill:MelR	黄金蝕	オウゴン蝕	draft
+skill:MelW	反駁	ハンバク	draft
+skill:MilioE	抱擁のぬくもり	ホウヨウノヌクモリ	draft
+skill:MilioR	生命の息吹	セイメイノイブキ	draft
+skill:MilioW	癒しの焚き火	イヤシノタキビ	draft
+skill:MissileBarrage	連発ミサイル	レンパツミサイル	draft
+skill:MonkeyKingDecoy	戦士の幻惑	センシノゲンワク	draft
+skill:MonkeyKingDoubleAttack	強棒打	ツヨボウダ	draft
+skill:MonkeyKingNimbus	乱像猿技	ランゾウサルワザ	draft
+skill:MonkeyKingSpinToWin	旋風猿舞	センプウサルマイ	draft
+skill:MordekaiserE	死の呪縛	シノジュバク	draft
+skill:MordekaiserQ	滅魂の一撃	メツタマシイノイチゲキ	draft
+skill:MordekaiserR	死の国	シノクニ	draft
+skill:MordekaiserW	不滅の鎧	フメツノヨロイ	draft
+skill:MorganaR	魂の足枷	タマシイノアシカセ	draft
+skill:MorganaW	苦悶の影	クモンノカゲ	draft
+skill:NaafiriE	獰猛なる刃	ドウモウナルハ	draft
+skill:NaafiriR	群れの呼び声	ムレノヨビゴエ	draft
+skill:NaafiriW	猟犬の追跡	リョウケンノツイセキ	draft
+skill:NamiE	潮使いの祝福	シオヅカイノシュクフク	draft
+skill:NamiQ	水の牢獄	ミズノロウゴク	draft
+skill:NamiR	海神の舞	ワタツミノマイ	draft
+skill:NamiW	潮の流れ	シオノナガレ	draft
+skill:NasusR	アヌビスの怒り	アヌビスノイカリ	draft
+skill:NautilusAnchorDrag	錨投げ	イカリナゲ	draft
+skill:NautilusGrandLine	爆雷発射	バクライハッシャ	draft
+skill:NautilusPiercingGaze	大海の激憤	タイカイノゲキフン	draft
+skill:NautilusSplashZone	粉砕水	フンサイスイ	draft
+skill:NeekoQ	弾ける花弁	ハジケルハナビラ	draft
+skill:NilahE	流撃	ナガレ撃	draft
+skill:NilahQ	形なき刃	カタチナキハ	draft
+skill:NilahW	歓喜のヴェール	カンキノヴェール	draft
+skill:NocturneDuskbringer	闇の手	ヤミノテ	draft
+skill:NocturneShroudofDarkness	漆黒の帳	シッコクノトバリ	draft
+skill:NocturneUnspeakableHorror	底知れぬ恐怖	ソコシレヌキョウフ	draft
+skill:NunuE	雪玉連射	ユキダマレンシャ	draft
+skill:NunuQ	丸かじり	マルカジリ	draft
+skill:NunuW	超特大の雪玉！	チョウトクダイノユキダマ！	draft
+skill:OlafAxeThrowCast	斧投げ	オノナゲ	draft
+skill:OlafFrenziedStrikes	根性比べ	コンジョウクラベ	draft
+skill:OlafRecklessStrike	捨て身切り	ステミギリ	draft
+skill:OrianaDissonanceCommand	オーダー: 乱磁場	オーダー:ランジバ	draft
+skill:OrianaIzunaCommand	オーダー: 攻撃	オーダー:コウゲキ	draft
+skill:OrianaRedactCommand	オーダー: 防御	オーダー:ボウギョ	draft
+skill:OrnnE	灼熱の突撃	シャクネツノトツゲキ	draft
+skill:OrnnQ	溶岩隆起	ヨウガンリュウキ	draft
+skill:OrnnR	鍛冶神の呼び声	タンヤシンノヨビゴエ	draft
+skill:OrnnW	ふいごの息	フイゴノイキ	draft
+skill:PantheonE	イージスの猛攻	イージスノモウコウ	draft
+skill:PantheonQ	彗星の槍	スイセイノヤリ	draft
+skill:PantheonR	偉大なる星路	イダイナルホシロ	draft
+skill:PantheonW	跳撃の盾	跳撃ノタテ	draft
+skill:PhosphorusBomb	閃光弾	センコウダン	draft
+skill:PoisonTrail	毒の軌跡	ドクノキセキ	draft
+skill:PoppyR	守護者の鉄鎚	シュゴシャノテツツチ	draft
+skill:PrimalSurge#1	高揚	コウヨウ	draft
+skill:Pulverize	圧砕	アッサイ	draft
+skill:PykeE	亡者の引き波	モウジャノヒキハ	draft
+skill:PykeR	水底の急襲	スイテイノキュウシュウ	draft
+skill:QiyanaE	俊烈	シュンレツ	draft
+skill:QiyanaQ#1	エレメントの怒り	エレメントノイカリ	draft
+skill:QiyanaQ#2	イシュタルの切先	イシュタルノキッサキ	draft
+skill:QiyanaR	天賦絢爛	テンプケンラン	draft
+skill:QiyanaW	大地の力	ダイチノチカラ	draft
+skill:QuinnE	飛翔撃	ヒショウ撃	draft
+skill:QuinnQ	暗闇の強襲	クラヤミノキョウシュウ	draft
+skill:QuinnR	相棒	アイボウ	draft
+skill:QuinnW	鷲の眼	ワシノメ	draft
+skill:RakanQ	キラリ羽根	キラリハネ	draft
+skill:RakanR	みんなオレに夢中	ミンナオレニムチュウ	draft
+skill:RakanW	華麗なる登場	カレイナルトウジョウ	draft
+skill:RekSaiE#1	激情の牙	ゲキジョウノキバ	draft
+skill:RekSaiE#2	掘削	クッサク	draft
+skill:RekSaiQ#1	女王の怒り	ジョオウノイカリ	draft
+skill:RekSaiQ#2	獲物定め	エモノサダメ	draft
+skill:RekSaiW#1	潜伏	センプク	draft
+skill:RekSaiW#2	襲撃	シュウゲキ	draft
+skill:RellE	重槍突貫	ジュウヤリトッカン	draft
+skill:RellQ	破鋼撃	ヤブハガネ撃	draft
+skill:RellR	磁気嵐流	ジキアラシリュウ	draft
+skill:RellW_Dismount	フェロマンシー: 装着	フェロマンシー:ソウチャク	draft
+skill:RenataQ	手荒い挨拶	テアライアイサツ	draft
+skill:RenataR	敵対的買収	テキタイテキバイシュウ	draft
+skill:RenataW	緊急支援	キンキュウシエン	draft
+skill:RenektonPreExecute	メッタ斬り	メッタキリ	draft
+skill:RenektonReignOfTheTyrant	セベクの怒り	セベクノイカリ	draft
+skill:RengarE	鉄球の投げ縄	テツダマノナゲナワ	draft
+skill:RengarQ	逆上	ギャクジョウ	draft
+skill:RengarR	狩猟本能	シュリョウホンノウ	draft
+skill:RengarW	狩りの雄叫び	カリノオタケビ	draft
+skill:RivenFeint	勇躍	ユウヤク	draft
+skill:RivenFengShuiEngine	追放者の剣	ツイホウシャノケン	draft
+skill:RivenMartyr	気功破	キコウヤブ	draft
+skill:RivenTriCleave	折れた翼	オレタツバサ	draft
+skill:SejuaniE	永久凍土	エイキュウトウド	draft
+skill:SejuaniQ	猪突凍進	チョトツコオススム	draft
+skill:SejuaniW	氷河の怒り	ヒョウガノイカリ	draft
+skill:SennaE	黒き霧の呪い	クロキキリノノロイ	draft
+skill:SennaW	最期の抱擁	サイゴノホウヨウ	draft
+skill:ShenE	殺気駆け	サッキカケ	draft
+skill:ShenQ	護刃招来	マモルハショウライ	draft
+skill:ShenR	瞬身護法	マドカミゴホウ	draft
+skill:ShenW	防人の帳	サキモリノトバリ	draft
+skill:ShyvanaR	龍の降臨	リュウノコウリン	draft
+skill:SionE	殺意の雄叫び	サツイノオタケビ	draft
+skill:SionQ	破滅の斧	ハメツノオノ	draft
+skill:SionR	猪突猛進	チョトツモウシン	draft
+skill:SionW	魂の炉心	タマシイノロシン	draft
+skill:SivirR	戦姫の号令	センヒメノゴウレイ	draft
+skill:SivirW	跳刃	跳ハ	draft
+skill:SkarnerE	イシュタルの衝動	イシュタルノショウドウ	draft
+skill:SkarnerQ#1	砕けし大地	クダケシダイチ	draft
+skill:SkarnerQ#2	大地の怒り	ダイチノイカリ	draft
+skill:SkarnerW	激震の砦	ゲキシンノトリデ	draft
+skill:SorakaE	星の静寂	ホシノセイジャク	draft
+skill:SorakaQ	星のささやき	ホシノササヤキ	draft
+skill:SorakaR	星に願いを	ホシニネガイヲ	draft
+skill:SorakaW	星霊の癒し	ホシレイノイヤシ	draft
+skill:SwainE	束縛の爪	ソクバクノツメ	draft
+skill:SwainQ	死の手	シノテ	draft
+skill:SwainR	魔帝戴冠	マミカドタイカン	draft
+skill:SwainW	帝国の眼	テイコクノメ	draft
+skill:SylasE#1	逃亡	トウボウ	draft
+skill:SylasE#2	拉致	ラチ	draft
+skill:SylasQ	鎖の鞭	クサリノムチ	draft
+skill:SylasR	乗っ取り	ノットリ	draft
+skill:SylasW	王殺し	オウコロシ	draft
+skill:SyndraE	闇の波導	ヤミノナミシルベ	draft
+skill:SyndraR	魔力の奔流	マリョクノホンリュウ	draft
+skill:TahmKenchE	ゆるゆる皮膜	ユルユルヒマク	draft
+skill:TahmKenchQ	味見	アジミ	draft
+skill:TahmKenchRWrapper	丸呑み	マルノミ	draft
+skill:TahmKenchW	川潜り	カワモグリ	draft
+skill:TalonE	暗殺者の跳躍	アンサツシャノチョウヤク	draft
+skill:TalonQ	ノクサスの刃	ノクサスノハ	draft
+skill:TalonW	飛燕手裏剣	ヒエンシュリケン	draft
+skill:TeemoE	毒たっぷり吹き矢	ドクタップリフキヤ	draft
+skill:TeemoQ	目つぶしダーツ	メツブシダーツ	draft
+skill:TeemoR	毒キノコ	ドクキノコ	draft
+skill:TeemoW	駆け足！	カケアシ！	draft
+skill:ThreshE	絶望の鎖	ゼツボウノクサリ	draft
+skill:ThreshQ	死の宣告	シノセンコク	draft
+skill:ThreshRPenta	魂の牢獄	タマシイノロウゴク	draft
+skill:ThreshW	嘆きの魂灯	ナゲキノタマシイトウ	draft
+skill:TrundleCircle	氷冷の柱	コオリヒヤノハシラ	draft
+skill:TrundlePain	暴虐なる搾取	ボウギャクナルサクシュ	draft
+skill:TrundleTrollSmash	咬み付き	カミツキ	draft
+skill:TryndamereQ	血の欲望	チノヨクボウ	draft
+skill:TryndamereW	嘲りの叫び	アザケリノサケビ	draft
+skill:TwitchVenomCask	コイツを食らエ！	コイツヲショクラエ！	draft
+skill:UdyrE	焔の猛進	ホノオノモウシン	draft
+skill:UdyrQ	野性の爪	ヤセイノツメ	draft
+skill:UdyrR	氷翼の嵐	コオリツバサノアラシ	draft
+skill:UdyrW	鉄の外皮	テツノガイヒ	draft
+skill:UndyingRage	不死の憤激	フシノフンゲキ	draft
+skill:VarusE	滅びの矢雨	ホロビノヤウ	draft
+skill:VarusQ	乾坤一擲	ケンコンイッテキ	draft
+skill:VarusR	穢れの連鎖	ケガレノレンサ	draft
+skill:VarusW	枯死の矢筒	コシノヤヅツ	draft
+skill:VelkozE	地殻砕裂	チカク砕裂	draft
+skill:VelkozQ	電離炸裂弾	デンリサクレツダン	draft
+skill:VelkozR	生体破壊光線	セイタイハカイコウセン	draft
+skill:VelkozW	ヴォイドの裂谷	ヴォイドノ裂タニ	draft
+skill:VexQ	無気力ショット	ムキリョクショット	draft
+skill:VexR	影法師	カゲボウシ	draft
+skill:ViE	無慈悲な連撃	ムジヒナレン撃	draft
+skill:ViQ	真っすぐいってぶっとばす	マッスグイッテブットバス	draft
+skill:ViR	突入捜査	トツニュウソウサ	draft
+skill:ViW	メッタ打ち	メッタウチ	draft
+skill:ViegoE	彷徨える苦悶	ホウコウエルクモン	draft
+skill:ViegoQ	滅びの王剣	ホロビノオウケン	draft
+skill:ViegoW	亡霊の嘆き	ボウレイノナゲキ	draft
+skill:VladimirE	血液奔流	ケツエキホンリュウ	draft
+skill:VladimirHemoplague	呪血の渦	ノロイチノウズ	draft
+skill:VladimirQ	吸血	キュウケツ	draft
+skill:VladimirSanguinePool	紅血の沼	ベニチノヌマ	draft
+skill:VolibearE	天破の一撃	テンヤブノイチゲキ	draft
+skill:VolibearQ	稲妻の猛攻	イナヅマノモウコウ	draft
+skill:VolibearR	嵐を起こす者	アラシヲオコスモノ	draft
+skill:VolibearW	激昂の斬撃	ゲッコウノキ撃	draft
+skill:WarwickE	怒りの咆哮	イカリノホウコウ	draft
+skill:WarwickQ	野獣の牙	ヤジュウノキバ	draft
+skill:WarwickR	絶狼牙連撃	ゼッオオカミキバレン撃	draft
+skill:WarwickW	血の追跡	チノツイセキ	draft
+skill:XinZhaoE	兵貴神速	ヘイキシンソク	draft
+skill:XinZhaoQ	三槍撃	サンヤリ撃	draft
+skill:XinZhaoR	三日月槍守	ミカヅキヤリモリ	draft
+skill:XinZhaoW	風成雷鳴	カザナシライメイ	draft
+skill:YasuoE	風薙ぎ	カゼナギ	draft
+skill:YasuoQ1Wrapper	抜刀	バットウ	draft
+skill:YasuoR	鬼哭啾々	キコクシュウシュウ	draft
+skill:YasuoW	風殺の壁	カゼヤノカベ	draft
+skill:YoneE	縛魂の解放	バクダマシイノカイホウ	draft
+skill:YoneQ	斬命刀	キイノチガタナ	draft
+skill:YoneR	冥封一閃	メイフウイッセン	draft
+skill:YoneW	霊断刀	レイダンガタナ	draft
+skill:YorickE	悲嘆の霧	ヒタンノキリ	draft
+skill:YorickQ	葬送	ソウソウ	draft
+skill:YorickR	嘆きの墓標	ナゲキノボヒョウ	draft
+skill:YorickW	屍の列	カバネノレツ	draft
+skill:YunaraE#1	カンメイの歩み	カンメイノアユミ	draft
+skill:YunaraE#2	触れ得ぬ影	フレエヌカゲ	draft
+skill:YunaraQ	精神修養	セイシンシュウヨウ	draft
+skill:YunaraR	自己超越	ジコチョウエツ	draft
+skill:YunaraW#1	裁きの弧	サバキノコ	draft
+skill:YunaraW#2	滅びの弧	ホロビノコ	draft
+skill:ZaahenE	絢爛たる進撃	ケンランタルシンゲキ	draft
+skill:ZaahenR	無慈悲なる裁き	ムジヒナルサバキ	draft
+skill:ZaahenW	戦慄の再臨	センリツノサイリン	draft
+skill:ZacE	ブッ飛びスライム	ブットビスライム	draft
+skill:ZedE	影薙ぎ	カゲナギ	draft
+skill:ZedQ	風魔手裏剣	カゼマシュリケン	draft
+skill:ZedR	死の刻印	シノコクイン	draft
+skill:ZedW	影分身	カゲブンシン	draft
+skill:ZyraE	捕縛の根	ホバクノネ	draft
+skill:ZyraQ	死華の棘	シハナノトゲ	draft
+skill:ZyraR	茨のゆりかご	イバラノユリカゴ	draft
+skill:ZyraW	狂い咲き	クルイザキ	draft
+skill:trundledesecrate	凍てつく大地	イテツクダイチ	draft
+skin:10001	白銀のケイル	ハクギンノケイル	draft
+skin:10003	至高のケイル	シコウノケイル	draft
+skin:10004	戦神ケイル	センシンケイル	draft
+skin:10005	審判者ケイル	シンパンシャケイル	draft
+skin:10006	エーテルの機翼ケイル	エーテルノキツバサケイル	draft
+skin:10007	Riot ケイル	Riotケイル	draft
+skin:10008	血涙の審問官ケイル	ケツルイノシンモンカンケイル	draft
+skin:10009	Pentakill ケイル	Pentakillケイル	draft
+skin:10015	PsyOps ケイル	PsyOpsケイル	draft
+skin:1002	赤ずきんアニーちゃん	アカズキンアニーチャン	draft
+skin:10024	龍殺しケイル	リュウゴロシケイル	draft
+skin:1003	不思議な国の姫アニー	フシギナクニノヒメアニー	draft
+skin:10033	Pentakill III: ロストチャプター ケイル	PentakillIII:ロストチャプターケイル	draft
+skin:10042	太陽を喰らいし者ケイル	タイヨウヲクライシシャケイル	draft
+skin:1005	氷炎のアニー	コオリエンノアニー	draft
+skin:10057	不滅の旅路ケイル	フメツノタビジケイル	draft
+skin:1006	取りかえっこアニー	トリカエッコアニー	draft
+skin:10066	荘厳の天球ケイル	ソウゴンノテンキュウケイル	draft
+skin:10067	プレステージ荘厳の天球ケイル	プレステージショウゴンノテンキュウケイル	draft
+skin:10078	精霊の花祭りケイル	セイレイノハナマツリケイル	draft
+skin:10088	クラシック創設者 白銀のケイル	クラシックソウセツシャハクギンノケイル	draft
+skin:101001	ルーンの眷属ゼラス	ルーンノケンゾクゼラス	draft
+skin:101003	焦炎魔人ゼラス	アセホノオマジンゼラス	draft
+skin:101004	砂漠の守護者ゼラス	サバクノシュゴシャゼラス	draft
+skin:101021	宇宙飛行士ゼラス	ウチュウヒコウシゼラス	draft
+skin:101032	蝕まれしペトリサイト ゼラス	ムシバマレシペトリサイトゼラス	draft
+skin:1011	超銀河アニー	チョウギンガアニー	draft
+skin:1013	月の聖獣アニー	ツキノヒジリジュウアニー	draft
+skin:102001	鋼の鱗シヴァーナ	ハガネノウロコシヴァーナ	draft
+skin:102002	龍骨の爪シヴァーナ	リュウボネノツメシヴァーナ	draft
+skin:102003	黒龍シヴァーナ	クロリュウシヴァーナ	draft
+skin:102004	氷龍シヴァーナ	コオリリュウシヴァーナ	draft
+skin:102005	Worlds 2014 シヴァーナ	Worlds2014シヴァーナ	draft
+skin:102006	超銀河シヴァーナ	チョウギンガシヴァーナ	draft
+skin:102008	滅びのシヴァーナ	ホロビノシヴァーナ	draft
+skin:102017	不滅の旅路シヴァーナ	フメツノタビジシヴァーナ	draft
+skin:103001	古王朝アーリ	コオウチョウアーリ	draft
+skin:103002	宵闇姫アーリ	ヨイヤミヒメアーリ	draft
+skin:103003	狐火娘アーリ	キツネビムスメアーリ	draft
+skin:103015	K/DA アーリ	K/DAアーリ	draft
+skin:103016	プレステージ K/DA アーリ	プレステージK/DAアーリ	draft
+skin:103017	古の賢樹アーリ	イニシエノケンジュアーリ	draft
+skin:103027	精霊の花祭りアーリ	セイレイノハナマツリアーリ	draft
+skin:103028	K/DA ALL OUT アーリ	K/DAALLOUTアーリ	draft
+skin:103042	盟約の魔女アーリ	メイヤクノマジョアーリ	draft
+skin:103085	覚醒せし伝説アーリ	カクセイセシデンセツアーリ	draft
+skin:103086	不滅なる伝説アーリ	フメツナルデンセツアーリ	draft
+skin:103088	精霊の花祭り 湯けむりアーリ	セイレイノハナマツリユケムリアーリ	draft
+skin:103089	精霊の花祭り 湯けむり 月夜のアーリ	セイレイノハナマツリユケムリツキヨノアーリ	draft
+skin:103097	K/DA FIRESTARTER アーリ	K/DAFIRESTARTERアーリ	draft
+skin:1031	恐怖の夜アニー	キョウフノヨルアニー	draft
+skin:1040	冬の祝福アニー	フユノシュクフクアニー	draft
+skin:104001	傭兵グレイブス	ヨウヘイグレイブス	draft
+skin:104002	脱獄グレイブス	ダツゴクグレイブス	draft
+skin:104004	Riot グレイブス	Riotグレイブス	draft
+skin:104006	殺し屋グレイブス	コロシヤグレイブス	draft
+skin:104007	雪遊びグレイブス	ユキアソビグレイブス	draft
+skin:104014	勝利の栄光グレイブス	ショウリノエイコウグレイブス	draft
+skin:104035	光の番人グレイブス	ヒカリノバンニングレイブス	draft
+skin:104042	EDG グレイブス	EDGグレイブス	draft
+skin:104045	磁器グレイブス	ジキグレイブス	draft
+skin:105003	漁師フィズ	リョウシフィズ	draft
+skin:105009	超銀河フィズ	チョウギンガフィズ	draft
+skin:105010	オメガ小隊フィズ	オメガショウタイフィズ	draft
+skin:105016	ちび悪魔フィズ	チビアクマフィズ	draft
+skin:105026	宇宙飛行士フィズ	ウチュウヒコウシフィズ	draft
+skin:105035	雨の導き手フィズ	アメノミチビキシュフィズ	draft
+skin:106001	雷帝ボリベア	カミナリミカドボリベア	draft
+skin:106002	北方戦線の雷嵐ボリベア	ホッポウセンセンノカミナリアラシボリベア	draft
+skin:106004	ボリベア警部	ボリベアケイブ	draft
+skin:106006	千刺の熊	セントゲノクマ	draft
+skin:106007	双嵐龍ボリベア	ソウアラシリュウボリベア	draft
+skin:106009	プレステージ双嵐龍ボリベア	プレステージソウアラシリュウボリベア	draft
+skin:106019	墨影のボリベア	ボクカゲノボリベア	draft
+skin:106029	精霊の花祭り 湯けむりボリベア	セイレイノハナマツリユケムリボリベア	draft
+skin:107003	SSW レンガー	SSWレンガー	draft
+skin:107023	砂漠の守護者レンガー	サバクノシュゴシャレンガー	draft
+skin:107030	光の番人レンガー	ヒカリノバンニンレンガー	draft
+skin:107049	勝利の栄光レンガー	ショウリノエイコウレンガー	draft
+skin:110001	光のクリスタル ヴァルス	ヒカリノクリスタルヴァルス	draft
+skin:110003	極寒の工作員ヴァルス	ゴッカンノコウサクインヴァルス	draft
+skin:110004	愛の狩人ヴァルス	アイノカリュウドヴァルス	draft
+skin:110005	閃弓ヴァルス	閃ユミヴァルス	draft
+skin:110007	覇者ヴァルス	ハシャヴァルス	draft
+skin:110009	地獄の業火ヴァルス	ジゴクノゴウカヴァルス	draft
+skin:11001	暗殺者マスター・イー	アンサツシャマスター・イー	draft
+skin:110016	PROJECT: Varus	PROJECT:Varus	draft
+skin:110017	宇宙の狩人ヴァルス	ウチュウノカリュウドヴァルス	draft
+skin:11002	選ばれしマスター・イー	エラバレシマスター・イー	draft
+skin:110034	荒野のヴァルス	アラノノヴァルス	draft
+skin:110053	荘厳の天球ヴァルス	ソウゴンノテンキュウヴァルス	draft
+skin:11006	ヘッドハンター マスター・イー金の斬撃	ヘッドハンターマスター・イーキンノキ撃	draft
+skin:110060	精霊の花祭りヴァルス	セイレイノハナマツリヴァルス	draft
+skin:110069	T1 ヴァルス	T1ヴァルス	draft
+skin:11007	ヘッドハンター マスター・イー蒼の斬撃	ヘッドハンターマスター・イーアオノキ撃	draft
+skin:11008	ヘッドハンター マスター・イー紅の斬撃	ヘッドハンターマスター・イーベニノキ撃	draft
+skin:11009	PROJECT: Yi	PROJECT:Yi	draft
+skin:11010	宇宙の剣客マスター・イー	ウチュウノケンキャクマスター・イー	draft
+skin:11011	悠久の剣マスター・イー	ユウキュウノケンマスター・イー	draft
+skin:11017	雪だるま・イー	ユキダルマ・イー	draft
+skin:11033	PsyOps マスター・イー	PsyOpsマスター・イー	draft
+skin:11052	精霊の花祭りマスター・イー	セイレイノハナマツリマスター・イー	draft
+skin:11053	プレステージ精霊の花祭りマスター・イー	プレステージセイレイノハナマツリマスター・イー	draft
+skin:11089	墨影のマスター・イー	ボクカゲノマスター・イー	draft
+skin:11096	天なる龍マスター・イー	テンナルリュウマスター・イー	draft
+skin:111001	深海底の主ノーチラス	フカウミソコノシュノーチラス	draft
+skin:111002	地底の支配者ノーチラス	チテイノシハイシャノーチラス	draft
+skin:111004	番人ノーチラス	バンニンノーチラス	draft
+skin:111005	天地の破壊者ノーチラス	テンチノハカイシャノーチラス	draft
+skin:111006	覇者ノーチラス	ハシャノーチラス	draft
+skin:111009	山海絵巻伝ノーチラス	サンカイエマキデンノーチラス	draft
+skin:111018	恐怖の夜ノーチラス	キョウフノヨルノーチラス	draft
+skin:111027	宇宙の勇士ノーチラス	ウチュウノユウシノーチラス	draft
+skin:11106	勝利の栄光マスター・イー	ショウリノエイコウマスター・イー	draft
+skin:11116	PROJECT: Command Line Yi	PROJECT:CommandLineYi	draft
+skin:112003	創造主ビクター	ソウゾウヌシビクター	draft
+skin:112004	死の契りビクター	シノチギリビクター	draft
+skin:112005	PsyOps ビクター	PsyOpsビクター	draft
+skin:112014	荒野のビクター	アラノノビクター	draft
+skin:112024	Arcane 救世主ビクター	Arcaneキュウセイシュビクター	draft
+skin:112025	機械文明の先触れビクター	キカイブンメイノサキブレビクター	draft
+skin:113001	猪武者セジュアニ	イノシシムシャセジュアニ	draft
+skin:113002	闇騎士セジュアニ	ヤミキシセジュアニ	draft
+skin:113003	伝統的な衣装セジュアニ	デントウテキナイショウセジュアニ	draft
+skin:113004	熊乗り兵士セジュアニ	クマノリヘイシセジュアニ	draft
+skin:113006	野獣を狩る者セジュアニ	ヤジュウヲカルモノセジュアニ	draft
+skin:113007	暁の追撃者セジュアニ	アカツキノツイゲキシャセジュアニ	draft
+skin:113008	爆発花火セジュアニ	バクハツハナビセジュアニ	draft
+skin:113016	PROJECT: Sejuani	PROJECT:Sejuani	draft
+skin:113036	勝利の栄光セジュアニ	ショウリノエイコウセジュアニ	draft
+skin:113048	パグ使いセジュアニ	パグヅカイセジュアニ	draft
+skin:114002	闇夜の凶刃フィオラ	ヤミヨノキョウジンフィオラ	draft
+skin:114003	フィオラ先生	フィオラセンセイ	draft
+skin:114004	PROJECT: Fiora	PROJECT:Fiora	draft
+skin:114022	天翔の剣フィオラ	アマガケノケンフィオラ	draft
+skin:114023	愛の純剣フィオラ	アイノジュンケンフィオラ	draft
+skin:114031	iG フィオラ	iGフィオラ	draft
+skin:114050	月の聖獣フィオラ	ツキノヒジリジュウフィオラ	draft
+skin:114051	プレステージ月の聖獣フィオラ	プレステージツキノヒジリジュウフィオラ	draft
+skin:114060	魅惑の魔女フィオラ	ミワクノマジョフィオラ	draft
+skin:114069	妖精の王宮フィオラ	ヨウセイノオウキュウフィオラ	draft
+skin:114080	龍術師フィオラ	リュウジュツシフィオラ	draft
+skin:114098	勝利の栄光フィオラ	ショウリノエイコウフィオラ	draft
+skin:115001	狂気の化学者ジグス	キョウキノカガクシャジグス	draft
+skin:115002	ジグス少佐	ジグスショウサ	draft
+skin:115004	雪遊びジグス	ユキアソビジグス	draft
+skin:115005	魔紋を極めしジグス	マモンヲキワメシジグス	draft
+skin:115043	爆発花火ジグス	バクハツハナビジグス	draft
+skin:117001	ほろ苦ルル	ホロニガルル	draft
+skin:117003	龍使いルル	リュウヅカイルル	draft
+skin:117004	冬の奇跡ルル	フユノキセキルル	draft
+skin:117014	宇宙の魔女ルル	ウチュウノマジョルル	draft
+skin:117056	妖精の王宮ルル	ヨウセイノオウキュウルル	draft
+skin:119001	魂の死神ドレイヴン	タマシイノシニガミドレイヴン	draft
+skin:119002	剣闘士ドレイヴン	ケントウシドレイヴン	draft
+skin:119005	野獣を狩る者ドレイヴン	ヤジュウヲカルモノドレイヴン	draft
+skin:119013	三国機兵ドレイヴン	サンコクキヘイドレイヴン	draft
+skin:119020	滅びのドレイヴン	ホロビノドレイヴン	draft
+skin:119039	恐怖の夜ドレイヴン	キョウフノヨルドレイヴン	draft
+skin:119058	最後の清算ドレイヴン	サイゴノセイサンドレイヴン	draft
+skin:119068	勝利の栄光ドレイヴン	ショウリノエイコウドレイヴン	draft
+skin:120001	血塗られた騎士ヘカリム	チヌラレタキシヘカリム	draft
+skin:120002	死神ヘカリム	シニガミヘカリム	draft
+skin:120003	首なし騎士ヘカリム	クビナシキシヘカリム	draft
+skin:120005	古の賢樹ヘカリム	イニシエノケンジュヘカリム	draft
+skin:120006	天地の破壊者ヘカリム	テンチノハカイシャヘカリム	draft
+skin:120008	荒野のヘカリム	アラノノヘカリム	draft
+skin:12001	黒毛アリスター	クロゲアリスター	draft
+skin:120014	宇宙の騎兵ヘカリム	ウチュウノキヘイヘカリム	draft
+skin:12002	金毛アリスター	キムモウアリスター	draft
+skin:12003	闘牛士アリスター	トウギュウシアリスター	draft
+skin:120031	冬の祝福ヘカリム	フユノシュクフクヘカリム	draft
+skin:12004	巨大角戦士アリスター	キョダイカクセンシアリスター	draft
+skin:120041	混沌の闇ヘカリム	コントンノヤミヘカリム	draft
+skin:12005	拘束不能アリスター	コウソクフノウアリスター	draft
+skin:12006	地獄の業火アリスター	ジゴクノゴウカアリスター	draft
+skin:12008	略奪者アリスター	リャクダツシャアリスター	draft
+skin:12009	SKT T1 アリスター	SKTT1アリスター	draft
+skin:12020	覇者アリスター	ハシャアリスター	draft
+skin:12022	漆黒の霧氷アリスター	シッコクノムヒョウアリスター	draft
+skin:12029	月の聖獣アリスター	ツキノヒジリジュウアリスター	draft
+skin:12040	古の賢樹アリスター	イニシエノケンジュアリスター	draft
+skin:12049	黒毛アリスター モダン	クロゲアリスターモダン	draft
+skin:121002	砂漠の守護者カ＝ジックス	サバクノシュゴシャカ＝ジックス	draft
+skin:121003	死の華カ＝ジックス	シノハナカ＝ジックス	draft
+skin:121011	Worlds 2018 カ＝ジックス	Worlds2018カ＝ジックス	draft
+skin:121069	月の守護者カ＝ジックス	ツキノシュゴシャカ＝ジックス	draft
+skin:122001	ダリウス卿	ダリウスキョウ	draft
+skin:122002	バイオ戦士ダリウス	バイオセンシダリウス	draft
+skin:122005	鍛冶屋特製ダリウス ブラックアイアン	カジヤトクセイダリウスブラックアイアン	draft
+skin:122006	鍛冶屋特製ダリウス ブロンズ	カジヤトクセイダリウスブロンズ	draft
+skin:122007	鍛冶屋特製ダリウス カッパー	カジヤトクセイダリウスカッパー	draft
+skin:122015	神なる王ダリウス	カミナルオウダリウス	draft
+skin:122016	荒野のダリウス	アラノノダリウス	draft
+skin:122024	月の聖獣ダリウス	ツキノヒジリジュウダリウス	draft
+skin:122043	精霊の花祭りダリウス	セイレイノハナマツリダリウス	draft
+skin:122054	磁器ダリウス	ジキダリウス	draft
+skin:122064	天与の神なる王ダリウス	テンヨノカミナルオウダリウス	draft
+skin:122065	プレステージ凱旋将軍ダリウス	プレステージガイセンショウグンダリウス	draft
+skin:122067	三国機兵ダリウス	サンコクキヘイダリウス	draft
+skin:126003	孤高のジェイス	ココウノジェイス	draft
+skin:126024	Arcane 発明家ジェイス	Arcaneハツメイカジェイス	draft
+skin:126025	至高のゲーム ジェイス	シコウノゲームジェイス	draft
+skin:126034	T1 ジェイス	T1ジェイス	draft
+skin:126035	Arcane サバイバー ジェイス	Arcaneサバイバージェイス	draft
+skin:126036	プレステージ T1 ジェイス	プレステージT1ジェイス	draft
+skin:126038	新春の花弁ジェイス	シンシュンノハナビラジェイス	draft
+skin:127001	血塗られた石晶リサンドラ	チヌラレタイシアキラリサンドラ	draft
+skin:127002	ツルギの女王リサンドラ	ツルギノジョオウリサンドラ	draft
+skin:127004	盟約の魔女リサンドラ	メイヤクノマジョリサンドラ	draft
+skin:127012	暗黒の宇宙リサンドラ	アンコクノウチュウリサンドラ	draft
+skin:127023	磁器リサンドラ	ジキリサンドラ	draft
+skin:127033	プレステージ磁器リサンドラ	プレステージジキリサンドラ	draft
+skin:13001	若き日のライズ	ワカキヒノライズ	draft
+skin:13002	部族民ライズ	ブゾクミンライズ	draft
+skin:13004	達成者ライズ	タッセイシャライズ	draft
+skin:13005	ライズ教授	ライズキョウジュ	draft
+skin:13007	闇のクリスタル ライズ	ヤミノクリスタルライズ	draft
+skin:13008	海賊ライズ	カイゾクライズ	draft
+skin:13009	白ひげライズ	シロヒゲライズ	draft
+skin:13010	SKT T1 ライズ	SKTT1ライズ	draft
+skin:13011	Worlds 2019 ライズ	Worlds2019ライズ	draft
+skin:13013	砂漠の守護者ライズ	サバクノシュゴシャライズ	draft
+skin:131001	闇の戦乙女ダイアナ	ヤミノセンオトメダイアナ	draft
+skin:131002	月の女神ダイアナ	ツキノメガミダイアナ	draft
+skin:131003	地獄の業火ダイアナ	ジゴクノゴウカダイアナ	draft
+skin:131018	龍殺しダイアナ	リュウゴロシダイアナ	draft
+skin:131027	光の番人ダイアナ	ヒカリノバンニンダイアナ	draft
+skin:131037	爆発花火ダイアナ	バクハツハナビダイアナ	draft
+skin:131047	冬の祝福ダイアナ	フユノシュクフクダイアナ	draft
+skin:131054	天なる龍ダイアナ	テンナルリュウダイアナ	draft
+skin:131064	暗黒の宇宙ダイアナ	アンコクノウチュウダイアナ	draft
+skin:131065	プレステージ暗黒の宇宙ダイアナ	プレステージアンコクノウチュウダイアナ	draft
+skin:131076	永遠なる神髄ダイアナ	エイエンナルシンズイダイアナ	draft
+skin:131077	世界を覆う月 永遠なる神髄ダイアナ	セカイヲオオウツキエイエンナルシンズイダイアナ	draft
+skin:133001	不死鳥クイン	フシチョウクイン	draft
+skin:133003	海賊クイン	カイゾククイン	draft
+skin:133004	愛の狩人クイン	アイノカリュウドクイン	draft
+skin:133005	番人クイン	バンニンクイン	draft
+skin:133024	PROJECT: Quinn	PROJECT:Quinn	draft
+skin:134001	正義の執行者シンドラ	セイギノシッコウシャシンドラ	draft
+skin:134004	雪遊びシンドラ	ユキアソビシンドラ	draft
+skin:134005	SKT T1 シンドラ	SKTT1シンドラ	draft
+skin:134016	枯朽の薔薇シンドラ	枯朽ノバラシンドラ	draft
+skin:134025	魅惑の魔女シンドラ	ミワクノマジョシンドラ	draft
+skin:134044	精霊の花祭りシンドラ	セイレイノハナマツリシンドラ	draft
+skin:134054	盟約の魔女シンドラ	メイヤクノマジョシンドラ	draft
+skin:134065	点心の天使シンドラ	テンシンノテンシシンドラ	draft
+skin:136001	死灰の化身オレリオン・ソル	シカイノケシンオレリオン・ソル	draft
+skin:136011	豪嵐龍オレリオン・ソル	ゴウアラシリュウオレリオン・ソル	draft
+skin:136021	墨影のオレリオン・ソル	ボクカゲノオレリオン・ソル	draft
+skin:136031	磁器の守護者オレリオン・ソル	ジキノシュゴシャオレリオン・ソル	draft
+skin:136038	天の創造者 磁器オレリオン・ソル	テンノソウゾウシャジキオレリオン・ソル	draft
+skin:14003	木こりサイオン	キコリサイオン	draft
+skin:14004	戦争狂サイオン	センソウキョウサイオン	draft
+skin:14014	天地の破壊者サイオン	テンチノハカイシャサイオン	draft
+skin:14022	漆黒の霧氷サイオン	シッコクノムヒョウサイオン	draft
+skin:14030	荒野のサイオン	アラノノサイオン	draft
+skin:14040	宇宙の勇士サイオン	ウチュウノユウシサイオン	draft
+skin:14049	最後の清算サイオン	サイゴノセイサンサイオン	draft
+skin:14050	ピザ職人サイオン	ピザショクニンサイオン	draft
+skin:141008	混沌の闇ケイン	コントンノヤミケイン	draft
+skin:141009	プレステージ混沌の闇ケイン	プレステージコントンノヤミケイン	draft
+skin:141020	HEARTSTEEL ケイン	HEARTSTEELケイン	draft
+skin:141032	HEARTSTEEL Live My Life ケイン	HEARTSTEELLiveMyLifeケイン	draft
+skin:142018	魔紋使いゾーイ	マモンヅカイゾーイ	draft
+skin:142019	プレステージ魔紋使いゾーイ	プレステージマモンヅカイゾーイ	draft
+skin:142020	EDG ゾーイ	EDGゾーイ	draft
+skin:142022	冬の祝福ゾーイ	フユノシュクフクゾーイ	draft
+skin:142043	プレステージ永遠なる神髄ゾーイ	プレステージエイエンナルシンズイゾーイ	draft
+skin:143001	灼熱華ザイラ	シャクネツハナザイラ	draft
+skin:143002	茨憑きザイラ	イバラ憑キザイラ	draft
+skin:143003	SKT T1 ザイラ	SKTT1ザイラ	draft
+skin:143004	龍の魔女ザイラ	リュウノマジョザイラ	draft
+skin:143005	盟約の魔女ザイラ	メイヤクノマジョザイラ	draft
+skin:143006	プレステージ盟約の魔女ザイラ	プレステージメイヤクノマジョザイラ	draft
+skin:143007	水晶の薔薇ザイラ	スイショウノバラザイラ	draft
+skin:143036	神話創生ザイラ	シンワソウセイザイラ	draft
+skin:143064	精霊の花祭りザイラ	セイレイノハナマツリザイラ	draft
+skin:145001	弾銃機天カイ＝サ	タマジュウキテンカイ＝サ	draft
+skin:145014	K/DA カイ＝サ	K/DAカイ＝サ	draft
+skin:145015	プレステージ K/DA カイ＝サ	プレステージK/DAカイ＝サ	draft
+skin:145016	iG カイ＝サ	iGカイ＝サ	draft
+skin:145026	K/DA ALL OUT カイ＝サ	K/DAALLOUTカイ＝サ	draft
+skin:145027	プレステージ K/DA ALL OUT カイ＝サ	プレステージK/DAALLOUTカイ＝サ	draft
+skin:145029	礁湖龍カイ＝サ	礁ミズウミリュウカイ＝サ	draft
+skin:145048	墨影のカイ＝サ	ボクカゲノカイ＝サ	draft
+skin:145059	天なる龍カイ＝サ	テンナルリュウカイ＝サ	draft
+skin:145070	覚醒せし伝説カイ＝サ	カクセイセシデンセツカイ＝サ	draft
+skin:145071	不滅なる伝説カイ＝サ	フメツナルデンセツカイ＝サ	draft
+skin:145083	K/DA FIRESTARTER カイ＝サ	K/DAFIRESTARTERカイ＝サ	draft
+skin:147001	K/DA ALL OUT セラフィーン インディー	K/DAALLOUTセラフィーンインディー	draft
+skin:147002	K/DA ALL OUT セラフィーン ライジングスター	K/DAALLOUTセラフィーンライジングスター	draft
+skin:147003	K/DA ALL OUT セラフィーン スーパースター	K/DAALLOUTセラフィーンスーパースター	draft
+skin:147004	麗しの不死鳥セラフィーン	ウルワシノフシチョウセラフィーン	draft
+skin:147024	妖精の王宮セラフィーン	ヨウセイノオウキュウセラフィーン	draft
+skin:147050	点心の天使セラフィーン	テンシンノテンシセラフィーン	draft
+skin:147059	爆発花火セラフィーン	バクハツハナビセラフィーン	draft
+skin:147068	T1 セラフィーン	T1セラフィーン	draft
+skin:150001	怪獣ナー	カイジュウナー	draft
+skin:150003	雪遊びナー	ユキアソビナー	draft
+skin:15001	戦姫シヴィア	センヒメシヴィア	draft
+skin:150013	超銀河ナー	チョウギンガナー	draft
+skin:150014	SSG ナー	SSGナー	draft
+skin:150015	宇宙飛行士ナー	ウチュウヒコウシナー	draft
+skin:15002	超一流女優シヴィア	チョウイチリュウジョユウシヴィア	draft
+skin:150022	古の賢樹ナー	イニシエノケンジュナー	draft
+skin:15003	狩人シヴィア	カリュウドシヴィア	draft
+skin:15004	盗賊の頭シヴィア	トウゾクノアタマシヴィア	draft
+skin:150041	T1 ナー	T1ナー	draft
+skin:15005	PAX シヴィア	PAXシヴィア	draft
+skin:15006	吹雪のシヴィア	フブキノシヴィア	draft
+skin:15007	番人シヴィア	バンニンシヴィア	draft
+skin:15008	勝利の栄光シヴィア	ショウリノエイコウシヴィア	draft
+skin:15009	ネオPAX シヴィア	ネオPAXシヴィア	draft
+skin:15010	宅配ピザ シヴィア	タクハイピザシヴィア	draft
+skin:15050	神話創生シヴィア	シンワソウセイシヴィア	draft
+skin:15051	プレステージ神話創生シヴィア	プレステージシンワソウセイシヴィア	draft
+skin:15061	原始の襲撃シヴィア	ゲンシノシュウゲキシヴィア	draft
+skin:15072	PROJECT: Sivir	PROJECT:Sivir	draft
+skin:154001	特殊兵器ザック	トクシュヘイキザック	draft
+skin:154006	SKT T1 ザック	SKTT1ザック	draft
+skin:154014	荘厳の天球ザック	ソウゴンノテンキュウザック	draft
+skin:157001	荒野のヤスオ	アラノノヤスオ	draft
+skin:157002	PROJECT: Yasuo	PROJECT:Yasuo	draft
+skin:157009	混沌の闇ヤスオ	コントンノヤミヤスオ	draft
+skin:157018	True Damage ヤスオ	TrueDamageヤスオ	draft
+skin:157035	プレステージ True Damage ヤスオ	プレステージTrueDamageヤスオ	draft
+skin:157036	精霊の花祭りヤスオ	セイレイノハナマツリヤスオ	draft
+skin:157045	海の守り人ヤスオ	ウミノモリジンヤスオ	draft
+skin:157054	真理龍ヤスオ	シンリリュウヤスオ	draft
+skin:157055	夢幻龍ヤスオ	ムゲンリュウヤスオ	draft
+skin:157056	墨影のヤスオ	ボクカゲノヤスオ	draft
+skin:157057	プレステージ墨影のヤスオ	プレステージスミカゲノヤスオ	draft
+skin:157068	予見されし未来ヤスオ	ヨケンサレシミライヤスオ	draft
+skin:157087	創世の混沌の闇ヤスオ	ソウセイノコントンノヤミヤスオ	draft
+skin:157088	新春の花弁ヤスオ	シンシュンノハナビラヤスオ	draft
+skin:157097	True Damage Know My Name ヤスオ	TrueDamageKnowMyNameヤスオ	draft
+skin:16001	森の精霊ソラカ	モリノセイレイソラカ	draft
+skin:16002	神聖なるソラカ	シンセイナルソラカ	draft
+skin:16003	白魔道士ソラカ	ハクマドウシソラカ	draft
+skin:16004	死神ソラカ	シニガミソラカ	draft
+skin:16005	バナナ団ソラカ	バナナダンソラカ	draft
+skin:16009	冬の奇跡ソラカ	フユノキセキソラカ	draft
+skin:16015	秩序の光ソラカ	チツジョノヒカリソラカ	draft
+skin:16016	混沌の闇ソラカ	コントンノヤミソラカ	draft
+skin:16027	精霊の花祭りソラカ	セイレイノハナマツリソラカ	draft
+skin:16037	不滅の旅路ソラカ	フメツノタビジソラカ	draft
+skin:16044	妖精の王宮ソラカ	ヨウセイノオウキュウソラカ	draft
+skin:161004	地獄の業火ヴェル＝コズ	ジゴクノゴウカヴェル＝コズ	draft
+skin:161011	漆黒の霧氷ヴェル＝コズ	シッコクノムヒョウヴェル＝コズ	draft
+skin:163002	SSG タリヤ	SSGタリヤ	draft
+skin:163024	デュランドの英雄タリヤ	デュランドノエイユウタリヤ	draft
+skin:164002	盟約の魔女カミール	メイヤクノマジョカミール	draft
+skin:164010	iG カミール	iGカミール	draft
+skin:164021	強襲指揮官カミール	キョウシュウシキカンカミール	draft
+skin:164031	冬の祝福カミール	フユノシュクフクカミール	draft
+skin:164032	プレステージ冬の祝福カミール	プレステージフユノシュクフクカミール	draft
+skin:164044	新春の花弁カミール	シンシュンノハナビラカミール	draft
+skin:166010	水晶の薔薇アクシャン	スイショウノバラアクシャン	draft
+skin:166020	三徳のアクシャン	サントクノアクシャン	draft
+skin:166021	荒野のアクシャン	アラノノアクシャン	draft
+skin:17002	偵察兵ティーモ	テイサツヘイティーモ	draft
+skin:17004	宇宙飛行士ティーモ	ウチュウヒコウシティーモ	draft
+skin:17008	オメガ小隊ティーモ	オメガショウタイティーモ	draft
+skin:17014	ちび悪魔ティーモ	チビアクマティーモ	draft
+skin:17025	精霊の花祭りティーモ	セイレイノハナマツリティーモ	draft
+skin:17027	プレステージ精霊の花祭りティーモ	プレステージセイレイノハナマツリティーモ	draft
+skin:17037	爆発花火ティーモ	バクハツハナビティーモ	draft
+skin:17054	精霊の花祭り 湯けむりティーモ	セイレイノハナマツリユケムリティーモ	draft
+skin:18001	Riotガール トリスターナ	Riotガールトリスターナ	draft
+skin:18002	可愛いエルフ トリスターナ	カワイイエルフトリスターナ	draft
+skin:18003	消防士トリスターナ	ショウボウシトリスターナ	draft
+skin:18004	ゲリラ兵トリスターナ	ゲリラヘイトリスターナ	draft
+skin:18005	女海賊トリスターナ	ジョカイゾクトリスターナ	draft
+skin:18010	龍使いトリスターナ	リュウヅカイトリスターナ	draft
+skin:18011	魅惑の魔女トリスターナ	ミワクノマジョトリスターナ	draft
+skin:18012	オメガ小隊トリスターナ	オメガショウタイトリスターナ	draft
+skin:18024	ちび魔トリスターナ	チビマトリスターナ	draft
+skin:18041	爆発花火トリスターナ	バクハツハナビトリスターナ	draft
+skin:18051	精霊の花祭りトリスターナ	セイレイノハナマツリトリスターナ	draft
+skin:18061	妖精の王宮トリスターナ	ヨウセイノオウキュウトリスターナ	draft
+skin:18070	雨の導き手トリスターナ	アメノミチビキシュトリスターナ	draft
+skin:18079	覚醒せし伝説トリスターナ	カクセイセシデンセツトリスターナ	draft
+skin:18080	不滅なる伝説トリスターナ	フメツナルデンセツトリスターナ	draft
+skin:19001	銀狼ワーウィック	ギンオオカミワーウィック	draft
+skin:19003	悪巧み中のワーウィック	ワルダクミチュウノワーウィック	draft
+skin:19004	ツンドラの狩人ワーウィック	ツンドラノカリュウドワーウィック	draft
+skin:19005	獣王ワーウィック	シシオウワーウィック	draft
+skin:19006	火焔の牙ワーウィック	カエンノキバワーウィック	draft
+skin:19008	略奪者ワーウィック	リャクダツシャワーウィック	draft
+skin:19010	月の守護者ワーウィック	ツキノシュゴシャワーウィック	draft
+skin:19016	PROJECT: Warwick	PROJECT:Warwick	draft
+skin:19035	古の神ワーウィック	イニシエノカミワーウィック	draft
+skin:19045	冬の祝福ワーウィック	フユノシュクフクワーウィック	draft
+skin:19046	プレステージ冬の祝福ワーウィック	プレステージフユノシュクフクワーウィック	draft
+skin:19056	Arcane ヴァンダー・ワーウィック	Arcaneヴァンダー・ワーウィック	draft
+skin:200010	宇宙の女傑ベル＝ヴェス	ウチュウノジョケツベル＝ヴェス	draft
+skin:200029	妖精の王宮ベル＝ヴェス	ヨウセイノオウキュウベル＝ヴェス	draft
+skin:20003	暴食のヌヌ＆ウィルンプ	ボウショクノヌヌアンドウィルンプ	draft
+skin:20004	ヌヌ＆ウィルンプ BOT	ヌヌアンドウィルンプBOT	draft
+skin:20005	破壊のヌヌ＆ウィルンプ	ハカイノヌヌアンドウィルンプ	draft
+skin:20006	TPA ヌヌ＆ウィルンプ	TPAヌヌアンドウィルンプ	draft
+skin:20008	紙細工ヌヌ＆ウィルンプ	カミザイクヌヌアンドウィルンプ	draft
+skin:2001	孤高の戦士オラフ	ココウノセンシオラフ	draft
+skin:2002	氷河のオラフ	ヒョウガノオラフ	draft
+skin:20035	宇宙の勇士ヌヌ＆ウィルンプ	ウチュウノユウシヌヌアンドウィルンプ	draft
+skin:2004	Pentakill オラフ	Pentakillオラフ	draft
+skin:20044	恐怖の夜ヌヌ＆ウィルンプ	キョウフノヨルヌヌアンドウィルンプ	draft
+skin:2005	略奪者オラフ	リャクダツシャオラフ	draft
+skin:2006	肉のオラフ	ニクノオラフ	draft
+skin:201001	龍殺しブラウム	リュウゴロシブラウム	draft
+skin:201003	獅子心王ブラウム	シシシンオウブラウム	draft
+skin:201051	勝利の栄光ブラウム	ショウリノエイコウブラウム	draft
+skin:2015	SKT T1 オラフ	SKTT1オラフ	draft
+skin:2016	龍殺しオラフ	リュウゴロシオラフ	draft
+skin:202001	荒野のジン	アラノノジン	draft
+skin:202003	SKT T1 ジン	SKTT1ジン	draft
+skin:202004	PROJECT: Jhin	PROJECT:Jhin	draft
+skin:202005	暗黒の宇宙ジン	アンコクノウチュウジン	draft
+skin:202014	山海絵巻伝ジン	サンカイエマキデンジン	draft
+skin:202023	DWG ジン	DWGジン	draft
+skin:202025	荘厳の天球ジン	ソウゴンノテンキュウジン	draft
+skin:202037	暗黒の宇宙 抹消者ジン	アンコクノウチュウマッショウシャジン	draft
+skin:202047	神話創生ジン	シンワソウセイジン	draft
+skin:202064	破られし盟約ジン	ヤブラレシメイヤクジン	draft
+skin:2025	光の番人オラフ	ヒカリノバンニンオラフ	draft
+skin:203001	揺らめく炎影キンドレッド	ユラメクホノオカゲキンドレッド	draft
+skin:203002	超銀河キンドレッド	チョウギンガキンドレッド	draft
+skin:203003	精霊の花祭りキンドレッド	セイレイノハナマツリキンドレッド	draft
+skin:203012	磁器キンドレッド	ジキキンドレッド	draft
+skin:203023	DRX キンドレッド	DRXキンドレッド	draft
+skin:203033	プレステージ磁器キンドレッド	プレステージジキキンドレッド	draft
+skin:203034	狼に選ばれし者キンドレッド	オオカミニエラバレシシャキンドレッド	draft
+skin:2035	Pentakill III: ロストチャプター オラフ	PentakillIII:ロストチャプターオラフ	draft
+skin:2044	地獄の業火オラフ	ジゴクノゴウカオラフ	draft
+skin:21001	荒野のガンマン ミス・フォーチュン	アラノノガンマンミス・フォーチュン	draft
+skin:21005	孤高の女銃士ミス・フォーチュン	ココウノジョジュウシミス・フォーチュン	draft
+skin:21008	船長フォーチュン	センチョウフォーチュン	draft
+skin:21016	銃装機神ミス・フォーチュン	ジュウソウキシンミス・フォーチュン	draft
+skin:21018	魅惑の魔女ミス・フォーチュン	ミワクノマジョミス・フォーチュン	draft
+skin:21020	プレステージ魅惑の魔女ミス・フォーチュン	プレステージミワクノマジョミス・フォーチュン	draft
+skin:21021	滅びのミス・フォーチュン	ホロビノミス・フォーチュン	draft
+skin:21032	バトルバニー ミス・フォーチュン提督	バトルバニーミス・フォーチュンテイトク	draft
+skin:21040	破られし盟約ミス・フォーチュン	ヤブラレシメイヤクミス・フォーチュン	draft
+skin:21041	プレステージ破られし盟約ミス・フォーチュン	プレステージヤブラレシメイヤクミス・フォーチュン	draft
+skin:21050	磁器ミス・フォーチュン	ジキミス・フォーチュン	draft
+skin:21069	MVP T1 ミス・フォーチュン	MVPT1ミス・フォーチュン	draft
+skin:22006	愛の狩人アッシュ	アイノカリュウドアッシュ	draft
+skin:22007	略奪者アッシュ	リャクダツシャアッシュ	draft
+skin:22008	PROJECT: Ashe	PROJECT:Ashe	draft
+skin:22009	Worlds 2017 アッシュ	Worlds2017アッシュ	draft
+skin:22010	Worlds 2017 アッシュ クロマ	Worlds2017アッシュクロマ	draft
+skin:22011	宇宙の女王アッシュ	ウチュウノジョオウアッシュ	draft
+skin:22017	荒野のアッシュ	アラノノアッシュ	draft
+skin:22023	仙霊龍アッシュ	センレイリュウアッシュ	draft
+skin:22032	盟約の魔女アッシュ	メイヤクノマジョアッシュ	draft
+skin:22052	月の女帝アッシュ	ツキノニョテイアッシュ	draft
+skin:22063	DRX アッシュ	DRXアッシュ	draft
+skin:22067	地獄の業火アッシュ	ジゴクノゴウカアッシュ	draft
+skin:22076	精霊の花祭りアッシュ	セイレイノハナマツリアッシュ	draft
+skin:22084	爆発花火アッシュ	バクハツハナビアッシュ	draft
+skin:221001	枯朽の薔薇ゼリ	枯朽ノバラゼリ	draft
+skin:221019	不滅の旅路ゼリ	フメツノタビジゼリ	draft
+skin:221028	恐怖の夜ゼリ	キョウフノヨルゼリ	draft
+skin:221029	プレステージ恐怖の夜ゼリ	プレステージキョウフノヨルゼリ	draft
+skin:221040	冬の奇跡ゼリ	フユノキセキゼリ	draft
+skin:222002	爆発花火ジンクス	バクハツハナビジンクス	draft
+skin:222020	PROJECT: Jinx	PROJECT:Jinx	draft
+skin:222029	愛の狩人ジンクス	アイノカリュウドジンクス	draft
+skin:222037	Arcane エネミー ジンクス	Arcaneエネミージンクス	draft
+skin:222060	Arcane 断章のジンクス	Arcaneダンショウノジンクス	draft
+skin:222062	T1 ジンクス	T1ジンクス	draft
+skin:223001	天才料理人タム・ケンチ	テンサイリョウリジンタム・ケンチ	draft
+skin:223003	金貨皇帝タム・ケンチ	キンカコウテイタム・ケンチ	draft
+skin:223020	荒野のタム・ケンチ	アラノノタム・ケンチ	draft
+skin:223030	山海絵巻伝タム・ケンチ	サンカイエマキデンタム・ケンチ	draft
+skin:23001	高原の覇王トリンダメア	コウゲンノハオウトリンダメア	draft
+skin:23002	王の中の王トリンダメア	オウノナカノオウトリンダメア	draft
+skin:23003	海賊王トリンダメア	カイゾクオウトリンダメア	draft
+skin:23004	悪鬼羅刹トリンダメア	アッキラセツトリンダメア	draft
+skin:23005	絶対君主トリンダメア	ゼッタイクンシュトリンダメア	draft
+skin:23006	三国武将トリンダメア	サンクニタケススムトリンダメア	draft
+skin:23008	野獣を狩る者トリンダメア	ヤジュウヲカルモノトリンダメア	draft
+skin:23018	混沌の闇トリンダメア	コントンノヤミトリンダメア	draft
+skin:23027	勝利の栄光トリンダメア	ショウリノエイコウトリンダメア	draft
+skin:23037	堕者の虚影トリンダメア	堕シャノウロカゲトリンダメア	draft
+skin:234001	月の聖獣ヴィエゴ	ツキノヒジリジュウヴィエゴ	draft
+skin:234010	Pentakill ディソナンス ヴィエゴ	Pentakillディソナンスヴィエゴ	draft
+skin:234019	EDG ヴィエゴ	EDGヴィエゴ	draft
+skin:234021	国王ヴィエゴ	コクオウヴィエゴ	draft
+skin:234037	Worlds 2024 ヴィエゴ	Worlds2024ヴィエゴ	draft
+skin:234043	黒冥の王ヴィエゴ	クロメイノオウヴィエゴ	draft
+skin:235001	True Damage セナ	TrueDamageセナ	draft
+skin:235009	プレステージ True Damage セナ	プレステージTrueDamageセナ	draft
+skin:235010	荒野のセナ	アラノノセナ	draft
+skin:235016	PROJECT: Senna	PROJECT:Senna	draft
+skin:235036	魅惑の魔女セナ	ミワクノマジョセナ	draft
+skin:235056	冬の祝福セナ	フユノシュクフクセナ	draft
+skin:235063	正義の仮面セナ	セイギノカメンセナ	draft
+skin:235081	True Damage Know My Name セナ	TrueDamageKnowMyNameセナ	draft
+skin:236001	傭兵ルシアン	ヨウヘイルシアン	draft
+skin:236006	PROJECT: Lucian	PROJECT:Lucian	draft
+skin:236007	愛の狩人ルシアン	アイノカリュウドルシアン	draft
+skin:236008	荒野のルシアン	アラノノルシアン	draft
+skin:236025	勝利の栄光ルシアン	ショウリノエイコウルシアン	draft
+skin:236040	強襲機兵ルシアン	キョウシュウキヘイルシアン	draft
+skin:236052	冬の祝福ルシアン	フユノシュクフクルシアン	draft
+skin:236062	正義の仮面ルシアン	セイギノカメンルシアン	draft
+skin:236072	深海の影ルシアン	シンカイノカゲルシアン	draft
+skin:238001	雷刃ゼド	カミナリハゼド	draft
+skin:238002	SKT T1 ゼド	SKTT1ゼド	draft
+skin:238003	PROJECT: Zed	PROJECT:Zed	draft
+skin:238010	Worlds 2016 ゼド	Worlds2016ゼド	draft
+skin:238011	死の契りゼド	シノチギリゼド	draft
+skin:238015	PsyOps ゼド	PsyOpsゼド	draft
+skin:238030	プレステージ PROJECT: Zed	プレステージPROJECT:Zed	draft
+skin:238038	荘厳の天球ゼド	ソウゴンノテンキュウゼド	draft
+skin:238049	不滅の旅路ゼド	フメツノタビジゼド	draft
+skin:238069	プレステージ精霊の花祭りゼド	プレステージセイレイノハナマツリゼド	draft
+skin:240001	クレッド卿	クレッドキョウ	draft
+skin:240002	ドラキュレッド伯爵	ドラキュレッドハクシャク	draft
+skin:240009	略奪者クレッド	リャクダツシャクレッド	draft
+skin:24003	釣り師ジャックス	ツリシジャックス	draft
+skin:24004	PAX ジャックス	PAXジャックス	draft
+skin:24007	無双ジャックス	ムソウジャックス	draft
+skin:24008	SKT T1 ジャックス	SKTT1ジャックス	draft
+skin:24009	淡黄色の流砂無双ジャックス	アワキイロノリュウシャムソウジャックス	draft
+skin:24010	琥珀色の流砂無双ジャックス	コハクショクノリュウシャムソウジャックス	draft
+skin:24011	煉瓦色の流砂無双ジャックス	レンガショクノリュウシャムソウジャックス	draft
+skin:24012	番人ジャックス	バンニンジャックス	draft
+skin:24013	神の杖ジャックス	カミノツエジャックス	draft
+skin:24014	三国機兵ジャックス	サンコクキヘイジャックス	draft
+skin:24020	覇者ジャックス	ハシャジャックス	draft
+skin:24021	プレステージ覇者ジャックス	プレステージハシャジャックス	draft
+skin:24022	荘厳の天球ジャックス	ソウゴンノテンキュウジャックス	draft
+skin:24032	ネオPAX ジャックス	ネオPAXジャックス	draft
+skin:24033	PROJECT: Jax	PROJECT:Jax	draft
+skin:245003	PROJECT: Ekko	PROJECT:Ekko	draft
+skin:245011	SKT T1 エコー	SKTT1エコー	draft
+skin:245019	True Damage エコー	TrueDamageエコー	draft
+skin:245036	Arcane ファイヤーライト エコー	Arcaneファイヤーライトエコー	draft
+skin:245056	ブレイクアウト True Damage エコー	ブレイクアウトTrueDamageエコー	draft
+skin:245057	Arcane ラストスタンド エコー	Arcaneラストスタンドエコー	draft
+skin:245059	プレステージ True Damage Know My Name エコー	プレステージTrueDamageKnowMyNameエコー	draft
+skin:246002	True Damage キヤナ	TrueDamageキヤナ	draft
+skin:246010	プレステージ True Damage キヤナ	プレステージTrueDamageキヤナ	draft
+skin:246020	雷刃キヤナ	カミナリハキヤナ	draft
+skin:246030	月の女帝キヤナ	ツキノニョテイキヤナ	draft
+skin:246051	True Damage Know My Name キヤナ	TrueDamageKnowMyNameキヤナ	draft
+skin:25001	堕天使モルガナ	堕テンシモルガナ	draft
+skin:25002	罪深き菓子職人モルガナ	ツミブカキカシショクニンモルガナ	draft
+skin:25003	剣の支配者モルガナ	ケンノシハイシャモルガナ	draft
+skin:25005	幽霊の花嫁モルガナ	ユウレイノハナヨメモルガナ	draft
+skin:25006	勝利の栄光モルガナ	ショウリノエイコウモルガナ	draft
+skin:25007	彷徨いの毒のモルガナ	ウロツイノドクノモルガナ	draft
+skin:25008	彷徨いの灰のモルガナ	ウロツイノハイノモルガナ	draft
+skin:25009	彷徨いの闇のモルガナ	ウロツイノヤミノモルガナ	draft
+skin:25010	月の生霊モルガナ	ツキノイキリョウモルガナ	draft
+skin:25011	魅惑の魔女モルガナ	ミワクノマジョモルガナ	draft
+skin:25017	崇高の女帝モルガナ	スウコウノニョテイモルガナ	draft
+skin:25026	盟約の魔女モルガナ	メイヤクノマジョモルガナ	draft
+skin:25039	秩序の光モルガナ	チツジョノヒカリモルガナ	draft
+skin:25041	プレステージ魅惑の魔女モルガナ	プレステージミワクノマジョモルガナ	draft
+skin:25070	磁器モルガナ	ジキモルガナ	draft
+skin:25080	精霊の花祭りモルガナ	セイレイノハナマツリモルガナ	draft
+skin:25081	プレステージ ヴェールの貴婦人モルガナ	プレステージヴェールノキフジンモルガナ	draft
+skin:254002	ヴァイ巡査	ヴァイジュンサ	draft
+skin:254005	三国武将ヴァイ	サンクニタケススムヴァイ	draft
+skin:254011	PROJECT: Vi	PROJECT:Vi	draft
+skin:254012	愛の鉄拳ヴァイ	アイノテッケンヴァイ	draft
+skin:254020	PsyOps ヴァイ	PsyOpsヴァイ	draft
+skin:254029	Arcane 地下都市ヴァイ	Arcaneチカトシヴァイ	draft
+skin:254030	愛の疼きヴァイ	アイノウズキヴァイ	draft
+skin:254039	原始の襲撃ヴァイ	ゲンシノシュウゲキヴァイ	draft
+skin:254048	Arcane ブローラー ヴァイ	Arcaneブローラーヴァイ	draft
+skin:254049	T1 ヴァイ	T1ヴァイ	draft
+skin:26002	愛と平和のジリアン	アイトヘイワノジリアン	draft
+skin:26003	シュリーマ砂漠ジリアン	シュリーマサバクジリアン	draft
+skin:26014	冬の祝福ジリアン	フユノシュクフクジリアン	draft
+skin:266001	正義の執行者エイトロックス	セイギノシッコウシャエイトロックス	draft
+skin:266003	海賊狩りエイトロックス	カイゾクカリエイトロックス	draft
+skin:266009	勝利の栄光エイトロックス	ショウリノエイコウエイトロックス	draft
+skin:266030	DRX エイトロックス	DRXエイトロックス	draft
+skin:266031	プレステージ DRX エイトロックス	プレステージDRXエイトロックス	draft
+skin:267001	鯉ナミ	コイナミ	draft
+skin:267002	川の精霊ナミ	カワノセイレイナミ	draft
+skin:267004	鯉ナミ エレメントサンビーム	コイナミエレメントサンビーム	draft
+skin:267005	鯉ナミ エレメントスモーク	コイナミエレメントスモーク	draft
+skin:267006	鯉ナミ エレメントトワイライト	コイナミエレメントトワイライト	draft
+skin:267007	深海のナミ	シンカイノナミ	draft
+skin:267008	SKT T1 ナミ	SKTT1ナミ	draft
+skin:267015	壮麗の杖ナミ	ソウレイノツエナミ	draft
+skin:267024	宇宙の運命ナミ	ウチュウノウンメイナミ	draft
+skin:267032	魅惑の魔女ナミ	ミワクノマジョナミ	draft
+skin:267051	盟約の魔女ナミ	メイヤクノマジョナミ	draft
+skin:267058	神話創生ナミ	シンワソウセイナミ	draft
+skin:267068	深海の影ナミ	シンカイノカゲナミ	draft
+skin:268001	銀河アジール	ギンガアジール	draft
+skin:268003	SKT T1 アジール	SKTT1アジール	draft
+skin:268004	三国武将アジール	サンクニタケススムアジール	draft
+skin:268005	古の賢樹アジール	イニシエノケンジュアジール	draft
+skin:268014	Worlds 2022 アジール	Worlds2022アジール	draft
+skin:268019	弁護人アジール	ベンゴジンアジール	draft
+skin:27001	Riot小隊シンジド	Riotショウタイシンジド	draft
+skin:27003	波乗りシンジド	ナミノリシンジド	draft
+skin:27004	狂気の化学者シンジド	キョウキノカガクシャシンジド	draft
+skin:27005	強化人間シンジド	キョウカニンゲンシンジド	draft
+skin:27006	雪遊びシンジド	ユキアソビシンジド	draft
+skin:27007	SSW シンジド	SSWシンジド	draft
+skin:27008	黒の災厄シンジド	クロノサイヤクシンジド	draft
+skin:27019	宇宙飛行士シンジド	ウチュウヒコウシシンジド	draft
+skin:27028	Arcane シマーラボ シンジド	Arcaneシマーラボシンジド	draft
+skin:28002	仮面舞踏会イブリン	カメンブトウカイイブリン	draft
+skin:28004	金庫破りイブリン	キンコヤブリイブリン	draft
+skin:28006	K/DA イブリン	K/DAイブリン	draft
+skin:28007	プレステージ K/DA イブリン	プレステージK/DAイブリン	draft
+skin:28015	K/DA ALL OUT イブリン	K/DAALLOUTイブリン	draft
+skin:28024	盟約の魔女イブリン	メイヤクノマジョイブリン	draft
+skin:28032	精霊の花祭りイブリン	セイレイノハナマツリイブリン	draft
+skin:28052	荒野のイブリン	アラノノイブリン	draft
+skin:28053	プレステージ荒野のイブリン	プレステージアラノノイブリン	draft
+skin:28064	混沌の闇イブリン	コントンノヤミイブリン	draft
+skin:28065	K/DA FIRESTARTER イブリン	K/DAFIRESTARTERイブリン	draft
+skin:28066	K/DA HITMAKER イブリン	K/DAHITMAKERイブリン	draft
+skin:29001	ネズミの親玉トゥイッチ	ネズミノオヤダマトゥイッチ	draft
+skin:29002	雪原トゥイッチ	セツゲントゥイッチ	draft
+skin:29003	中世トゥイッチ	チュウセイトゥイッチ	draft
+skin:29006	スリ師トゥイッチ	スリシトゥイッチ	draft
+skin:29007	SSW トゥイッチ	SSWトゥイッチ	draft
+skin:29008	オメガ小隊トゥイッチ	オメガショウタイトゥイッチ	draft
+skin:29012	氷の邪王トゥイッチ	コオリノヨコシマオウトゥイッチ	draft
+skin:29036	龍殺しトゥイッチ	リュウゴロシトゥイッチ	draft
+skin:29045	荒野のトゥイッチ	アラノノトゥイッチ	draft
+skin:30002	自由のカーサス	ジユウノカーサス	draft
+skin:30004	Pentakill カーサス	Pentakillカーサス	draft
+skin:30005	Fnatic カーサス	Fnaticカーサス	draft
+skin:30006	デスゲイト カーサス 瘴炎	デスゲイトカーサス瘴エン	draft
+skin:30007	デスゲイト カーサス 瘴気	デスゲイトカーサスショウキ	draft
+skin:30008	デスゲイト カーサス 瘴氷	デスゲイトカーサス瘴コオリ	draft
+skin:30009	破滅の光カーサス	ハメツノヒカリカーサス	draft
+skin:3001	神秘のガリオ	シンピノガリオ	draft
+skin:30010	地獄の業火カーサス	ジゴクノゴウカカーサス	draft
+skin:30017	Pentakill III: ロストチャプター カーサス	PentakillIII:ロストチャプターカーサス	draft
+skin:30026	古の賢樹カーサス	イニシエノケンジュカーサス	draft
+skin:3004	地獄の門衛ガリオ	ジゴクノモンエイガリオ	draft
+skin:3013	地獄の業火ガリオ	ジゴクノゴウカガリオ	draft
+skin:3019	龍の守護者ガリオ	リュウノシュゴシャガリオ	draft
+skin:3028	神話創生ガリオ	シンワソウセイガリオ	draft
+skin:3047	T1 ガリオ	T1ガリオ	draft
+skin:31001	悪夢の案内人チョ＝ガス	アクムノアンナイジンチョ＝ガス	draft
+skin:31003	ネス湖のアレ チョ＝ガス	ネスコノアレチョ＝ガス	draft
+skin:31006	先史時代チョ＝ガス	センシジダイチョ＝ガス	draft
+skin:31014	山海絵巻伝チョ＝ガス	サンカイエマキデンチョ＝ガス	draft
+skin:31023	破られし盟約チョ＝ガス	ヤブラレシメイヤクチョ＝ガス	draft
+skin:32002	冬の祭典アムム	フユノサイテンアムム	draft
+skin:32004	返品済みアムム	ヘンピンズミアムム	draft
+skin:32006	小さな騎士アムム	チイサナキシアムム	draft
+skin:32008	楽しいパーティー アムム	タノシイパーティーアムム	draft
+skin:32017	地獄の業火アムム	ジゴクノゴウカアムム	draft
+skin:32024	カボチャの王子アムム	カボチャノオウジアムム	draft
+skin:32034	磁器アムム	ジキアムム	draft
+skin:32044	愛の疼きアムム	アイノウズキアムム	draft
+skin:32053	点心の天使アムム	テンシンノテンシアムム	draft
+skin:33005	忍者ラムス	ニンジャラムス	draft
+skin:33007	砂漠の守護者ラムス	サバクノシュゴシャラムス	draft
+skin:33017	宇宙飛行士ラムス	ウチュウヒコウシラムス	draft
+skin:33026	ドリアン戦士ラムス	ドリアンセンシラムス	draft
+skin:34001	団結する心アニビア	ダンケツスルココロアニビア	draft
+skin:34002	猛禽類アニビア	モウキンルイアニビア	draft
+skin:34005	漆黒の霧氷アニビア	シッコクノムヒョウアニビア	draft
+skin:34006	先史時代アニビア	センシジダイアニビア	draft
+skin:34008	紙細工アニビア	カミザイクアニビア	draft
+skin:34017	宇宙の飛翔アニビア	ウチュウノヒショウアニビア	draft
+skin:34027	神聖なる不死鳥アニビア	シンセイナルフシチョウアニビア	draft
+skin:34037	魅惑の魔女バットニビア	ミワクノマジョバットニビア	draft
+skin:34046	勝利の栄光アニビア	ショウリノエイコウアニビア	draft
+skin:34056	古の神アニビア	イニシエノカミアニビア	draft
+skin:35001	いかれ帽子屋シャコ	イカレボウシヤシャコ	draft
+skin:350011	愛の狩人ユーミ	アイノカリュウドユーミ	draft
+skin:35002	宮廷道化師シャコ	キュウテイドウケシシャコ	draft
+skin:350028	魅惑の魔女ユーミ	ミワクノマジョユーミ	draft
+skin:35003	くるみ割り人形シャコ	クルミワリニンギョウシャコ	draft
+skin:350037	EDG ユーミ	EDGユーミ	draft
+skin:35004	ネジ巻きシャコ	ネジマキシャコ	draft
+skin:35005	闇の廃人シャコ	ヤミノハイジンシャコ	draft
+skin:35006	仮面道化師シャコ	カメンドウケシシャコ	draft
+skin:350061	混沌の闇ユーミ	コントンノヤミユーミ	draft
+skin:350070	爆発花火ユーミ	バクハツハナビユーミ	draft
+skin:35015	魔紋使いシャコ	マモンヅカイシャコ	draft
+skin:35033	冬の祝福シャコ	フユノシュクフクシャコ	draft
+skin:35054	恐怖の夜シャコ	キョウフノヨルシャコ	draft
+skin:360001	PsyOps サミーラ	PsyOpsサミーラ	draft
+skin:36002	筋肉モリモリ ムンドマン	キンニクモリモリムンドマン	draft
+skin:360020	荒野のサミーラ	アラノノサミーラ	draft
+skin:36003	企業戦士ムンド	キギョウセンシムンド	draft
+skin:360033	黒薔薇の仮面サミーラ	クロバラノカメンサミーラ	draft
+skin:36005	処刑人ムンド	ショケイジンムンド	draft
+skin:36007	TPA ムンド	TPAムンド	draft
+skin:36010	凍れる王子ムンド	コオレルオウジムンド	draft
+skin:37001	音楽の女神ソナ	オンガクノメガミソナ	draft
+skin:37002	Pentakill ソナ	Pentakillソナ	draft
+skin:37003	聖夜の調べソナ	セイヤノシラベソナ	draft
+skin:37004	古琴の演奏ソナ	コキンノエンソウソナ	draft
+skin:37006	DJ ソナ	DJソナ	draft
+skin:37017	PsyOps ソナ	PsyOpsソナ	draft
+skin:37026	Pentakill III: ロストチャプター ソナ	PentakillIII:ロストチャプターソナ	draft
+skin:37045	不滅の旅路ソナ	フメツノタビジソナ	draft
+skin:37046	プレステージ不滅の旅路ソナ	プレステージフメツノタビジソナ	draft
+skin:37056	勝利の栄光ソナ	ショウリノエイコウソナ	draft
+skin:37066	精霊の花祭り 湯けむりソナ	セイレイノハナマツリユケムリソナ	draft
+skin:37077	DJ ソナ アルティメット リミックス	DJソナアルティメットリミックス	draft
+skin:38001	お祭りカサディン	オマツリカサディン	draft
+skin:38002	深淵の零カサディン	シンエンノレイカサディン	draft
+skin:38003	在りし日のカサディン	アリシヒノカサディン	draft
+skin:38004	闇の前兆カサディン	ヤミノゼンチョウカサディン	draft
+skin:38005	宇宙の略奪者カサディン	ウチュウノリャクダツシャカサディン	draft
+skin:38006	カサディン伯爵	カサディンハクシャク	draft
+skin:38015	雷刃カサディン	カミナリハカサディン	draft
+skin:38024	龍術師カサディン	リュウジュツシカサディン	draft
+skin:39001	暗剣のイレリア	クラケンノイレリア	draft
+skin:39002	飛剣のイレリア	ヒケンノイレリア	draft
+skin:39003	隠剣のイレリア	コモケンノイレリア	draft
+skin:39004	氷剣のイレリア	コオリケンノイレリア	draft
+skin:39005	蓮華の騎士団イレリア	レンゲノキシダンイレリア	draft
+skin:39006	天与の剣イレリア	テンヨノケンイレリア	draft
+skin:39015	iG イレリア	iGイレリア	draft
+skin:39016	PROJECT: Irelia	PROJECT:Irelia	draft
+skin:39017	プレステージ PROJECT: Irelia	プレステージPROJECT:Irelia	draft
+skin:39018	荒野のイレリア	アラノノイレリア	draft
+skin:39026	光の番人イレリア	ヒカリノバンニンイレリア	draft
+skin:39037	神話創生イレリア	シンワソウセイイレリア	draft
+skin:39045	磁器イレリア	ジキイレリア	draft
+skin:39055	精霊の花祭りイレリア	セイレイノハナマツリイレリア	draft
+skin:40001	嵐の化身ジャンナ	アラシノケシンジャンナ	draft
+skin:40003	雪の女王ジャンナ	ユキノジョオウジャンナ	draft
+skin:40004	勝利の栄光ジャンナ	ショウリノエイコウジャンナ	draft
+skin:40005	お天気お姉さんジャンナ	オテンキオネエサンジャンナ	draft
+skin:40006	Fnatic ジャンナ	Fnaticジャンナ	draft
+skin:40008	神聖の剣ジャンナ	シンセイノケンジャンナ	draft
+skin:4001	PAX ツイステッド・フェイト	PAXツイステッド・フェイト	draft
+skin:40013	魅惑の魔女ジャンナ	ミワクノマジョジャンナ	draft
+skin:40020	砂漠の守護者ジャンナ	サバクノシュゴシャジャンナ	draft
+skin:4003	壮麗なカード師ツイステッド・フェイト	ソウレイナカードシツイステッド・フェイト	draft
+skin:40036	水晶の薔薇ジャンナ	スイショウノバラジャンナ	draft
+skin:40045	電脳機光ジャンナ	デンノウキコウジャンナ	draft
+skin:40046	プレステージ電脳機光ジャンナ	プレステージデンノウキコウジャンナ	draft
+skin:4005	荒野のツイステッド・フェイト	アラノノツイステッド・フェイト	draft
+skin:40056	天なる龍ジャンナ	テンナルリュウジャンナ	draft
+skin:40066	秩序の光ジャンナ	チツジョノヒカリジャンナ	draft
+skin:40067	盟約の魔女ジャンナ	メイヤクノマジョジャンナ	draft
+skin:4007	冥府の世界ツイステッド・フェイト	メイフノセカイツイステッド・フェイト	draft
+skin:4009	怪盗ツイステッド・フェイト	カイトウツイステッド・フェイト	draft
+skin:4023	DWG ツイステッド・フェイト	DWGツイステッド・フェイト	draft
+skin:4045	勝利の栄光ツイステッド・フェイト	ショウリノエイコウツイステッド・フェイト	draft
+skin:41001	幽霊船長ガングプランク	ユウレイセンチョウガングプランク	draft
+skin:41002	民兵ガングプランク	ミンペイガングプランク	draft
+skin:41003	水兵ガングプランク	スイヘイガングプランク	draft
+skin:41004	おもちゃの兵隊ガングプランク	オモチャノヘイタイガングプランク	draft
+skin:41005	特殊部隊兵ガングプランク	トクシュブタイヘイガングプランク	draft
+skin:41006	絶対君主ガングプランク	ゼッタイクンシュガングプランク	draft
+skin:41007	船長ガングプランク	センチョウガングプランク	draft
+skin:41021	FPX ガングプランク	FPXガングプランク	draft
+skin:41023	裏切りのガングプランク	ウラギリノガングプランク	draft
+skin:41033	PROJECT: Gangplank	PROJECT:Gangplank	draft
+skin:412001	深淵の畏怖スレッシュ	シンエンノイフスレッシュ	draft
+skin:412002	Worlds 2013 スレッシュ	Worlds2013スレッシュ	draft
+skin:412004	SSW スレッシュ	SSWスレッシュ	draft
+skin:412006	荒野のスレッシュ	アラノノスレッシュ	draft
+skin:412015	FPX スレッシュ	FPXスレッシュ	draft
+skin:412017	精霊の花祭りスレッシュ	セイレイノハナマツリスレッシュ	draft
+skin:412027	解き放たれしスレッシュ	トキハナタレシスレッシュ	draft
+skin:412028	鋼鉄龍スレッシュ	コウテツリュウスレッシュ	draft
+skin:412039	月の皇帝スレッシュ	ツキノコウテイスレッシュ	draft
+skin:412049	冬の祝福スレッシュ	フユノシュクフクスレッシュ	draft
+skin:412059	清掃員スレッシュ	セイソウインスレッシュ	draft
+skin:420001	ヴォイドの遣いイラオイ	ヴォイドノツカイイラオイ	draft
+skin:42001	UFO コーキ	UFOコーキ	draft
+skin:420010	宇宙の司祭イラオイ	ウチュウノシサイイラオイ	draft
+skin:420037	パスタ職人イラオイ	パスタショクニンイラオイ	draft
+skin:42004	暴走族コーキ	ボウソウゾクコーキ	draft
+skin:42006	龍翼のコーキ	リュウツバサノコーキ	draft
+skin:42007	Fnatic コーキ	Fnaticコーキ	draft
+skin:42026	宇宙飛行士コーキ	ウチュウヒコウシコーキ	draft
+skin:421001	無限の闇レク＝サイ	ムゲンノヤミレク＝サイ	draft
+skin:421009	漆黒の霧氷レク＝サイ	シッコクノムヒョウレク＝サイ	draft
+skin:421017	古の賢樹レク＝サイ	イニシエノケンジュレク＝サイ	draft
+skin:427001	お菓子の王様アイバーン	オカシノオウサマアイバーン	draft
+skin:427011	古の神アイバーン	イニシエノカミアイバーン	draft
+skin:427020	宇宙飛行士アイバーン	ウチュウヒコウシアイバーン	draft
+skin:427030	精霊の花祭りアイバーン	セイレイノハナマツリアイバーン	draft
+skin:427031	雨の導き手アイバーン	アメノミチビキシュアイバーン	draft
+skin:429002	Worlds 2015 カリスタ	Worlds2015カリスタ	draft
+skin:429003	SKT T1 カリスタ	SKTT1カリスタ	draft
+skin:429005	略奪者カリスタ	リャクダツシャカリスタ	draft
+skin:429014	妖精の王宮カリスタ	ヨウセイノオウキュウカリスタ	draft
+skin:429024	秩序の光カリスタ	チツジョノヒカリカリスタ	draft
+skin:43001	太陽の女神カルマ	タイヨウノメガミカルマ	draft
+skin:43003	伝統的な衣装カルマ	デントウテキナイショウカルマ	draft
+skin:43004	蓮華の騎士団カルマ	レンゲノキシダンカルマ	draft
+skin:43005	番人カルマ	バンニンカルマ	draft
+skin:43006	冬の奇跡カルマ	フユノキセキカルマ	draft
+skin:43007	覇者カルマ	ハシャカルマ	draft
+skin:43019	秩序の光カルマ	チツジョノヒカリカルマ	draft
+skin:43027	滅びのカルマ	ホロビノカルマ	draft
+skin:43044	静逸龍カルマ	セイイッリュウカルマ	draft
+skin:43054	妖精の女王カルマ	ヨウセイノジョオウカルマ	draft
+skin:43061	地獄の業火カルマ	ジゴクノゴウカカルマ	draft
+skin:43070	精霊の花祭りカルマ	セイレイノハナマツリカルマ	draft
+skin:432001	古の賢樹バード	イニシエノケンジュバード	draft
+skin:432002	バード満開のマリゴールド	バードマンカイノマリゴールド	draft
+skin:432003	バード満開のアイビー	バードマンカイノアイビー	draft
+skin:432004	バード満開のセージ	バードマンカイノセージ	draft
+skin:432005	雪遊びバード	ユキアソビバード	draft
+skin:432006	吟遊詩人バード	ギンユウシジンバード	draft
+skin:432008	宇宙飛行士バード	ウチュウヒコウシバード	draft
+skin:432026	山海絵巻伝バード	サンカイエマキデンバード	draft
+skin:432035	T1 バード	T1バード	draft
+skin:432037	精霊の花祭りバード	セイレイノハナマツリバード	draft
+skin:44003	血塗られた石晶タリック	チヌラレタイシアキラタリック	draft
+skin:44027	運命の破壊者タリック	ウンメイノハカイシャタリック	draft
+skin:45001	白魔道士ベイガー	ハクマドウシベイガー	draft
+skin:45003	賢者ベイガー	ケンジャベイガー	draft
+skin:45004	四つ葉の妖精ベイガー	ヨッツハノヨウセイベイガー	draft
+skin:45005	ベイガー男爵	ベイガーダンシャク	draft
+skin:45006	悪の大首領ベイガー	アクノダイシュリョウベイガー	draft
+skin:45007	邪悪なるサンタ ベイガー	ジャアクナルサンタベイガー	draft
+skin:45009	オメガ小隊ベイガー	オメガショウタイベイガー	draft
+skin:45013	古の賢樹ベイガー	イニシエノケンジュベイガー	draft
+skin:45032	宇宙飛行士ベイガー	ウチュウヒコウシベイガー	draft
+skin:45051	蜂の王ビィガー	ハチノオウビィガー	draft
+skin:45060	恐怖の夜ベイガー	キョウフノヨルベイガー	draft
+skin:48001	ホームラン王トランドル	ホームランオウトランドル	draft
+skin:48002	ガラクタ王トランドル	ガラクタオウトランドル	draft
+skin:48003	伝統的な衣装トランドル	デントウテキナイショウトランドル	draft
+skin:48004	トランドル巡査	トランドルジュンサ	draft
+skin:48005	天地の破壊者トランドル	テンチノハカイシャトランドル	draft
+skin:48006	龍殺しトランドル	リュウゴロシトランドル	draft
+skin:48012	恐怖の夜トランドル	キョウフノヨルトランドル	draft
+skin:48021	eスポーツファン トランドル	eスポーツファントランドル	draft
+skin:497001	宇宙の暁ラカン	ウチュウノアカツキラカン	draft
+skin:497003	SSG ラカン	SSGラカン	draft
+skin:497004	iG ラカン	iGラカン	draft
+skin:497009	古の賢樹ラカン	イニシエノケンジュラカン	draft
+skin:497027	破られし盟約ラカン	ヤブラレシメイヤクラカン	draft
+skin:497036	光の目覚めスターガーディアン ラカン	ヒカリノメザメスターガーディアンラカン	draft
+skin:497037	龍術師ラカン	リュウジュツシラカン	draft
+skin:497038	プレステージ龍術師ラカン	プレステージリュウジュツシラカン	draft
+skin:498001	宇宙の黄昏ザヤ	ウチュウノタソガレザヤ	draft
+skin:498003	SSG ザヤ	SSGザヤ	draft
+skin:498008	古の賢樹ザヤ	イニシエノケンジュザヤ	draft
+skin:498017	勇ましき不死鳥ザヤ	イサマシキフシチョウザヤ	draft
+skin:498026	プレステージ勇ましき不死鳥ザヤ	プレステージイサマシキフシチョウザヤ	draft
+skin:498037	破られし盟約ザヤ	ヤブラレシメイヤクザヤ	draft
+skin:498038	光の目覚めスターガーディアン ザヤ	ヒカリノメザメスターガーディアンザヤ	draft
+skin:50001	北方戦線司令塔スウェイン	ホッポウセンセンシレイトウスウェイン	draft
+skin:50002	海賊島のスウェイン	カイゾクトウノスウェイン	draft
+skin:50003	独裁者スウェイン	ドクサイシャスウェイン	draft
+skin:50004	龍帝スウェイン	リュウミカドスウェイン	draft
+skin:50012	水晶の薔薇スウェイン	スイショウノバラスウェイン	draft
+skin:5002	帝国兵士シン・ジャオ	テイコクヘイシシン・ジャオ	draft
+skin:50021	冬の祝福スウェイン	フユノシュクフクスウェイン	draft
+skin:5003	剣闘士シン・ジャオ	ケントウシシン・ジャオ	draft
+skin:50032	狼に選ばれし者スウェイン	オオカミニエラバレシシャスウェイン	draft
+skin:50033	プレステージ狼に選ばれし者スウェイン	プレステージオオカミニエラバレシシャスウェイン	draft
+skin:5004	有翼軽騎兵シン・ジャオ	ユウツバサケイキヘイシン・ジャオ	draft
+skin:5005	三国武将シン・ジャオ	サンクニタケススムシン・ジャオ	draft
+skin:5013	龍殺しシン・ジャオ	リュウゴロシシン・ジャオ	draft
+skin:5020	宇宙の守護者シン・ジャオ	ウチュウノシュゴシャシン・ジャオ	draft
+skin:5027	略奪者シン・ジャオ	リャクダツシャシン・ジャオ	draft
+skin:5036	爆発花火シン・ジャオ	バクハツハナビシン・ジャオ	draft
+skin:5047	黄昏の試練シン・ジャオ	タソガレノシレンシン・ジャオ	draft
+skin:5053	T1 シン・ジャオ	T1シン・ジャオ	draft
+skin:51002	荒野の射手ケイトリン	アラノノシャシュケイトリン	draft
+skin:51004	極寒の工作員ケイトリン	ゴッカンノコウサクインケイトリン	draft
+skin:51005	ケイトリン巡査	ケイトリンジュンサ	draft
+skin:51007	反逆のケイトリン ピンク	ハンギャクノケイトリンピンク	draft
+skin:51008	反逆のケイトリン グリーン	ハンギャクノケイトリングリーン	draft
+skin:51009	反逆のケイトリン ブルー	ハンギャクノケイトリンブルー	draft
+skin:51010	月の生霊ケイトリン	ツキノイキリョウケイトリン	draft
+skin:51028	Arcane 執行官ケイトリン	Arcaneシッコウカンケイトリン	draft
+skin:51039	愛の高鳴りケイトリン	アイノタカナリケイトリン	draft
+skin:51048	DRX ケイトリン	DRXケイトリン	draft
+skin:51050	Arcane コマンダー ケイトリン	Arcaneコマンダーケイトリン	draft
+skin:51051	プレステージ Arcane コマンダー ケイトリン	プレステージArcaneコマンダーケイトリン	draft
+skin:51054	爆発花火ケイトリン	バクハツハナビケイトリン	draft
+skin:516001	雷帝オーン	カミナリミカドオーン	draft
+skin:516002	古の賢樹オーン	イニシエノケンジュオーン	draft
+skin:517001	月の生霊サイラス	ツキノイキリョウサイラス	draft
+skin:517013	PROJECT: Sylas	PROJECT:Sylas	draft
+skin:517014	プレステージ PROJECT: Sylas	プレステージPROJECT:Sylas	draft
+skin:517034	灰の暗殺者サイラス	ハイノアンサツシャサイラス	draft
+skin:517036	冬の祝福サイラス	フユノシュクフクサイラス	draft
+skin:517053	プレステージ T1 サイラス	プレステージT1サイラス	draft
+skin:518001	冬の奇跡ニーコ	フユノキセキニーコ	draft
+skin:518012	山海絵巻伝ニーコ	サンカイエマキデンニーコ	draft
+skin:518022	魅惑の魔女ニーコ	ミワクノマジョニーコ	draft
+skin:523001	混沌の闇アフェリオス	コントンノヤミアフェリオス	draft
+skin:523009	月の聖獣アフェリオス	ツキノヒジリジュウアフェリオス	draft
+skin:523018	EDG アフェリオス	EDGアフェリオス	draft
+skin:523020	精霊の花祭りアフェリオス	セイレイノハナマツリアフェリオス	draft
+skin:523030	HEARTSTEEL アフェリオス	HEARTSTEELアフェリオス	draft
+skin:523040	プレステージ精霊の花祭り 湯けむりアフェリオス	プレステージセイレイノハナマツリユケムリアフェリオス	draft
+skin:523041	HEARTSTEEL Live My Life アフェリオス	HEARTSTEELLiveMyLifeアフェリオス	draft
+skin:526020	荒野のレル	アラノノレル	draft
+skin:526030	最後の清算レル	サイゴノセイサンレル	draft
+skin:53001	錆びついたブリッツクランク	サビツイタブリッツクランク	draft
+skin:53006	iBlitzcrank	iBlitzcrank	draft
+skin:53007	Riot ブリッツクランク	Riotブリッツクランク	draft
+skin:53008	鋼鉄のブリッツクランク マグマ	コウテツノブリッツクランクマグマ	draft
+skin:53009	鋼鉄のブリッツクランク コバルト	コウテツノブリッツクランクコバルト	draft
+skin:53010	鋼鉄のブリッツクランク ガンメタル	コウテツノブリッツクランクガンメタル	draft
+skin:53022	魔女の大釜ブリッツクランク	マジョノオオカマブリッツクランク	draft
+skin:53036	勝利の栄光ブリッツクランク	ショウリノエイコウブリッツクランク	draft
+skin:53047	至高のゲーム ブリッツクランク	シコウノゲームブリッツクランク	draft
+skin:53075	さらに錆びついたブリッツクランク	サラニサビツイタブリッツクランク	draft
+skin:53076	完全に錆びついたブリッツクランク	カンゼンニサビツイタブリッツクランク	draft
+skin:54001	三ツ葉マルファイト	サンツハマルファイト	draft
+skin:54002	サンゴ礁マルファイト	サンゴショウマルファイト	draft
+skin:54003	大理石マルファイト	ダイリセキマルファイト	draft
+skin:54004	黒曜石マルファイト	コクヨウセキマルファイト	draft
+skin:54005	氷河石マルファイト	ヒョウガセキマルファイト	draft
+skin:54007	鉄騎マルファイト	テッキマルファイト	draft
+skin:54025	FPX マルファイト	FPXマルファイト	draft
+skin:54027	古の神マルファイト	イニシエノカミマルファイト	draft
+skin:54037	月の守護者マルファイト	ツキノシュゴシャマルファイト	draft
+skin:55001	傭兵カタリナ	ヨウヘイカタリナ	draft
+skin:55003	カタリナ船長	カタリナセンチョウ	draft
+skin:55005	カタリナ司令官	カタリナシレイカン	draft
+skin:55008	三国武将カタリナ	サンクニタケススムカタリナ	draft
+skin:55009	PROJECT: Katarina	PROJECT:Katarina	draft
+skin:55010	死の契りカタリナ	シノチギリカタリナ	draft
+skin:55037	荒野のカタリナ	アラノノカタリナ	draft
+skin:55047	妖精の王宮カタリナ	ヨウセイノオウキュウカタリナ	draft
+skin:55048	プレステージ妖精の王宮カタリナ	プレステージヨウセイノオウキュウカタリナ	draft
+skin:55059	狼に選ばれし者カタリナ	オオカミニエラバレシシャカタリナ	draft
+skin:55060	プレステージ黒薔薇の仮面カタリナ	プレステージクロバラノカメンカタリナ	draft
+skin:55070	新春の花弁カタリナ	シンシュンノハナビラカタリナ	draft
+skin:555001	砂の生霊パイク	スナノイキリョウパイク	draft
+skin:555016	PROJECT: Pyke	PROJECT:Pyke	draft
+skin:555025	PsyOps パイク	PsyOpsパイク	draft
+skin:555034	光の番人パイク	ヒカリノバンニンパイク	draft
+skin:555044	灰の騎士パイク	ハイノキシパイク	draft
+skin:555045	荘厳の天球パイク	ソウゴンノテンキュウパイク	draft
+skin:555064	恐怖の夜パイク	キョウフノヨルパイク	draft
+skin:555074	墨影のパイク	ボクカゲノパイク	draft
+skin:555075	T1 パイク	T1パイク	draft
+skin:56001	凍てつく恐怖ノクターン	イテツクキョウフノクターン	draft
+skin:56003	破壊の化身ノクターン	ハカイノケシンノクターン	draft
+skin:56004	怨霊ノクターン	オンリョウノクターン	draft
+skin:56005	無限の闇ノクターン	ムゲンノヤミノクターン	draft
+skin:56006	呪われし亡霊ノクターン	ノロワレシボウレイノクターン	draft
+skin:56007	古の神ノクターン	イニシエノカミノクターン	draft
+skin:56017	破られし盟約ノクターン	ヤブラレシメイヤクノクターン	draft
+skin:56026	荘厳の天球ノクターン	ソウゴンノテンキュウノクターン	draft
+skin:57001	炭火焼マオカイ	スミビショウマオカイ	draft
+skin:57004	呪術師マオカイ	ジュジュツシマオカイ	draft
+skin:57007	勝利の栄光マオカイ	ショウリノエイコウマオカイ	draft
+skin:57016	天地の破壊者マオカイ	テンチノハカイシャマオカイ	draft
+skin:57024	宇宙飛行士マオカイ	ウチュウヒコウシマオカイ	draft
+skin:57033	DRX マオカイ	DRXマオカイ	draft
+skin:57035	蝕まれしペトリサイト マオカイ	ムシバマレシペトリサイトマオカイ	draft
+skin:58001	銀河レネクトン	ギンガレネクトン	draft
+skin:58002	荒野の暴れん坊レネクトン	アラノノアバレンボウレネクトン	draft
+skin:58003	血塗られた怒りレネクトン	チヌラレタイカリレネクトン	draft
+skin:58004	ルーン戦士レネクトン	ルーンセンシレネクトン	draft
+skin:58005	灼熱の大地レネクトン	シャクネツノダイチレネクトン	draft
+skin:58007	先史時代レネクトン	センシジダイレネクトン	draft
+skin:58008	SKT T1 レネクトン	SKTT1レネクトン	draft
+skin:58018	漆黒の霧氷レネクトン	シッコクノムヒョウレネクトン	draft
+skin:58026	PROJECT: Renekton	PROJECT:Renekton	draft
+skin:58033	秩序の光レネクトン	チツジョノヒカリレネクトン	draft
+skin:58042	Worlds 2023 レネクトン	Worlds2023レネクトン	draft
+skin:58048	墨影のレネクトン	ボクカゲノレネクトン	draft
+skin:59001	コマンドー ジャーヴァンⅣ	コマンドージャーヴァンⅣ	draft
+skin:59002	龍殺しジャーヴァンⅣ	リュウゴロシジャーヴァンⅣ	draft
+skin:59003	深淵の総帥ジャーヴァンⅣ	シンエンノソウスイジャーヴァンⅣ	draft
+skin:59004	勝利の栄光ジャーヴァンⅣ	ショウリノエイコウジャーヴァンⅣ	draft
+skin:59005	三国武将ジャーヴァンⅣ	サンコクブショウジャーヴァンⅣ	draft
+skin:59006	Fnatic ジャーヴァンⅣ	FnaticジャーヴァンⅣ	draft
+skin:59007	ダークスター ジャーヴァンⅣ	ダークスタージャーヴァンⅣ	draft
+skin:59008	SSG ジャーヴァンⅣ	SSGジャーヴァンⅣ	draft
+skin:59009	ヘクステック ジャーヴァンⅣ	ヘクステックジャーヴァンⅣ	draft
+skin:59011	プールパーティー ジャーヴァンⅣ	プールパーティージャーヴァンⅣ	draft
+skin:59021	月の聖獣ジャーヴァンⅣ	ツキノヒジリジュウジャーヴァンⅣ	draft
+skin:59030	Worlds 2021 ジャーヴァンⅣ	Worlds2021ジャーヴァンⅣ	draft
+skin:59032	Worlds 2021ジャーヴァンⅣ	Worlds2021ジャーヴァンⅣ	draft
+skin:59035	混沌の闇ジャーヴァンⅣ	コントンノヤミジャーヴァンⅣ	draft
+skin:59044	神話創生ジャーヴァンⅣ	シンワソウセイジャーヴァンⅣ	draft
+skin:59054	プレステージ堕者の虚影ジャーヴァンⅣ	プレステージ堕シャノウロカゲジャーヴァンⅣ	draft
+skin:60001	死の華エリス	シノハナエリス	draft
+skin:60002	勝利の栄光エリス	ショウリノエイコウエリス	draft
+skin:60004	SKT T1 エリス	SKTT1エリス	draft
+skin:60005	超銀河エリス	チョウギンガエリス	draft
+skin:60006	魅惑の魔女エリス	ミワクノマジョエリス	draft
+skin:6001	なんて巨大なカニゴット	ナンテキョダイナカニゴット	draft
+skin:60015	枯朽の薔薇エリス	枯朽ノバラエリス	draft
+skin:6002	虐殺者アーゴット	ギャクサツシャアーゴット	draft
+skin:60024	盟約の魔女エリス	メイヤクノマジョエリス	draft
+skin:60034	黒薔薇の仮面エリス	クロバラノカメンエリス	draft
+skin:6009	荒野のアーゴット	アラノノアーゴット	draft
+skin:6023	恐怖の夜アーゴット	キョウフノヨルアーゴット	draft
+skin:6032	くらしの安心 アーゴット	クラシノアンシンアーゴット	draft
+skin:6041	古の神アーゴット	イニシエノカミアーゴット	draft
+skin:61002	ツギハギ人形オリアナ	ツギハギニンギョウオリアナ	draft
+skin:61003	殺人人形オリアナ	サツジンニンギョウオリアナ	draft
+skin:61004	TPA オリアナ	TPAオリアナ	draft
+skin:61005	冬の奇跡オリアナ	フユノキセキオリアナ	draft
+skin:61006	愛の狩人オリアナ	アイノカリュウドオリアナ	draft
+skin:61008	勝利の栄光オリアナ	ショウリノエイコウオリアナ	draft
+skin:61038	T1 オリアナ	T1オリアナ	draft
+skin:61040	覚醒せし伝説オリアナ	カクセイセシデンセツオリアナ	draft
+skin:62001	火山岩ウーコン	カザンガンウーコン	draft
+skin:62002	ウーコン大将	ウーコンタイショウ	draft
+skin:62003	翡翠龍ウーコン	ヒスイリュウウーコン	draft
+skin:62004	冥府の世界ウーコン	メイフノセカイウーコン	draft
+skin:62005	暁光のウーコン	ギョウコウノウーコン	draft
+skin:62016	古の賢樹ウーコン	イニシエノケンジュウーコン	draft
+skin:62026	三国機兵ウーコン	サンコクキヘイウーコン	draft
+skin:63001	世紀末ブランド	セイキマツブランド	draft
+skin:63003	冷凍炉心ブランド	レイトウロシンブランド	draft
+skin:63005	蒼炎の精霊ブランド	アオエンノセイレイブランド	draft
+skin:63008	久遠龍ブランド	クドオリュウブランド	draft
+skin:63042	荘厳の天球ブランド	ソウゴンノテンキュウブランド	draft
+skin:63053	罪深き岸辺ブランド	ツミブカキキシベブランド	draft
+skin:64001	伝統的な衣装リー・シン	デントウテキナイショウリー・シン	draft
+skin:64002	従者リー・シン	ジュウシャリー・シン	draft
+skin:64003	龍拳リー・シン	リュウケンリー・シン	draft
+skin:64006	SKT T1 リー・シン	SKTT1リー・シン	draft
+skin:64007	龍拳リー・シン黒の胴着	リュウケンリー・シンクロノドウギ	draft
+skin:64008	龍拳リー・シン青の胴着	リュウケンリー・シンアオノドウギ	draft
+skin:64009	龍拳リー・シン黄の胴着	リュウケンリー・シンキノドウギ	draft
+skin:64010	K.O. リー・シン	K.O.リー・シン	draft
+skin:64011	神の拳リー・シン	カミノコブシリー・シン	draft
+skin:64012	司令塔リー・シン	シレイトウリー・シン	draft
+skin:64027	混沌の闇リー・シン	コントンノヤミリー・シン	draft
+skin:64028	プレステージ混沌の闇リー・シン	プレステージコントンノヤミリー・シン	draft
+skin:64029	FPX リー・シン	FPXリー・シン	draft
+skin:64031	豪嵐龍リー・シン	ゴウアラシリュウリー・シン	draft
+skin:64041	至高のゲーム リー・シン	シコウノゲームリー・シン	draft
+skin:64051	天なる龍リー・シン	テンナルリュウリー・シン	draft
+skin:64052	天なる神龍リー・シン	テンナルカミリュウリー・シン	draft
+skin:64068	T1 リー・シン	T1リー・シン	draft
+skin:64072	墨影のリー・シン	ボクカゲノリー・シン	draft
+skin:67001	死の執行人ヴェイン	シノシッコウジンヴェイン	draft
+skin:67002	貴族の狩人ヴェイン	キゾクノカリュウドヴェイン	draft
+skin:67003	龍殺しヴェイン	リュウゴロシヴェイン	draft
+skin:67004	愛の狩人ヴェイン	アイノカリュウドヴェイン	draft
+skin:67005	SKT T1 ヴェイン	SKTT1ヴェイン	draft
+skin:67007	龍殺しヴェインの混沌グリーン	リュウゴロシヴェインノコントングリーン	draft
+skin:67008	龍殺しヴェインの混沌レッド	リュウゴロシヴェインノコントンレッド	draft
+skin:67009	龍殺しヴェインの混沌シルバー	リュウゴロシヴェインノコントンシルバー	draft
+skin:67010	魂の支配者ヴェイン	タマシイノシハイシャヴェイン	draft
+skin:67011	PROJECT: Vayne	PROJECT:Vayne	draft
+skin:67012	爆発花火ヴェイン	バクハツハナビヴェイン	draft
+skin:67013	プレステージ爆発花火ヴェイン	プレステージバクハツハナビヴェイン	draft
+skin:67014	精霊の花祭りヴェイン	セイレイノハナマツリヴェイン	draft
+skin:67015	FPX ヴェイン	FPXヴェイン	draft
+skin:67025	光の番人ヴェイン	ヒカリノバンニンヴェイン	draft
+skin:67044	秩序の光ヴェイン	チツジョノヒカリヴェイン	draft
+skin:67055	龍術師ヴェイン	リュウジュツシヴェイン	draft
+skin:67064	覚醒せし伝説ヴェイン	カクセイセシデンセツヴェイン	draft
+skin:67067	悪魔に取り憑かれしヴェイン	アクマニトリツカレシヴェイン	draft
+skin:68002	なりきり船長ランブル	ナリキリセンチョウランブル	draft
+skin:68003	超銀河ランブル	チョウギンガランブル	draft
+skin:68004	荒くれバロン ランブル	アラクレバロンランブル	draft
+skin:69001	荒野の毒蛇カシオペア	アラノノドクヘビカシオペア	draft
+skin:69003	神話を紡ぐ者カシオペア	シンワヲツムグモノカシオペア	draft
+skin:69004	翡翠の毒牙カシオペア	ヒスイノドクガカシオペア	draft
+skin:69005	カシオペア光の呪い	カシオペアコウノノロイ	draft
+skin:69006	カシオペア夕闇の呪い	カシオペアユウヤミノノロイ	draft
+skin:69007	カシオペア闇の呪い	カシオペアヤミノノロイ	draft
+skin:69008	無限の闇カシオペア	ムゲンノヤミカシオペア	draft
+skin:69009	精霊の花祭りカシオペア	セイレイノハナマツリカシオペア	draft
+skin:69018	盟約の魔女カシオペア	メイヤクノマジョカシオペア	draft
+skin:69028	魅惑の魔女カシオペア	ミワクノマジョカシオペア	draft
+skin:69038	プレステージ神話創生カシオペア	プレステージシンワソウセイカシオペア	draft
+skin:7002	一流マジシャン ルブラン	イチリュウマジシャンルブラン	draft
+skin:7004	漆黒のルブラン	シッコクノルブラン	draft
+skin:7005	古の賢樹ルブラン	イニシエノケンジュルブラン	draft
+skin:7019	iG ルブラン	iGルブラン	draft
+skin:7020	盟約の魔女ルブラン	メイヤクノマジョルブラン	draft
+skin:7029	Worlds 2020 ルブラン	Worlds2020ルブラン	draft
+skin:7033	プレステージ盟約の魔女ルブラン	プレステージメイヤクノマジョルブラン	draft
+skin:7045	魅惑の魔女ルブラン	ミワクノマジョルブラン	draft
+skin:7055	覚醒せし伝説ルブラン	カクセイセシデンセツルブラン	draft
+skin:7059	プレステージ罪深き岸辺ルブラン	プレステージツミブカキキシベルブラン	draft
+skin:711001	秩序の光ヴェックス	チツジョノヒカリヴェックス	draft
+skin:711010	荘厳の天球ヴェックス	ソウゴンノテンキュウヴェックス	draft
+skin:711020	星の観測者ヴェックス	ホシノカンソクシャヴェックス	draft
+skin:711029	楽しいパーティー ヴェックス	タノシイパーティーヴェックス	draft
+skin:72001	砂漠の悪魔スカーナー	サバクノアクマスカーナー	draft
+skin:72003	バトルキャスト スカーナーα	バトルキャストスカーナーアルファ	draft
+skin:72004	砂漠の守護神スカーナー	サバクノシュゴジンスカーナー	draft
+skin:72005	宇宙の尖針スカーナー	ウチュウノトガハリスカーナー	draft
+skin:72014	三国機兵スカーナー	サンコクキヘイスカーナー	draft
+skin:74002	大爆発ハイマーディンガー	ダイバクハツハイマーディンガー	draft
+skin:74004	雪ダルマー	ユキダルマー	draft
+skin:74005	危険物処理班ハイマーディンガー	キケンブツショリハンハイマーディンガー	draft
+skin:74006	龍使いハイマーディンガー	リュウヅカイハイマーディンガー	draft
+skin:74033	Arcane プロフェッサー ハイマーディンガー	Arcaneプロフェッサーハイマーディンガー	draft
+skin:75001	銀河ナサス	ギンガナサス	draft
+skin:75003	恐怖の騎士ナサス	キョウフノキシナサス	draft
+skin:75004	Riot K-9 ナサス	RiotK-9ナサス	draft
+skin:75005	地獄の業火ナサス	ジゴクノゴウカナサス	draft
+skin:75006	ナサス皇子	ナサスオウジ	draft
+skin:75007	腐蝕の騎士ナサス 瘴炎	フショクノキシナサス瘴エン	draft
+skin:75008	腐蝕の騎士ナサス 瘴気	フショクノキシナサスショウキ	draft
+skin:75009	腐蝕の騎士ナサス 瘴氷	フショクノキシナサス瘴コオリ	draft
+skin:75010	天地の破壊者ナサス	テンチノハカイシャナサス	draft
+skin:75011	月の守護者ナサス	ツキノシュゴシャナサス	draft
+skin:75035	装甲巨兵ナサス	ソウコウ巨ヘイナサス	draft
+skin:75045	混沌の闇ナサス	コントンノヤミナサス	draft
+skin:75054	運命の創造者ナサス	ウンメイノソウゾウシャナサス	draft
+skin:76001	雪兎ニダリー	ユキウサギニダリー	draft
+skin:76002	女豹ニダリー	ジョヒョウニダリー	draft
+skin:76005	魅惑の魔女ニダリー	ミワクノマジョニダリー	draft
+skin:76007	三国武将ニダリー	サンクニタケススムニダリー	draft
+skin:76009	超銀河ニダリー	チョウギンガニダリー	draft
+skin:76011	秩序の光ニダリー	チツジョノヒカリニダリー	draft
+skin:76018	宇宙の女狩人ニダリー	ウチュウノジョカリュウドニダリー	draft
+skin:76027	DWG ニダリー	DWGニダリー	draft
+skin:76058	精霊の花祭りニダリー	セイレイノハナマツリニダリー	draft
+skin:77001	黒帯ウディア	クロタイウディア	draft
+skin:77002	原始の力 ウディア	ゲンシノチカラウディア	draft
+skin:77003	精霊の守護者ウディア	セイレイノシュゴシャウディア	draft
+skin:77005	龍の啓示ウディア	リュウノケイジウディア	draft
+skin:77006	墨影のウディア	ボクカゲノウディア	draft
+skin:777001	精霊の花祭りヨネ	セイレイノハナマツリヨネ	draft
+skin:777019	秩序の光ヨネ	チツジョノヒカリヨネ	draft
+skin:777035	墨影のヨネ	ボクカゲノヨネ	draft
+skin:777045	HEARTSTEEL ヨネ	HEARTSTEELヨネ	draft
+skin:777046	プレステージ HEARTSTEEL ヨネ	プレステージHEARTSTEELヨネ	draft
+skin:777055	荒野のヨネ	アラノノヨネ	draft
+skin:777058	荒野の調停者ヨネ	アラノノチョウテイシャヨネ	draft
+skin:777065	正義の仮面ヨネ	セイギノカメンヨネ	draft
+skin:777074	T1 ヨネ	T1ヨネ	draft
+skin:777077	HEARTSTEEL Live My Life ヨネ	HEARTSTEELLiveMyLifeヨネ	draft
+skin:78003	鍛冶屋ポッピー	カジヤポッピー	draft
+skin:78004	お人形ポッピー	オニンギョウポッピー	draft
+skin:78005	王騎士ポッピー	オウキシポッピー	draft
+skin:78006	緋色の槌兵ポッピー	ヒイロノツチヘイポッピー	draft
+skin:78014	雪の仔鹿ポッピー	ユキノ仔シカポッピー	draft
+skin:78016	宇宙飛行士ポッピー	ウチュウヒコウシポッピー	draft
+skin:78024	魅惑の魔女ポッピー	ミワクノマジョポッピー	draft
+skin:78042	爆発花火ポッピー	バクハツハナビポッピー	draft
+skin:79002	田舎もんグラガス	イナカモングラガス	draft
+skin:79004	グラガス殿下	グラガスデンカ	draft
+skin:79008	Fnatic グラガス	Fnaticグラガス	draft
+skin:79009	タル割り公グラガス	タルワリオオヤケグラガス	draft
+skin:79010	極寒の工作員グラガス	ゴッカンノコウサクイングラガス	draft
+skin:79011	番人グラガス	バンニングラガス	draft
+skin:79029	荒野のグラガス	アラノノグラガス	draft
+skin:79039	音楽愛好家グラガス	オンガクアイコウカグラガス	draft
+skin:799001	狼に選ばれし者アンベッサ	オオカミニエラバレシシャアンベッサ	draft
+skin:799008	T1 アンベッサ	T1アンベッサ	draft
+skin:800001	Arcane 評議員メル	Arcaneヒョウギインメル	draft
+skin:800010	プレステージ冬の祝福メル	プレステージフユノシュクフクメル	draft
+skin:800012	盟約の魔女メル	メイヤクノマジョメル	draft
+skin:80002	一槍戦兵パンテオン	イチヤリセンヘイパンテオン	draft
+skin:80005	剣の戦士パンテオン	ケンノセンシパンテオン	draft
+skin:80006	龍殺しパンテオン	リュウゴロシパンテオン	draft
+skin:80008	パン屋パンテオン	パンヤパンテオン	draft
+skin:8001	黒布の伯爵ブラッドミア	クロヌノノハクシャクブラッドミア	draft
+skin:8002	永遠の侯爵ブラッドミア	エイエンノコウシャクブラッドミア	draft
+skin:80025	滅びのパンテオン	ホロビノパンテオン	draft
+skin:80026	プレステージ超越者パンテオン	プレステージチョウエツシャパンテオン	draft
+skin:8003	不死身のブラッドミア	フジミノブラッドミア	draft
+skin:80036	灰の征服者パンテオン	ハイノセイフクシャパンテオン	draft
+skin:80038	狼に選ばれし者パンテオン	オオカミニエラバレシシャパンテオン	draft
+skin:8005	鮮血の魔王ブラッドミア	センケツノマオウブラッドミア	draft
+skin:8006	魂の支配者ブラッドミア	タマシイノシハイシャブラッドミア	draft
+skin:8014	混沌の闇ブラッドミア	コントンノヤミブラッドミア	draft
+skin:8021	宇宙の死神ブラッドミア	ウチュウノシニガミブラッドミア	draft
+skin:8039	破られし盟約ブラッドミア	ヤブラレシメイヤクブラッドミア	draft
+skin:804001	精霊の花祭り 湯けむりユナラ	セイレイノハナマツリユケムリユナラ	draft
+skin:804010	T1 ユナラ	T1ユナラ	draft
+skin:8048	黒薔薇の仮面ブラッドミア	クロバラノカメンブラッドミア	draft
+skin:8049	PsyOps ブラッドミア	PsyOpsブラッドミア	draft
+skin:805001	荒野のロック	アラノノロック	draft
+skin:81001	古城の冒険者エズリアル	コジョウノボウケンシャエズリアル	draft
+skin:81004	未知への冒険者エズリアル	ミチヘノボウケンシャエズリアル	draft
+skin:81006	TPA エズリアル	TPAエズリアル	draft
+skin:81019	SSG エズリアル	SSGエズリアル	draft
+skin:81022	PsyOps エズリアル	PsyOpsエズリアル	draft
+skin:81023	プレステージ PsyOps エズリアル	プレステージPsyOpsエズリアル	draft
+skin:81025	磁器の守護者エズリアル	ジキノシュゴシャエズリアル	draft
+skin:81033	妖精の王宮エズリアル	ヨウセイノオウキュウエズリアル	draft
+skin:81043	HEARTSTEEL エズリアル	HEARTSTEELエズリアル	draft
+skin:81044	天なる龍エズリアル	テンナルリュウエズリアル	draft
+skin:81054	プレステージ天なる龍エズリアル	プレステージテンナルリュウエズリアル	draft
+skin:81065	黒薔薇の仮面エズリアル	クロバラノカメンエズリアル	draft
+skin:81078	HEARTSTEEL Live My Life エズリアル	HEARTSTEELLiveMyLifeエズリアル	draft
+skin:82001	龍騎士モルデカイザー	リュウキシモルデカイザー	draft
+skin:82002	地獄の業火モルデカイザー	ジゴクノゴウカモルデカイザー	draft
+skin:82003	Pentakill モルデカイザー	Pentakillモルデカイザー	draft
+skin:82004	冥王モルデカイザー	メイオウモルデカイザー	draft
+skin:82013	PROJECT: Mordekaiser	PROJECT:Mordekaiser	draft
+skin:82023	Pentakill III: ロストチャプター モルデカイザー	PentakillIII:ロストチャプターモルデカイザー	draft
+skin:82032	荒野のモルデカイザー	アラノノモルデカイザー	draft
+skin:82042	灰の重騎士モルデカイザー	ハイノジュウキシモルデカイザー	draft
+skin:82044	古の神モルデカイザー	イニシエノカミモルデカイザー	draft
+skin:82055	プレステージ金の亡者モルデカイザー	プレステージキンノモウジャモルデカイザー	draft
+skin:83001	墓守ヨリック	ハカモリヨリック	draft
+skin:83002	Pentakill ヨリック	Pentakillヨリック	draft
+skin:83021	Pentakill III: ロストチャプター ヨリック	PentakillIII:ロストチャプターヨリック	draft
+skin:83030	精霊の花祭りヨリック	セイレイノハナマツリヨリック	draft
+skin:83050	荒野のヨリック	アラノノヨリック	draft
+skin:84001	刺突の暗殺者アカリ	トゲ突ノアンサツシャアカリ	draft
+skin:84002	地獄の業火アカリ	ジゴクノゴウカアカリ	draft
+skin:84004	白衣の天使アカリ	ハクイノテンシアカリ	draft
+skin:84006	白銀の牙アカリ	ハクギンノキバアカリ	draft
+skin:84008	板前アカリ	イタマエアカリ	draft
+skin:84009	K/DA アカリ	K/DAアカリ	draft
+skin:84013	プレステージ K/DA アカリ	プレステージK/DAアカリ	draft
+skin:84014	PROJECT: Akali	PROJECT:Akali	draft
+skin:84015	True Damage アカリ	TrueDamageアカリ	draft
+skin:84032	K/DA ALL OUT アカリ	K/DAALLOUTアカリ	draft
+skin:84068	DRX アカリ	DRXアカリ	draft
+skin:84070	盟約の魔女アカリ	メイヤクノマジョアカリ	draft
+skin:84071	プレステージ盟約の魔女アカリ	プレステージメイヤクノマジョアカリ	draft
+skin:84082	荘厳の天球アカリ	ソウゴンノテンキュウアカリ	draft
+skin:84092	精霊の花祭りアカリ	セイレイノハナマツリアカリ	draft
+skin:84102	K/DA FIRESTARTER イグニッション アカリ	K/DAFIRESTARTERイグニッションアカリ	draft
+skin:84103	True Damage Know My Name アカリ	TrueDamageKnowMyNameアカリ	draft
+skin:85002	沼地の主人ケネン	ヌマチノシュジンケネン	draft
+skin:85003	空手家ケネン	カラテカケネン	draft
+skin:85005	極寒の工作員ケネン	ゴッカンノコウサクインケネン	draft
+skin:85008	地獄の業火ケネン	ジゴクノゴウカケネン	draft
+skin:85023	DWG ケネン	DWGケネン	draft
+skin:85025	宇宙飛行士ケネン	ウチュウヒコウシケネン	draft
+skin:86001	紅のガレン	ベニノガレン	draft
+skin:86002	砂漠の兵士ガレン	サバクノヘイシガレン	draft
+skin:86004	恐怖の騎士ガレン	キョウフノキシガレン	draft
+skin:86005	さすらいの剣士ガレン	サスライノケンシガレン	draft
+skin:86006	鋼鉄軍人ガレン	コウテツグンジンガレン	draft
+skin:86007	高潔のガレン ガーネット	コウケツノガレンガーネット	draft
+skin:86008	高潔のガレン プラム	コウケツノガレンプラム	draft
+skin:86009	高潔のガレン アイボリー	コウケツノガレンアイボリー	draft
+skin:86010	白髪の提督ガレン	ハクハツノテイトクガレン	draft
+skin:86011	三国武将ガレン	サンクニタケススムガレン	draft
+skin:86013	神なる王ガレン	カミナルオウガレン	draft
+skin:86022	三国機兵ガレン	サンコクキヘイガレン	draft
+skin:86023	プレステージ三国機兵ガレン	プレステージサンコクキヘイガレン	draft
+skin:86033	神話創生ガレン	シンワソウセイガレン	draft
+skin:86044	堕天の神なる王ガレン	堕テンノカミナルオウガレン	draft
+skin:86046	堕者の虚影ガレン	堕シャノウロカゲガレン	draft
+skin:875001	三国機兵セト	サンコクキヘイセト	draft
+skin:875008	黒曜龍セト	クロ曜リュウセト	draft
+skin:875009	プレステージ黒曜龍セト	プレステージクロ曜リュウセト	draft
+skin:875019	爆発花火セト	バクハツハナビセト	draft
+skin:875038	精霊の花祭りセト	セイレイノハナマツリセト	draft
+skin:875056	HEARTSTEEL セト	HEARTSTEELセト	draft
+skin:875066	大蛇の耀光セト	ダイジャノ耀コウセト	draft
+skin:875067	精霊の花祭り 湯けむりセト	セイレイノハナマツリユケムリセト	draft
+skin:875076	プレステージ HEARTSTEEL Live My Life セト	プレステージHEARTSTEELLiveMyLifeセト	draft
+skin:876001	精霊の花祭りリリア	セイレイノハナマツリリリア	draft
+skin:876010	混沌の闇リリア	コントンノヤミリリア	draft
+skin:876019	山海絵巻伝リリア	サンカイエマキデンリリア	draft
+skin:876028	妖精の王宮リリア	ヨウセイノオウキュウリリア	draft
+skin:876046	新春の花弁リリア	シンシュンノハナビラリリア	draft
+skin:887039	雨の導き手グウェン	アメノミチビキシュグウェン	draft
+skin:887048	妖精の王宮グウェン	ヨウセイノオウキュウグウェン	draft
+skin:888001	提督グラスク	テイトクグラスク	draft
+skin:888010	恐怖の夜レナータ・グラスク	キョウフノヨルレナータ・グラスク	draft
+skin:888031	黒薔薇の仮面レナータ・グラスク	クロバラノカメンレナータ・グラスク	draft
+skin:89001	戦乙女レオナ	センオトメレオナ	draft
+skin:89002	守護者レオナ	シュゴシャレオナ	draft
+skin:89003	鋼の太陽レオナ	ハガネノタイヨウレオナ	draft
+skin:89005	プールパーティー レオナ 朝霞ピンク	プールパーティーレオナアサカピンク	draft
+skin:89006	プールパーティー レオナ 朝霞ブルー	プールパーティーレオナアサカブルー	draft
+skin:89007	プールパーティー レオナ 朝霞レモン	プールパーティーレオナアサカレモン	draft
+skin:89008	PROJECT: Leona	PROJECT:Leona	draft
+skin:89012	三国機兵レオナ	サンコクキヘイレオナ	draft
+skin:89022	DWG レオナ	DWGレオナ	draft
+skin:89034	荒野のレオナ	アラノノレオナ	draft
+skin:89064	永遠なる神髄レオナ	エイエンナルシンズイレオナ	draft
+skin:893020	破られし盟約オーロラ	ヤブラレシメイヤクオーロラ	draft
+skin:895011	盟約の魔女ニーラ	メイヤクノマジョニーラ	draft
+skin:895021	墨影のニーラ	ボクカゲノニーラ	draft
+skin:897001	荘厳の天球カ・サンテ	ソウゴンノテンキュウカ・サンテ	draft
+skin:897002	プレステージ荘厳の天球カ・サンテ	プレステージショウゴンノテンキュウカ・サンテ	draft
+skin:897008	HEARTSTEEL カ・サンテ	HEARTSTEELカ・サンテ	draft
+skin:897018	HEARTSTEEL Live My Life カ・サンテ	HEARTSTEELLiveMyLifeカ・サンテ	draft
+skin:90001	マルザハール卿	マルザハールキョウ	draft
+skin:90002	影の王子マルザハール	カゲノオウジマルザハール	draft
+skin:90003	魔神マルザハール	マジンマルザハール	draft
+skin:90005	雪遊びマルザハール	ユキアソビマルザハール	draft
+skin:90009	天地の破壊者マルザハール	テンチノハカイシャマルザハール	draft
+skin:9001	幽霊のフィドルスティックス	ユウレイノフィドルスティックス	draft
+skin:9003	荒野の盗賊フィドルスティックス	アラノノトウゾクフィドルスティックス	draft
+skin:90038	三徳のマルザハール	サントクノマルザハール	draft
+skin:90039	荘厳の天球マルザハール	ソウゴンノテンキュウマルザハール	draft
+skin:90049	運命の破壊者マルザハール	ウンメイノハカイシャマルザハール	draft
+skin:9005	黒ひげフィドル	クロヒゲフィドル	draft
+skin:9006	楽しいパーティー フィドルスティックス	タノシイパーティーフィドルスティックス	draft
+skin:9007	闇の飴細工フィドルスティックス	ヤミノアメザイクフィドルスティックス	draft
+skin:9008	砂漠の夜明けフィドルスティックス	サバクノヨアケフィドルスティックス	draft
+skin:901001	天なる龍スモルダー	テンナルリュウスモルダー	draft
+skin:901011	まっ赤なお鼻のスモルダー	マッアカナオハナノスモルダー	draft
+skin:902001	妖精の王宮ミリオ	ヨウセイノオウキュウミリオ	draft
+skin:902011	雨の導き手ミリオ	アメノミチビキシュミリオ	draft
+skin:902020	冬の奇跡ミリオ	フユノキセキミリオ	draft
+skin:904001	不滅の旅路ザーヘン	フメツノタビジザーヘン	draft
+skin:910001	冬の祝福フェイ	フユノシュクフクフェイ	draft
+skin:910011	精霊の花祭りフェイ	セイレイノハナマツリフェイ	draft
+skin:91002	真紅の精鋭タロン	シンクノセイエイタロン	draft
+skin:910021	罪深き岸辺フェイ	ツミブカキキシベフェイ	draft
+skin:91003	龍剣タロン	リュウケンタロン	draft
+skin:91004	SSW タロン	SSWタロン	draft
+skin:91012	不朽の剣タロン	フキュウノケンタロン	draft
+skin:91029	枯朽の薔薇タロン	枯朽ノバラタロン	draft
+skin:91038	荒野のタロン	アラノノタロン	draft
+skin:91039	プレステージ荒野のタロン	プレステージアラノノタロン	draft
+skin:91049	原始の襲撃タロン	ゲンシノシュウゲキタロン	draft
+skin:91059	最後の清算タロン	サイゴノセイサンタロン	draft
+skin:92001	浄罪者リヴェン	ジョウザイシャリヴェン	draft
+skin:92002	真紅の精鋭リヴェン	シンクノセイエイリヴェン	draft
+skin:92004	Worlds 2012 リヴェン	Worlds2012リヴェン	draft
+skin:92005	龍剣リヴェン	リュウケンリヴェン	draft
+skin:92007	リイグナイテッド Worlds 2012 リヴェン	リイグナイテッドWorlds2012リヴェン	draft
+skin:92016	秩序の光リヴェン	チツジョノヒカリリヴェン	draft
+skin:92020	勇猛の剣リヴェン	ユウモウノケンリヴェン	draft
+skin:92022	プレステージ勇猛の剣リヴェン	プレステージユウモウノケンリヴェン	draft
+skin:92023	精霊の花祭りリヴェン	セイレイノハナマツリリヴェン	draft
+skin:92034	光の番人リヴェン	ヒカリノバンニンリヴェン	draft
+skin:92055	破られし盟約リヴェン	ヤブラレシメイヤクリヴェン	draft
+skin:92063	原始の襲撃リヴェン	ゲンシノシュウゲキリヴェン	draft
+skin:950011	PROJECT: Naafiri	PROJECT:Naafiri	draft
+skin:96002	ソノラ砂漠のコグ＝マウ	ソノラサバクノコグ＝マウ	draft
+skin:96004	まっ赤なお鼻のコグ＝マウ	マッアカナオハナノコグ＝マウ	draft
+skin:96006	深海のコグ＝マウ	シンカイノコグ＝マウ	draft
+skin:96019	魔紋使いコグ＝マウ	マモンヅカイコグ＝マウ	draft
+skin:96046	山海絵巻伝コグ＝マウ	サンカイエマキデンコグ＝マウ	draft
+skin:96055	勝利の栄光コグ＝マウ	ショウリノエイコウコグ＝マウ	draft
+skin:98001	冷徹忍者シェン	レイテツニンジャシェン	draft
+skin:98002	黄装束のシェン	キショウゾクノシェン	draft
+skin:98003	外科医シェン	ゲカイシェン	draft
+skin:98005	シェン将軍	シェンショウグン	draft
+skin:98006	TPA シェン	TPAシェン	draft
+skin:98016	地獄の業火シェン	ジゴクノゴウカシェン	draft
+skin:98022	PsyOps シェン	PsyOpsシェン	draft
+skin:98040	雷刃シェン	カミナリハシェン	draft
+skin:98049	灰の守護者シェン	ハイノシュゴシャシェン	draft
+skin:98051	三徳のシェン	サントクノシェン	draft
+skin:98054	破られし盟約シェン	ヤブラレシメイヤクシェン	draft
+skin:99004	帝国兵士ラックス	テイコクヘイシラックス	draft
+skin:99005	鋼鉄軍人ラックス	コウテツグンジンラックス	draft
+skin:99008	月の女帝ラックス	ツキノニョテイラックス	draft
+skin:99017	暗黒の宇宙ラックス	アンコクノウチュウラックス	draft
+skin:99018	宇宙のラックス	ウチュウノラックス	draft
+skin:99029	磁器ラックス	ジキラックス	draft
+skin:99040	プレステージ磁器ラックス	プレステージジキラックス	draft
+skin:99042	荘厳の天球ラックス	ソウゴンノテンキュウラックス	draft
+skin:99061	妖精の王宮ラックス	ヨウセイノオウキュウラックス	draft
+skin:99070	プレステージ精霊の花祭りラックス	プレステージセイレイノハナマツリラックス	draft
+skin:99072	パンダのお友達ラックス	パンダノオトモダチラックス	draft
+summoner-spell:SummonerCherryHold	逃亡	トウボウ	draft
+summoner-spell:SummonerPoroRecall	王のために！	オウノタメニ！	draft
+title:Aatrox	ダーキンの暴剣	ダーキンノ暴ケン	draft
+title:Ahri	九尾の狐	キュウビノキツネ	draft
+title:Akali	主なき暗殺者	アルジナキアンサツシャ	draft
+title:Akshan	流浪の番人	ルロウノバンニン	draft
+title:Alistar	ミノタウロスの戦士	ミノタウロスノセンシ	draft
+title:Ambessa	戦乱の母	センランノハハ	draft
+title:Anivia	氷の不死鳥	コオリノフシチョウ	draft
+title:Annie	闇の申し子	ヤミノモウシゴ	draft
+title:Aphelios	信ずる者の武器	シンズルモノノブキ	draft
+title:Ashe	氷の射手	コオリノシャシュ	draft
+title:AurelionSol	星を創りし者	ホシヲツクリシモノ	draft
+title:Aurora	世界の狭間の魔女	セカイノハザマノマジョ	draft
+title:Azir	砂塵の皇帝	サジンノコウテイ	draft
+title:Bard	流離いの庇護者	リュウリイノヒゴシャ	draft
+title:Belveth	ヴォイドの女帝	ヴォイドノニョテイ	draft
+title:Blitzcrank	偉大なるスチームゴーレム	イダイナルスチームゴーレム	draft
+title:Brand	復讐の炎	フクシュウノホノオ	draft
+title:Braum	フレヨルドの漢気	フレヨルドノカンキ	draft
+title:Briar	枷と飢え	カセトウエ	draft
+title:Caitlyn	ピルトーヴァーの保安官	ピルトーヴァーノホアンカン	draft
+title:Cassiopeia	毒蛇の抱擁	ドクヘビノホウヨウ	draft
+title:Chogath	未知なる恐怖	ミチナルキョウフ	draft
+title:Corki	豪気の爆撃手	ゴウキノバクゲキシュ	draft
+title:Darius	ノクサスの戦斧	ノクサスノセンオノ	draft
+title:Diana	嘲りの月	アザケリノツキ	draft
+title:DrMundo	ゾウンの狂人	ゾウンノキョウジン	draft
+title:Draven	栄光ある処刑人	エイコウアルショケイジン	draft
+title:Ekko	砕けた時を渡る少年	クダケタトキヲワタルショウネン	draft
+title:Elise	蜘蛛の女帝	クモノニョテイ	draft
+title:Evelynn	苦悶の抱擁	クモンノホウヨウ	draft
+title:Ezreal	光の冒険心	ヒカリノボウケンシン	draft
+title:Fiddlesticks	古の恐怖	イニシエノキョウフ	draft
+title:Fiora	高潔なるデュエリスト	コウケツナルデュエリスト	draft
+title:Fizz	波間のトリックスター	ナミマノトリックスター	draft
+title:Galio	伝説の巨像	デンセツノ巨ゾウ	draft
+title:Gangplank	大海原の大災厄	ダイウナバラノダイサイヤク	draft
+title:Garen	デマーシアの勇士	デマーシアノユウシ	draft
+title:Gragas	騒乱の飲んだくれ	ソウランノノンダクレ	draft
+title:Graves	無法者	ムホウモノ	draft
+title:Gwen	聖なるお針子	セイナルオハリコ	draft
+title:Hecarim	戦場の幻影	センジョウノゲンエイ	draft
+title:Heimerdinger	誉れ高き発明王	ホマレタカキハツメイオウ	draft
+title:Hwei	夢想家	ムソウカ	draft
+title:Illaoi	海の女司祭	ウミノジョシサイ	draft
+title:Irelia	飛刃の舞い手	ヒハノマイテ	draft
+title:Ivern	豊緑の神秘	ユタカミドリノシンピ	draft
+title:Janna	嵐の怒り	アラシノイカリ	draft
+title:JarvanIV	デマーシアの儀範	デマーシアノギハン	draft
+title:Jax	最強の武器使い	サイキョウノブキヅカイ	draft
+title:Jayce	未来への希望	ミライヘノキボウ	draft
+title:Jhin	孤高の芸術家	ココウノゲイジュツカ	draft
+title:Jinx	暴走パンクガール	ボウソウパンクガール	draft
+title:KSante	ナズーマの誇り	ナズーマノホコリ	draft
+title:Kaisa	虚無を知る娘	キョムヲシルムスメ	draft
+title:Kalista	復讐の槍	フクシュウノヤリ	draft
+title:Karma	目覚めし者	メザメシシャ	draft
+title:Karthus	死を歌う者	シヲウタウモノ	draft
+title:Kassadin	ヴォイドを歩む者	ヴォイドヲアユムモノ	draft
+title:Katarina	凶兆の刃	キョウチョウノハ	draft
+title:Kayle	天空の正義	テンクウノマサヨシ	draft
+title:Kayn	無情の影	ムジョウノカゲ	draft
+title:Kennen	雷雲の担い手	ライウンノニナイテ	draft
+title:Khazix	ヴォイドの捕食者	ヴォイドノホショクシャ	draft
+title:Kindred	永遠なる狩人	エイエンナルカリュウド	draft
+title:Kled	狂乱の騎兵	キョウランノキヘイ	draft
+title:KogMaw	深淵のアギト	シンエンノアギト	draft
+title:Leblanc	幻惑の奇術師	ゲンワクノキジュツシ	draft
+title:LeeSin	盲目の修行僧	モウモクノシュギョウソウ	draft
+title:Leona	暁光の戦士	ギョウコウノセンシ	draft
+title:Lillia	はにかみ屋の花	ハニカミヤノハナ	draft
+title:Lissandra	氷の魔女	コオリノマジョ	draft
+title:Locke	灰の祓魔師	ハイノ祓マシ	draft
+title:Lucian	不浄殲滅者	フジョウセンメツシャ	draft
+title:Lulu	森の妖精使い	モリノヨウセイヅカイ	draft
+title:Lux	光の才女	ヒカリノサイジョ	draft
+title:Malphite	モノリスの欠片	モノリスノカケラ	draft
+title:Malzahar	ヴォイドの予言者	ヴォイドノヨゲンシャ	draft
+title:Maokai	歪みし樹人	ユガミシキジン	draft
+title:MasterYi	ウージューの剣客	ウージューノケンキャク	draft
+title:Mel	魂の反照	タマシイノハンショウ	draft
+title:Milio	やさしき炎	ヤサシキホノオ	draft
+title:MissFortune	美貌の賞金稼ぎ	ビボウノショウキンカセギ	draft
+title:MonkeyKing	美猴王	ヨシ猴オウ	draft
+title:Mordekaiser	鋼の魂奪者	ハガネノタマシイダツシャ	draft
+title:Morgana	堕天の高潔	堕テンノコウケツ	draft
+title:Naafiri	百刃の猟犬	ヒャクハノリョウケン	draft
+title:Nami	潮呼びの巫女	シオヨビノミコ	draft
+title:Nasus	砂漠の司書	サバクノシショ	draft
+title:Nautilus	深海の巨人	シンカイノキョジン	draft
+title:Neeko	不思議のカメレオン	フシギノカメレオン	draft
+title:Nidalee	半獣の狩人	ハンシシノカリュウド	draft
+title:Nilah	放たれし喜び	ハナタレシヨロコビ	draft
+title:Nocturne	終わりなき悪夢	オワリナキアクム	draft
+title:Nunu	少年とイエティ	ショウネントイエティ	draft
+title:Olaf	狂戦士	キョウセンシ	draft
+title:Orianna	時計仕掛けの舞姫	トケイシカケノマイヒメ	draft
+title:Ornn	山の下の焔	ヤマノシタノホノオ	draft
+title:Pantheon	砕けぬ槍	クダケヌヤリ	draft
+title:Poppy	大鎚の守護者	ダイツチノシュゴシャ	draft
+title:Pyke	ブラッドハーバーの殺戮鬼	ブラッドハーバーノサツリクオニ	draft
+title:Qiyana	エレメントの女帝	エレメントノニョテイ	draft
+title:Quinn	デマーシアの両翼	デマーシアノリョウヨク	draft
+title:Rakan	魅惑の翼	ミワクノツバサ	draft
+title:RekSai	地底の恐怖	チテイノキョウフ	draft
+title:Rell	鋼鉄の乙女	コウテツノオトメ	draft
+title:Renata	ケミテック長者	ケミテックチョウジャ	draft
+title:Renekton	砂漠の解体屋	サバクノカイタイヤ	draft
+title:Rengar	孤高のハンター	ココウノハンター	draft
+title:Riven	贖罪の追放者	ショクザイノツイホウシャ	draft
+title:Rumble	戦慄の機甲兵	センリツノキコウヘイ	draft
+title:Ryze	ルーンの魔導師	ルーンノマドウシ	draft
+title:Samira	砂漠の薔薇	サバクノバラ	draft
+title:Sejuani	極北の激憤	キョクホクノゲキフン	draft
+title:Senna	救済者	キュウサイシャ	draft
+title:Seraphine	希望のメロディー	キボウノメロディー	draft
+title:Shaco	悪魔の道化師	アクマノドウケシ	draft
+title:Shen	黄昏の瞳	タソガレノヒトミ	draft
+title:Shyvana	半龍人	ハンタツト	draft
+title:Sion	不死身の重戦車	フジミノジュウセンシャ	draft
+title:Sivir	戦場の女王	センジョウノジョオウ	draft
+title:Skarner	原始の守護者	ゲンシノシュゴシャ	draft
+title:Smolder	炎の幼龍	ホノオノヨウリュウ	draft
+title:Sona	沈黙の弦奏師	チンモクノツルソウシ	draft
+title:Soraka	星の子	ホシノコ	draft
+title:Swain	ノクサス帝国元帥	ノクサステイコクゲンスイ	draft
+title:Sylas	解き放たれし者	トキハナタレシシャ	draft
+title:Syndra	暗黒の女王	アンコクノジョオウ	draft
+title:TahmKench	川の王様	カワノオウサマ	draft
+title:Talon	将軍の懐刀	ショウグンノフトコロガタナ	draft
+title:Taric	ヴァロランの守護者	ヴァロランノシュゴシャ	draft
+title:Teemo	俊足の斥候	シュンソクノセッコウ	draft
+title:Thresh	縛鎖の看守	バククサリノカンシュ	draft
+title:Tristana	ヨードルの主砲	ヨードルノシュホウ	draft
+title:Tryndamere	孤高の蛮王	ココウノ蛮オウ	draft
+title:TwistedFate	不敗のイカサマ師	フハイノイカサマシ	draft
+title:Twitch	黒死のドブネズミ	クロシノドブネズミ	draft
+title:Udyr	精霊と歩む者	セイレイトアユムモノ	draft
+title:Varus	報復の一矢	ホウフクノイッシ	draft
+title:Veigar	小さき大魔王	チイサキダイマオウ	draft
+title:Velkoz	ヴォイドの瞳	ヴォイドノヒトミ	draft
+title:Vex	終わりなき憂鬱	オワリナキユウウツ	draft
+title:Vi	ピルトーヴァーの用心棒	ピルトーヴァーノヨウジンボウ	draft
+title:Viego	滅びの王	ホロビノオウ	draft
+title:Viktor	アーケインの先触れ	アーケインノサキブレ	draft
+title:Vladimir	真紅の死神	シンクノシニガミ	draft
+title:Volibear	無慈悲の嵐	ムジヒノアラシ	draft
+title:Warwick	解き放たれたゾウンの激憤	トキハナタレタゾウンノゲキフン	draft
+title:Xayah	反逆の刃	ハンギャクノハ	draft
+title:Xerath	超越魔神	チョウエツマジン	draft
+title:XinZhao	デマーシアの家令長	デマーシアノカレイチョウ	draft
+title:Yasuo	赦されざる者	ユルサレザルモノ	draft
+title:Yone	忘られざる者	忘ラレザルモノ	draft
+title:Yorick	魂の導き手	タマシイノミチビキシュ	draft
+title:Yunara	揺るがぬ誓い	ユルガヌチカイ	draft
+title:Zaahen	沈まぬ者	シズマヌモノ	draft
+title:Zac	親愛なる秘密兵器	シンアイナルヒミツヘイキ	draft
+title:Zed	影の頭領	カゲノトウリョウ	draft
+title:Zeri	ゾウンの火花	ゾウンノヒバナ	draft
+title:Ziggs	ヘクス爆薬のエキスパート	ヘクスバクヤクノエキスパート	draft
+title:Zilean	時の番人	トキノバンニン	draft
+title:Zoe	超常の遊び	チョウツネノアソビ	draft
+title:Zyra	茨の目覚め	イバラノメザメ	draft
